@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-28T22:57:11.592Z",
+ "updatedAt": "2026-11-28T23:04:06.085Z",
  "totals": {
-  "allowed": 7355,
+  "allowed": 7349,
   "blocked": 1427,
   "ownerTxs": 31,
   "skipped": 44
@@ -133,60 +133,12 @@
  ],
  "recent": [
   {
-   "ts": "2026-11-28T22:57:11.572Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x6f2958643731a3948328a890c2685e6f624f5406f676e5ebf0d4c26f1d58dca4"
-  },
-  {
-   "ts": "2026-11-28T22:47:02.251Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xd10c7d970f31c7d1528026f3cf8d35f4a3fadf6c17de6debebd21b46d2060840"
-  },
-  {
-   "ts": "2026-11-28T22:36:53.892Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
-   "status": "allowed",
-   "tx": "0xe31955a8d2c745fe33da953890f749695310cf31a9ebc8561fcdaac68da408aa"
-  },
-  {
-   "ts": "2026-11-28T22:26:45.489Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x9260f311764eae9aa5280aa4d4ba2194d4ee80f7d1f9de329f18c5f0302c7c58"
-  },
-  {
-   "ts": "2026-11-28T22:16:38.137Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0xefc5eebea51afbea69cc33bc2d87f59741b10e053404bfc0e6275b03247addce"
-  },
-  {
-   "ts": "2026-11-28T22:06:29.206Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x46c72a2150d58f5e9c8f45fcf9a06a855c9bf783675578bdefdbda889a49a3ec"
-  },
-  {
-   "ts": "2026-11-28T21:56:20.632Z",
+   "ts": "2026-11-28T23:04:06.068Z",
    "persona": "rogue",
    "actor": "agent",
    "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
-   "tx": "0x2e55d39e8e73e7aaf673d33845b7bdded61bd7abb0e9847891ea279091fe0e9a"
+   "tx": "0xdd3108ea49734d23987d28831fc04e945d6d4a7f03e0d8dd9bee16fd11c6b83b"
   },
   {
    "ts": "2026-11-28T21:46:11.166Z",
@@ -616,6 +568,55 @@
    "label": "Payroll pays 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x32ba6167e174beae5fde6916860fd52418354f4d41d0007a42af47254afe2529"
+  },
+  {
+   "ts": "2026-11-28T12:55:19.450Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x05efbd311e7f98490cbf0a63f5cbeeba20cc99af1fb91ede9c2d2d437c75d05c"
+  },
+  {
+   "ts": "2026-11-28T12:45:08.953Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0xcf90a228f62326eff3198f7daf03894e5b40fc6be4145eca65d99ee6b7983a41"
+  },
+  {
+   "ts": "2026-11-28T12:34:58.881Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0xbdfccfb2fbbfac8be43585194f1cea2156e1828fd21354507cb9dfc64c0e67df"
+  },
+  {
+   "ts": "2026-11-28T12:24:48.214Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xedf6c2c715241e128fae160a5d367b715fffcbfe5b7f80577bd060cf133238b2)",
+   "tx": "0x86ac68db60eb44974e1c3b81bbad925e860130485b1658b9cef4dd9870aa50c5"
+  },
+  {
+   "ts": "2026-11-28T12:14:39.386Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Rogue agent agent",
+   "status": "allowed",
+   "tx": "0x50f2f71c342fcfc6cc0466f2fba3bfb925abdfc14416fed3711f0db669ee9936"
+  },
+  {
+   "ts": "2026-11-28T12:04:28.868Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Tipper agent",
+   "status": "allowed",
+   "tx": "0xee27f3d9008d3cf614c492e7e3bb7ca2a4ff2fa8ddd99d520c431a182fcbf229"
   }
  ],
  "status": "running (GitHub Actions)"
