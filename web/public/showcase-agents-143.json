@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-28T14:47:10.475Z",
+ "updatedAt": "2026-11-28T14:57:20.220Z",
  "totals": {
   "allowed": 7311,
-  "blocked": 1422,
+  "blocked": 1423,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 629,
-   "blocked": 879
+   "blocked": 880
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-28T14:57:20.201Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x25ffafa99b37cbae02440b7a9b13c7ea0f87b663bb38b65a3176ec7f2546ad91"
+  },
   {
    "ts": "2026-11-28T14:47:10.453Z",
    "persona": "dca1",
@@ -608,14 +617,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x68de64de1690c1af74dc93bd411362a007dfb08de6bc79d55ee8d2fb409b9cf1"
-  },
-  {
-   "ts": "2026-11-28T05:01:15.909Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0xf344af422ff8389247b881d8e8b10499c66a2458992a34a9abf458545100e4a4"
   }
  ],
  "status": "running (GitHub Actions)"
