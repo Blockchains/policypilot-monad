@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-28T21:46:11.186Z",
+ "updatedAt": "2026-11-28T21:56:20.653Z",
  "totals": {
-  "allowed": 7348,
+  "allowed": 7349,
   "blocked": 1427,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 633,
+   "allowed": 634,
    "blocked": 882
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-28T21:56:20.632Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x2e55d39e8e73e7aaf673d33845b7bdded61bd7abb0e9847891ea279091fe0e9a"
+  },
   {
    "ts": "2026-11-28T21:46:11.166Z",
    "persona": "dca",
@@ -609,15 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Tipper agent",
    "status": "allowed",
    "tx": "0xee27f3d9008d3cf614c492e7e3bb7ca2a4ff2fa8ddd99d520c431a182fcbf229"
-  },
-  {
-   "ts": "2026-11-28T11:54:18.398Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x4600661fb0a348f61aaf0f3206b3f9b226f0937760d37f51b20a58efa7899ae2"
   }
  ],
  "status": "running (GitHub Actions)"
