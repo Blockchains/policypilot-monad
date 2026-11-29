@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T04:38:06.801Z",
+ "updatedAt": "2026-11-29T04:45:54.773Z",
  "totals": {
-  "allowed": 7385,
-  "blocked": 1431,
+  "allowed": 7376,
+  "blocked": 1429,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1298,
+   "allowed": 1297,
    "blocked": 0
   },
   {
@@ -133,102 +133,12 @@
  ],
  "recent": [
   {
-   "ts": "2026-11-29T04:38:06.783Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x5c628ffad885a96949b76d0bfe2c70f4e05f62387e5b13e833041b546ce72340)",
-   "tx": "0x70c971e5abea5a1a860b2cc34286e5b341fc451fbdaf9c1f4b696e0a37aba468"
-  },
-  {
-   "ts": "2026-11-29T04:27:59.884Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0x4dd1b2e3c53be0c25e7b8cd7182d3066fa0c4d4e2cd7661fdbfe166cdd2e9307"
-  },
-  {
-   "ts": "2026-11-29T04:17:52.681Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x2b435421dc207f366fd16eb614bed4827cba573cf631b0bd41e88676a3ac913e"
-  },
-  {
-   "ts": "2026-11-29T04:07:44.404Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x2e0ee169c7f9672d398d39dc7f49d9f7cd72225ccfcaa7bc0767f8c04f4afbde"
-  },
-  {
-   "ts": "2026-11-29T03:57:36.392Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x241854dd531c76d2b1bf8e829a33c14ed1d5a3a727abd421145c4c8425276a9b"
-  },
-  {
-   "ts": "2026-11-29T03:47:27.743Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xadccab54d6f102fae29e656162925e4e572606441aa700bf0b1af080fd6257de"
-  },
-  {
-   "ts": "2026-11-29T03:37:19.632Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x858951687f6eec2bcbfc387ae37b51fc2d95ddfbffd2dc3813d17728f05379df"
-  },
-  {
-   "ts": "2026-11-29T03:27:12.830Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot agent",
-   "status": "allowed",
-   "tx": "0x95657814d6de9daf8db84d8f0d1f5a815e727c557ac02ec805f966619038d101"
-  },
-  {
-   "ts": "2026-11-29T03:17:07.917Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xab7e6c908f6484fa02c9609d3562c80eb2370010c301b7835312ba37477b04c0"
-  },
-  {
-   "ts": "2026-11-29T03:07:03.039Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x5e6efadf03ec805afffaa7c4e19ca35ebfb6e5c2df0206de6cf8f61a0a8280b1"
-  },
-  {
-   "ts": "2026-11-29T02:56:57.528Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0x78e0df2fa1afec5bc923df5512d9aa8d00747b067de9c88e11bd24bcc929d020"
-  },
-  {
-   "ts": "2026-11-29T02:46:52.527Z",
+   "ts": "2026-11-29T04:45:54.755Z",
    "persona": "dca",
    "actor": "agent",
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
-   "tx": "0x442a0da7c6075b9eb34b5f103632b14026fadc892e4c113dc66bcf9ff5445c0d"
+   "tx": "0x650c6fdd2a1e24bea17882aa38ee78b2ab38b2b956efaebd4911410c2db04ee3"
   },
   {
    "ts": "2026-11-29T02:36:47.709Z",
@@ -617,6 +527,95 @@
    "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0xb10b635049b7585ceb62f296b26c19abfab90f4f1448ea657b88535ee432b266"
+  },
+  {
+   "ts": "2026-11-28T18:43:43.901Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot takes profit: swaps 0.001254 USDC → WMON",
+   "status": "allowed",
+   "tx": "0x111b2547882b0a8a2ae692dafe1c33cab5fcf84351389a4b1b860d0d29f48fb1"
+  },
+  {
+   "ts": "2026-11-28T18:33:36.009Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0xb282ce900688f54021057fd1533e7b481ccb611115e1733540e36dcd32d4950f"
+  },
+  {
+   "ts": "2026-11-28T18:23:28.356Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0x5b6bd25d508609de245064c9d15ba37145b07090e40fa4bf2478c596d9f84a74"
+  },
+  {
+   "ts": "2026-11-28T18:13:19.996Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the DCA bot agent",
+   "status": "allowed",
+   "tx": "0x8c4f1185b33ba5a5b43bd8c01300a4ccf607bdf9ea8fcd4c677d8255ef57659e"
+  },
+  {
+   "ts": "2026-11-28T18:03:12.444Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
+   "status": "allowed",
+   "tx": "0xe3e22462086550e58900f4e5a1c8039de3598e56b48d4e30b2b7e76018791cde"
+  },
+  {
+   "ts": "2026-11-28T17:53:03.379Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x46e0cb4b22bdcc332a9e3bb9741385bdaad1d068145018fbdfed4b45d24fb621"
+  },
+  {
+   "ts": "2026-11-28T17:42:55.903Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0x19bb40b1416f6d735c8c21071fe46dcfcc6b6978a2a15b9d4c95ecc2fbe57d56"
+  },
+  {
+   "ts": "2026-11-28T17:32:47.799Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x9aca74a56305283063978229646e434360f8ef6ff51efd449102604ee29e77a5"
+  },
+  {
+   "ts": "2026-11-28T17:22:39.405Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0x35e8a04d7ff2422fb6c736126f86c220c5830f6e179d9e131ea60cd71e89785e"
+  },
+  {
+   "ts": "2026-11-28T17:19:44.385Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the team treasury",
+   "status": "allowed",
+   "tx": "0x950a93324a0e964c3297d194e42b9920433848ad4df9e581198560da90734232"
+  },
+  {
+   "ts": "2026-11-28T17:09:33.174Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Rogue agent agent",
+   "status": "allowed",
+   "tx": "0x84d5c08ba39e711631cc96a5acf0ac1760d14e62aaa93053eb065a83b2072a4e"
   }
  ],
  "status": "running (GitHub Actions)"
