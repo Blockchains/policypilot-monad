@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T04:27:59.902Z",
+ "updatedAt": "2026-11-29T04:38:06.801Z",
  "totals": {
   "allowed": 7385,
-  "blocked": 1430,
+  "blocked": 1431,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 886,
-   "blocked": 546
+   "blocked": 547
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T04:38:06.783Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x5c628ffad885a96949b76d0bfe2c70f4e05f62387e5b13e833041b546ce72340)",
+   "tx": "0x70c971e5abea5a1a860b2cc34286e5b341fc451fbdaf9c1f4b696e0a37aba468"
+  },
   {
    "ts": "2026-11-29T04:27:59.884Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0xb10b635049b7585ceb62f296b26c19abfab90f4f1448ea657b88535ee432b266"
-  },
-  {
-   "ts": "2026-11-28T18:43:43.901Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001254 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x111b2547882b0a8a2ae692dafe1c33cab5fcf84351389a4b1b860d0d29f48fb1"
   }
  ],
  "status": "running (GitHub Actions)"
