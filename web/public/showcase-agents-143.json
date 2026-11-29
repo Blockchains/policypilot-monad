@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T21:33:21.140Z",
+ "updatedAt": "2026-11-29T21:43:32.703Z",
  "totals": {
-  "allowed": 7476,
+  "allowed": 7477,
   "blocked": 1441,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,35 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 898,
+   "allowed": 899,
    "blocked": 551
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T21:43:32.691Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0xe72526a524825384c8a3e812eaafd78e09145da253d3e455f16b5b8043031956"
+  },
+  {
+   "ts": "2026-11-29T21:43:25.927Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009957619370368489. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x7cc5b2b24577be02ed3ebdf34f1894df0a3be114bf4c195692c3d4b08582bb0c"
+  },
+  {
+   "ts": "2026-11-29T21:43:24.667Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000018235964518329 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x84a534a1d410334ec82b5eb7cc4f3710857b62d0b62e07e3486c5fdf8cdc4d60"
+  },
   {
    "ts": "2026-11-29T21:33:21.128Z",
    "persona": "tipper",
@@ -593,31 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0xb8001905ad8b30a847f3f1b1b02a707985ec5ef40605a78745391c7bd1c293b7"
-  },
-  {
-   "ts": "2026-11-29T12:12:15.904Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x1b3e1a1a168f1a5a060ec86b7fe72c734319a83eb07bd6069696cc87b6c65318"
-  },
-  {
-   "ts": "2026-11-29T12:02:07.679Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0x670f7c59a33f67009623cdfdf5b1458275e3af1bb4605f124c6de5ab55dcffc6"
-  },
-  {
-   "ts": "2026-11-29T11:51:58.332Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x146c37b9355c074477f36b3b14e9104adee392f235ce519de50f208df4698cdc"
   }
  ],
  "status": "running (GitHub Actions)"
