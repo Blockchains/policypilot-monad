@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T00:45:20.674Z",
+ "updatedAt": "2026-11-29T00:55:27.892Z",
  "totals": {
-  "allowed": 7364,
+  "allowed": 7365,
   "blocked": 1429,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1214,
+   "allowed": 1215,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T00:55:27.874Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Staker agent",
+   "status": "allowed",
+   "tx": "0x4fad0f04ee7b166c11a09603d6d6471021f34424ae9ac5fd691ae7ca68a69804"
+  },
   {
    "ts": "2026-11-29T00:45:20.656Z",
    "persona": "dca",
@@ -609,15 +617,6 @@
    "label": "Payroll pays 0.01 MON to the DCA bot agent",
    "status": "allowed",
    "tx": "0x77f8ccd8e9f9e9321e2ea64de1d192139ae31a3a1d849b8f3cca0858083f4dbc"
-  },
-  {
-   "ts": "2026-11-28T14:57:20.201Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x25ffafa99b37cbae02440b7a9b13c7ea0f87b663bb38b65a3176ec7f2546ad91"
   }
  ],
  "status": "running (GitHub Actions)"
