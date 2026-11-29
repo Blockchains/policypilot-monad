@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T14:34:13.661Z",
+ "updatedAt": "2026-11-29T14:44:23.096Z",
  "totals": {
-  "allowed": 7439,
+  "allowed": 7440,
   "blocked": 1436,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,27 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 893,
+   "allowed": 894,
    "blocked": 549
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T14:44:23.082Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x0b52f61ccbbcb0f56ac5964a976774dfa822ed6c246b87a6833f9687d5dde9be"
+  },
+  {
+   "ts": "2026-11-29T14:44:16.832Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010029717536398548 → 0.009981764035481671. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x0d697efccce53e1758ed9bbf0624ae14476b3142246831ace9aa7198a5537d1e"
+  },
   {
    "ts": "2026-11-29T14:34:13.646Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Payroll agent",
    "status": "allowed",
    "tx": "0x92535e1cc2b2113646622be2afe4cbfc54cb099d1b6d334b8729f890a7aa55ca"
-  },
-  {
-   "ts": "2026-11-29T05:16:26.940Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xf19df191a1ab279f7cd8d6b9c47242297330a8f2cdac184f020083acf4a14907"
-  },
-  {
-   "ts": "2026-11-29T05:06:16.597Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x4f812d19ea1d5604413a240db9af53589f67bc2ec09110f8b6a9386843bf25d8"
   }
  ],
  "status": "running (GitHub Actions)"
