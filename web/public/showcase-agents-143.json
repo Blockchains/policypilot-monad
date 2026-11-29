@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T10:41:12.618Z",
+ "updatedAt": "2026-11-29T10:51:21.637Z",
  "totals": {
-  "allowed": 7418,
+  "allowed": 7419,
   "blocked": 1434,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1304,
+   "allowed": 1305,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T10:51:21.622Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot unwraps 0.126748233633345533 WMON → MON",
+   "status": "allowed",
+   "tx": "0x361bfa1e8666901e2fec05b91f087b26b30f44da6283f591808af54a86c9cf91"
+  },
+  {
+   "ts": "2026-11-29T10:51:16.130Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.010031111520101793 → 0.010029717536398548. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x4a300d8a344bfe5613910524b9adbf3ef28970e95bd1a05fdc44dcdf5e18c4c9"
+  },
   {
    "ts": "2026-11-29T10:41:12.603Z",
    "persona": "tester",
@@ -600,22 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x838812cadd210a2e57582b6e5c90ed7bbbb68ff23f82ad58d0e94b0bd92c4ddc"
-  },
-  {
-   "ts": "2026-11-29T01:25:52.578Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x595d9204e9d1be99345a96e0b821e83084517e0bdb0f8dbcc94f72e44211dd9e"
-  },
-  {
-   "ts": "2026-11-29T01:15:44.568Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x41039649e969dff8a678f4c1c8e43f640a1f80cd84f67646c887079e5f9aa96b"
   }
  ],
  "status": "running (GitHub Actions)"
