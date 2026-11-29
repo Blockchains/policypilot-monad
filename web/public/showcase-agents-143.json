@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T16:28:46.640Z",
+ "updatedAt": "2026-11-29T16:38:54.493Z",
  "totals": {
   "allowed": 7450,
-  "blocked": 1437,
+  "blocked": 1438,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 895,
-   "blocked": 549
+   "blocked": 550
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T16:38:54.481Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x7e743a95e2c0a1cdaf68ac6bb451c83875913b03eda586a216d4bfc4f8af093b)",
+   "tx": "0xcd3e149525a29aba36980eac7b6dc9c1030fdfeeee1620edaadb03308f5dc8a8"
+  },
   {
    "ts": "2026-11-29T16:28:46.629Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
    "status": "allowed",
    "tx": "0x1ef61f73f7309d0b59f5fa1736b62227a5ccef288e4f1e78d077696821576880"
-  },
-  {
-   "ts": "2026-11-29T07:18:34.417Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot unwraps 0.130671276507122649 WMON → MON",
-   "status": "allowed",
-   "tx": "0x62a6e605f644aacb2b7e41eea6c5daa544b62ae76b86e2362fadf4355a690f4d"
   }
  ],
  "status": "running (GitHub Actions)"
