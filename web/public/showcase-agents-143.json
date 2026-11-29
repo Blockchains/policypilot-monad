@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T09:30:21.834Z",
+ "updatedAt": "2026-11-29T09:40:27.050Z",
  "totals": {
-  "allowed": 7411,
+  "allowed": 7412,
   "blocked": 1434,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 889,
+   "allowed": 890,
    "blocked": 548
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T09:40:27.031Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x4753e4482d4bf9ca1e2b1e57d17bbe40f2cf8fe5bd7a2bc1d607897e2afd8dc1"
+  },
   {
    "ts": "2026-11-29T09:30:21.815Z",
    "persona": "tipper",
@@ -609,15 +617,6 @@
    "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
    "status": "allowed",
    "tx": "0x35d8065e13724a2abe596770e252a7f4c4943cd374d804a1443a687e0ed4b67d"
-  },
-  {
-   "ts": "2026-11-29T00:04:50.065Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xedf35a51b707df3b1d377057c49f21ced3c464d3096d1e9a6e95c9bf76ee3a48"
   }
  ],
  "status": "running (GitHub Actions)"
