@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T07:59:15.906Z",
+ "updatedAt": "2026-11-29T08:09:27.733Z",
  "totals": {
-  "allowed": 7404,
+  "allowed": 7405,
   "blocked": 1432,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 640,
+   "allowed": 641,
    "blocked": 885
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T08:09:27.714Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x791d0dd314998f3356c098d0d5701b409e37734474603a2a51abb36eee146f9a"
+  },
+  {
+   "ts": "2026-11-29T08:09:19.918Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010058931857602218 → 0.010049377333778308. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x879861b3002f4680cea9157a80464ff0f472799c9b9087dbcb8d849d6f1c559a"
+  },
   {
    "ts": "2026-11-29T07:59:15.886Z",
    "persona": "payroll",
@@ -600,22 +616,6 @@
    "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
    "status": "allowed",
    "tx": "0xe31955a8d2c745fe33da953890f749695310cf31a9ebc8561fcdaac68da408aa"
-  },
-  {
-   "ts": "2026-11-28T22:26:45.489Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x9260f311764eae9aa5280aa4d4ba2194d4ee80f7d1f9de329f18c5f0302c7c58"
-  },
-  {
-   "ts": "2026-11-28T22:16:38.137Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0xefc5eebea51afbea69cc33bc2d87f59741b10e053404bfc0e6275b03247addce"
   }
  ],
  "status": "running (GitHub Actions)"
