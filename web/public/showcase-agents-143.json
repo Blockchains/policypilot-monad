@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-29T10:00:39.690Z",
+ "updatedAt": "2026-11-29T10:10:45.070Z",
  "totals": {
-  "allowed": 7414,
+  "allowed": 7415,
   "blocked": 1434,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 641,
+   "allowed": 642,
    "blocked": 886
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-29T10:10:45.052Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x689b42a5160cf173bf709204f217697bbe343b54cf6702fcdefae1ef9b5234d8"
+  },
   {
    "ts": "2026-11-29T10:00:39.672Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x270a45ab0e00e02b6df05e0e6a1af43246117a428b738b3acc69719183a1cafa"
-  },
-  {
-   "ts": "2026-11-29T00:35:12.870Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x8c040032e82577807980e82893cc27c8c6f80e57c503cd70e3e2c5a1bf19aa4f)",
-   "tx": "0x8b3d51798fbc480f4232cbb9554698f4dddefca2941b76b692a6bd28c498b608"
   }
  ],
  "status": "running (GitHub Actions)"
