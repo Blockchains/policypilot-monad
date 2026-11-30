@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T04:01:36.792Z",
+ "updatedAt": "2026-11-30T04:11:44.675Z",
  "totals": {
-  "allowed": 7512,
+  "allowed": 7513,
   "blocked": 1444,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1241,
+   "allowed": 1242,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T04:11:44.658Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Staker agent",
+   "status": "allowed",
+   "tx": "0x65855ca1f81e9a1bf7ac64ebe7d72d2ce0b3e4a072c9b02f4f2b45031bf51001"
+  },
+  {
+   "ts": "2026-11-30T04:11:39.245Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.010093020277001096 → 0.010174645200546265. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x61f9ccb905d1551d137424a1f086e13771a952e3af623f255e3f59a1ff1eea7b"
+  },
   {
    "ts": "2026-11-30T04:01:36.775Z",
    "persona": "dca",
@@ -600,22 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0xe9f890ddca05e9895db260d4c7c201a9dc2ee55e12c0aed145a1b9e2f9457bd9"
-  },
-  {
-   "ts": "2026-11-29T19:11:12.469Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x9b6b56cbcc780cdb832b607692527010f6df1ec20f31ff1854c92a4337e77085"
-  },
-  {
-   "ts": "2026-11-29T19:01:03.021Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0xf47a76e201861edfe6b3060dbaf1a3066917f1705d0fc35ebce0cb14890f5ea4"
   }
  ],
  "status": "running (GitHub Actions)"
