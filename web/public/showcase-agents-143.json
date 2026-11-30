@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T12:37:51.190Z",
+ "updatedAt": "2026-11-30T12:48:00.415Z",
  "totals": {
-  "allowed": 7558,
+  "allowed": 7559,
   "blocked": 1449,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1332,
+   "allowed": 1333,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T12:48:00.397Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot takes profit: swaps 0.001183 USDC → WMON",
+   "status": "allowed",
+   "tx": "0x932298dd6f45fcd9f15660d326697177a470ce8608c0bb898f4540cc92a230e7"
+  },
   {
    "ts": "2026-11-30T12:37:51.173Z",
    "persona": "tipper",
@@ -609,15 +617,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
    "status": "allowed",
    "tx": "0x6a00693406d6b495043e90781e2510d900903ae520bd328995ce03cbf5688161"
-  },
-  {
-   "ts": "2026-11-30T03:23:39.200Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x5060c76dd17828df53cbace4972524eff8a559e4fc717ebb13fb26a52d9810c2"
   }
  ],
  "status": "running (GitHub Actions)"
