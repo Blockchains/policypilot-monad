@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T17:16:37.858Z",
+ "updatedAt": "2026-11-30T17:26:47.076Z",
  "totals": {
-  "allowed": 7584,
+  "allowed": 7585,
   "blocked": 1451,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 662,
+   "allowed": 663,
    "blocked": 896
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T17:26:47.056Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0xa79ebfa70c2bddfc43e6d3d4de5c681efd3a60ca69d0477503d77c664721963b"
+  },
   {
    "ts": "2026-11-30T17:16:37.836Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Wrap/unwrap rebalancer agent",
    "status": "allowed",
    "tx": "0x6895d3d55f9813c1d7ff3b6874759c5ce9c3b7f55b08a0d339f98140c82ed6b7"
-  },
-  {
-   "ts": "2026-11-30T07:54:08.981Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xd48ea0fb2c53f281cadad678f4e26b840f86fdf7195acb839d5bc119ed597f03)",
-   "tx": "0x5759ad5c3d70904256be2de3e624b6833da7b6f0a6f43511f578872426c57aca"
   }
  ],
  "status": "running (GitHub Actions)"
