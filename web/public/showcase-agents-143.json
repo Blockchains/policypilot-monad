@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T20:59:24.728Z",
+ "updatedAt": "2026-11-30T21:09:35.148Z",
  "totals": {
-  "allowed": 7604,
+  "allowed": 7605,
   "blocked": 1453,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 917,
+   "allowed": 918,
    "blocked": 556
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T21:09:35.129Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x5a388639813329db39d36a9207302cd54078ee4c1c1128d5457240cd4fbedf38"
+  },
   {
    "ts": "2026-11-30T20:59:24.710Z",
    "persona": "tipper",
@@ -609,14 +617,6 @@
    "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x0632014c8a14a881871b19b65d7032d3e90666a45b1d44fc9d0472b52c468dab"
-  },
-  {
-   "ts": "2026-11-30T11:26:44.849Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xe1fcf777d6bc4153c1c67d18e61c7a8aaf89585e21b3670855217eed18f4c945"
   }
  ],
  "status": "running (GitHub Actions)"
