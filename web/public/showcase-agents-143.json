@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T18:57:53.748Z",
+ "updatedAt": "2026-11-30T19:08:01.636Z",
  "totals": {
-  "allowed": 7593,
+  "allowed": 7594,
   "blocked": 1452,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 916,
+   "allowed": 917,
    "blocked": 555
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T19:08:01.616Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x5800f5e68efc07f48ff3cada67b66739ce0c0188cdcbd463892087c0516ad008"
+  },
   {
    "ts": "2026-11-30T18:57:53.728Z",
    "persona": "tipper",
@@ -608,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Rogue agent agent",
    "status": "allowed",
    "tx": "0x45b5f0a6540caabf7ebbd86e22685c2db14adc0b329434fd2557c419931b661b"
-  },
-  {
-   "ts": "2026-11-30T09:25:11.670Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xfacfd18ab9186c6e79672ea52fca95e2af6fbe287d57e7561cc1d4b129b80506"
   }
  ],
  "status": "running (GitHub Actions)"
