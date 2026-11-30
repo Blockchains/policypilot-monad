@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T21:29:57.226Z",
+ "updatedAt": "2026-11-30T21:40:08.412Z",
  "totals": {
   "allowed": 7607,
-  "blocked": 1453,
+  "blocked": 1454,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 665,
-   "blocked": 897
+   "blocked": 898
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T21:40:08.393Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x126b72bdda8f3dbeba7902c34a6fdf9d9123e675ab537bd07d97a7a6fe0bdcc3"
+  },
   {
    "ts": "2026-11-30T21:29:57.206Z",
    "persona": "dca",
@@ -608,15 +617,6 @@
    "label": "Payroll pays 0.01 MON to the DCA bot agent",
    "status": "allowed",
    "tx": "0x2532aac38f868cd4f2795277cb801aaf7626e319a0d4f27be314edeeca246e45"
-  },
-  {
-   "ts": "2026-11-30T11:57:13.270Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xf9d116448256da36bbc168906b751ee3d70549a323237141957ecbb78628f2d5)",
-   "tx": "0xd7c807a5b184b2db71d863ac5b9e1156fa7bc33c8cf66a38240c9e0b3f04bac5"
   }
  ],
  "status": "running (GitHub Actions)"
