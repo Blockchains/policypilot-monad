@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-11-30T02:43:13.905Z",
+ "updatedAt": "2026-11-30T02:53:21.536Z",
  "totals": {
-  "allowed": 7506,
+  "allowed": 7507,
   "blocked": 1442,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 904,
+   "allowed": 905,
    "blocked": 551
   }
  ],
  "recent": [
+  {
+   "ts": "2026-11-30T02:53:21.520Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x38e38825baf3502acee0e19782421dbd07bee7fe99f086f9de442756cb127595"
+  },
   {
    "ts": "2026-11-30T02:43:13.884Z",
    "persona": "tipper",
@@ -607,14 +615,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x55815f749c4a2fd345cde7e5237ebf00eefb0fbe63579bd860d7036dac10d6d5"
-  },
-  {
-   "ts": "2026-11-29T17:29:40.394Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0xa8c798328a43efc20debfdd1bbb087cc84ca20be8d14b0e383a308e46c93ca08"
   }
  ],
  "status": "running (GitHub Actions)"
