@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T03:08:46.336Z",
+ "updatedAt": "2026-12-01T03:18:59.828Z",
  "totals": {
-  "allowed": 7638,
+  "allowed": 7639,
   "blocked": 1456,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1348,
+   "allowed": 1349,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T03:18:59.809Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0xc0e26dde0212db312e279462bb0fd61c0a68cebb90dcbafd37fea65ac725325a"
+  },
+  {
+   "ts": "2026-12-01T03:18:52.114Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009953282884523539. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xc3eedfba064466ff9a83cc2b0add0c0fd367be86e36f6eba24b745634486da7f"
+  },
+  {
+   "ts": "2026-12-01T03:18:50.683Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000049594812138658 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xd76269bc3b3ca9b7ea1b723697358c247b44e2ae4ad438a82efc82bff97f2136"
+  },
   {
    "ts": "2026-12-01T03:08:46.314Z",
    "persona": "tester",
@@ -592,30 +616,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0xcac2515433f2e753548d10fc2483374581145c334d658c5dbe6a3b5d320a3e8f"
-  },
-  {
-   "ts": "2026-11-30T18:17:23.817Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Tipper agent",
-   "status": "allowed",
-   "tx": "0x4e9025283c17747a4d982e0dcc9aeb585e27e3ee8894eabf082dddf4797b8529"
-  },
-  {
-   "ts": "2026-11-30T18:07:16.056Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
-   "status": "allowed",
-   "tx": "0xbe6af63c56316019cc107e173f0e5b52b5d65cdf3202702dc545fab32baf1e7f"
-  },
-  {
-   "ts": "2026-11-30T17:57:09.126Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Payroll agent",
-   "status": "allowed",
-   "tx": "0x57efcceaaf843968119288c8ca441d777f6a837c48fdfefbedfdd20cb9074792"
   }
  ],
  "status": "running (GitHub Actions)"
