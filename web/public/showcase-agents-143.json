@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T16:13:24.843Z",
+ "updatedAt": "2026-12-01T16:23:29.519Z",
  "totals": {
   "allowed": 7708,
-  "blocked": 1464,
+  "blocked": 1465,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 932,
-   "blocked": 560
+   "blocked": 561
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T16:23:29.506Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x210455f0e76e365f6ef468918509bd22527d7da6ffe61bce74c6fce1da476528)",
+   "tx": "0x1a7ebfb006e584bbb9adba9229c07f436201a072ac59c1eb9b8f2afab97393f9"
+  },
   {
    "ts": "2026-12-01T16:13:24.825Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0xa09d061264163468f660c10b807b02dec1156e545a77f0fe778ca9f9f20d96f6"
-  },
-  {
-   "ts": "2026-12-01T07:22:35.758Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001604 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x82115a34a883040d142dca1ca49f552519d04aaa5286c3d54d48d6ef0be35e98"
   }
  ],
  "status": "running (GitHub Actions)"
