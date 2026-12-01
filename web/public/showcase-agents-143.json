@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T15:53:06.868Z",
+ "updatedAt": "2026-12-01T16:03:18.125Z",
  "totals": {
   "allowed": 7707,
-  "blocked": 1463,
+  "blocked": 1464,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 677,
-   "blocked": 903
+   "blocked": 904
   },
   {
    "id": "dca1",
@@ -132,6 +132,23 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T16:03:18.108Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x088d1f22d02eec6015aa47fd04e6855ff2209afaa2531ab2cbe339a70817cc6c"
+  },
+  {
+   "ts": "2026-12-01T16:03:11.201Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010024703635495797 → 0.010014161258029336. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x996b2af418b1a642c4fa845d23f6b1e2004c4bff975c6c7fd2b915c6ec72555e"
+  },
   {
    "ts": "2026-12-01T15:53:06.853Z",
    "persona": "dca",
@@ -599,23 +616,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x9b781b7fc97692772341214c22087dd4e51adbec04f15adf6c631c32ba690bb1"
-  },
-  {
-   "ts": "2026-12-01T07:02:24.094Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0x640a10f3e17fbb7d4df76600f5b01cda1b1617547da539b173465084d18ef031"
-  },
-  {
-   "ts": "2026-12-01T06:52:17.891Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x681e46da99f4bb112934ad659fd724e2f6fa5486c660a859689cedfcb9e1b1fd"
   }
  ],
  "status": "running (GitHub Actions)"
