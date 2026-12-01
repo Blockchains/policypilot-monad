@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T08:03:11.691Z",
+ "updatedAt": "2026-12-01T08:13:17.016Z",
  "totals": {
   "allowed": 7664,
-  "blocked": 1459,
+  "blocked": 1460,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 926,
-   "blocked": 558
+   "blocked": 559
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T08:13:16.996Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x8e69e3e7dc414217ea017e01d9cafbb1a4d46e0177ddb4dffd86c51daaaca3c0)",
+   "tx": "0x7790ae45d7ec4707ed12568053082a07a22c6371ceb2dd2d4a5d8f22d264ed43"
+  },
   {
    "ts": "2026-12-01T08:03:11.670Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x784c64a87cb9b3bd4426c09f2b9781f08e0f7f7f238577ceb85c7d64edb03c5e"
-  },
-  {
-   "ts": "2026-11-30T23:42:20.123Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Tipper agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x8c028516e56ed04582c5d119681e488beb51f6e3f2521b5f6b33e971cd892815"
   }
  ],
  "status": "running (GitHub Actions)"
