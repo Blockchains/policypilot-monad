@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T09:44:29.954Z",
+ "updatedAt": "2026-12-01T09:54:38.615Z",
  "totals": {
   "allowed": 7673,
-  "blocked": 1460,
+  "blocked": 1461,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 673,
-   "blocked": 901
+   "blocked": 902
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T09:54:38.592Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x826751dea762a364fd924fe08aaf096e9883dcf0b93cbda1a77121211e68a290"
+  },
   {
    "ts": "2026-12-01T09:44:29.935Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0xbfae3dfd3c4455b12aecc75861007f4c3afdf1a55dc3e4f9fc4cad2e61e4a207"
-  },
-  {
-   "ts": "2026-12-01T01:13:27.972Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
-   "status": "allowed",
-   "tx": "0x7ff40a6c6d0f8a3eda0a3173fc7b89431789425278ee241c5be84b0658ce94ed"
   }
  ],
  "status": "running (GitHub Actions)"
