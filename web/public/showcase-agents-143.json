@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T12:06:42.837Z",
+ "updatedAt": "2026-12-01T12:16:52.505Z",
  "totals": {
   "allowed": 7686,
-  "blocked": 1461,
+  "blocked": 1462,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 929,
-   "blocked": 559
+   "blocked": 560
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T12:16:52.484Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x627d5cab2a7ac4e0556f4b2cdf4b6273c0d605c19239469cd07813a23d8edd50)",
+   "tx": "0x4bee74b9ce0f3b970b88ec53e168b0ac072274fafdb0cc056a2df58a1d227eb3"
+  },
   {
    "ts": "2026-12-01T12:06:42.818Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Added 0.000049594812138658 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0xd76269bc3b3ca9b7ea1b723697358c247b44e2ae4ad438a82efc82bff97f2136"
-  },
-  {
-   "ts": "2026-12-01T03:08:46.314Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0xb9f5945c835dcd74a28677ed4ed9af60bf50b6effcf2f7c132dbc1ddbf9807a6"
   }
  ],
  "status": "running (GitHub Actions)"
