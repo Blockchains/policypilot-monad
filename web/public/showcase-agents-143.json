@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T08:33:28.312Z",
+ "updatedAt": "2026-12-01T08:43:33.597Z",
  "totals": {
-  "allowed": 7666,
+  "allowed": 7667,
   "blocked": 1460,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1349,
+   "allowed": 1350,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T08:43:33.578Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot unwraps 0.126203440629545719 WMON → MON",
+   "status": "allowed",
+   "tx": "0x32604f25a5cb15248bfd052a89095a3a80dc43bb266141e70bc13fbfbd3f361d"
+  },
   {
    "ts": "2026-12-01T08:33:28.292Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010026305089005953 → 0.009999801935589822. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0x22866ae1079a9593e0442b93b12df2941e521472c65dc0cf397f694d94af1fb2"
-  },
-  {
-   "ts": "2026-12-01T00:12:49.503Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x241bcbbe0cbb65da48891ca5d76f59032f46fc659d3420f77548c250505d1581)",
-   "tx": "0x163ded7e40413ffd8f1905700ea9704c67f96a644d61cb0ee9ed657793afb465"
   }
  ],
  "status": "running (GitHub Actions)"
