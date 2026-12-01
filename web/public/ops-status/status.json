@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updatedAt": "2026-12-01T00:58:59.000Z",
- "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/46549603388",
+ "updatedAt": "2026-12-01T01:13:08.000Z",
+ "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/46551520814",
  "note": "ALPHA. Health of every GitHub job (no box needed). Written by ops-watchdog.yml (meta-watchdog) every ~15 min.",
  "summary": {
   "jobs": 12,
-  "ok": 10,
-  "late": 2,
+  "ok": 9,
+  "late": 3,
   "stuck": 2,
   "disabled": 0
  },
@@ -25,16 +25,16 @@
    "failStreak": 0,
    "active": 1,
    "running": true,
-   "lastSuccessAt": "2026-12-01T00:56:51.000Z",
+   "lastSuccessAt": "2026-12-01T01:10:59.000Z",
    "lastSuccessAgeMin": 2,
    "lastRun": {
-    "id": 46549338044,
+    "id": 46551259005,
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]",
     "status": "in_progress",
     "conclusion": null,
-    "createdAt": "2026-12-01T00:56:47Z",
-    "url": "https://github.com/Blockchains/policypilot-monad/actions/runs/46549338044"
+    "createdAt": "2026-12-01T01:10:56Z",
+    "url": "https://github.com/Blockchains/policypilot-monad/actions/runs/46551259005"
    }
   },
   {
@@ -52,7 +52,7 @@
    "active": 1,
    "running": true,
    "lastSuccessAt": "2026-12-01T00:49:35.000Z",
-   "lastSuccessAgeMin": 9,
+   "lastSuccessAgeMin": 24,
    "lastRun": {
     "id": 46548358496,
     "event": "workflow_dispatch",
@@ -78,7 +78,7 @@
    "active": 1,
    "running": true,
    "lastSuccessAt": "2026-12-01T00:47:48.000Z",
-   "lastSuccessAgeMin": 11,
+   "lastSuccessAgeMin": 25,
    "lastRun": {
     "id": 46548120305,
     "event": "workflow_dispatch",
@@ -104,7 +104,7 @@
    "active": 0,
    "running": false,
    "lastSuccessAt": "2026-12-01T00:53:49.000Z",
-   "lastSuccessAgeMin": 5,
+   "lastSuccessAgeMin": 19,
    "lastRun": {
     "id": 46548874811,
     "event": "workflow_dispatch",
@@ -130,7 +130,7 @@
    "active": 0,
    "running": false,
    "lastSuccessAt": "2026-11-30T16:05:45.000Z",
-   "lastSuccessAgeMin": 533,
+   "lastSuccessAgeMin": 547,
    "lastRun": {
     "id": 46457832409,
     "event": "schedule",
@@ -156,7 +156,7 @@
    "active": 2,
    "running": true,
    "lastSuccessAt": "2026-11-30T20:34:44.000Z",
-   "lastSuccessAgeMin": 264,
+   "lastSuccessAgeMin": 278,
    "lastRun": {
     "id": 46539595827,
     "event": "schedule",
@@ -182,7 +182,7 @@
    "active": 1,
    "running": true,
    "lastSuccessAt": "2026-12-01T00:32:09.000Z",
-   "lastSuccessAgeMin": 27,
+   "lastSuccessAgeMin": 41,
    "lastRun": {
     "id": 46545993738,
     "event": "workflow_dispatch",
@@ -201,14 +201,14 @@
    "mode": "redispatch",
    "chain": "hourly cron + watchdog",
    "maxAgeMin": 150,
-   "state": "ok",
+   "state": "late",
    "stuck": false,
-   "dispatch": false,
+   "dispatch": true,
    "failStreak": 0,
    "active": 0,
    "running": false,
    "lastSuccessAt": "2026-11-30T22:33:13.000Z",
-   "lastSuccessAgeMin": 146,
+   "lastSuccessAgeMin": 160,
    "lastRun": {
     "id": 46528001317,
     "event": "schedule",
@@ -217,7 +217,8 @@
     "conclusion": "success",
     "createdAt": "2026-11-30T22:31:49Z",
     "url": "https://github.com/Blockchains/policypilot-monad/actions/runs/46528001317"
-   }
+   },
+   "dispatched": "2026-12-01T01:13:13.600Z"
   },
   {
    "id": "ops-watchdog",
@@ -233,16 +234,16 @@
    "failStreak": 0,
    "active": 1,
    "running": true,
-   "lastSuccessAt": "2026-12-01T00:58:48.000Z",
+   "lastSuccessAt": "2026-12-01T01:12:55.000Z",
    "lastSuccessAgeMin": 0,
    "lastRun": {
-    "id": 46549603388,
+    "id": 46551520814,
     "event": "workflow_dispatch",
     "actor": "github-actions[bot]",
     "status": "in_progress",
     "conclusion": null,
-    "createdAt": "2026-12-01T00:58:45Z",
-    "url": "https://github.com/Blockchains/policypilot-monad/actions/runs/46549603388"
+    "createdAt": "2026-12-01T01:12:52Z",
+    "url": "https://github.com/Blockchains/policypilot-monad/actions/runs/46551520814"
    }
   },
   {
@@ -260,7 +261,7 @@
    "active": 0,
    "running": false,
    "lastSuccessAt": "2026-12-01T00:31:59.000Z",
-   "lastSuccessAgeMin": 27,
+   "lastSuccessAgeMin": 41,
    "lastRun": {
     "id": 46545828279,
     "event": "workflow_dispatch",
@@ -324,7 +325,9 @@
    }
   }
  ],
- "actions": [],
+ "actions": [
+  "re-dispatched research-tape.yml (last success 2026-11-30T22:33:13.000Z)"
+ ],
  "humanDispatches24h": {
   "windowH": 24,
   "count": 0,
