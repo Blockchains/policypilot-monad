@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T01:43:59.158Z",
+ "updatedAt": "2026-12-01T01:54:07.774Z",
  "totals": {
-  "allowed": 7629,
+  "allowed": 7630,
   "blocked": 1456,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1346,
+   "allowed": 1347,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T01:54:07.757Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0xd569eeb54771e5c3f25017ea237b065442a93c1ed45f7682b12aba04d7b4c6c2"
+  },
   {
    "ts": "2026-12-01T01:43:59.140Z",
    "persona": "rogue",
@@ -608,15 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x3f0377d4ebc0392abc60897af3d82ad8fac59fa6c2cc0e90cfbb48b83b00c938"
-  },
-  {
-   "ts": "2026-11-30T16:05:40.704Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xfc0e258618fef8a4d1378fcb5b6f1229f026e73c7c1cc5de8024e9a752d1bc47)",
-   "tx": "0x3f585dfc8cd69876232da066087f4ce8e077273169e686164c95b50cf6315aa7"
   }
  ],
  "status": "running (GitHub Actions)"
