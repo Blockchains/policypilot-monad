@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T00:12:49.518Z",
+ "updatedAt": "2026-12-01T00:23:01.211Z",
  "totals": {
-  "allowed": 7621,
+  "allowed": 7622,
   "blocked": 1455,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1261,
+   "allowed": 1262,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-01T00:23:01.193Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
+   "status": "allowed",
+   "tx": "0xc5ca1191c994e4cbf4d76cede5fad9cc9195ffce870573f924d746c7776821b3"
+  },
+  {
+   "ts": "2026-12-01T00:22:53.682Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010026305089005953 → 0.009999801935589822. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x22866ae1079a9593e0442b93b12df2941e521472c65dc0cf397f694d94af1fb2"
+  },
   {
    "ts": "2026-12-01T00:12:49.503Z",
    "persona": "tester",
@@ -601,22 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x816de5ae8e8c2adf4ccb2e79a51b047d0ed96ff24eaf8053bbce0db372dab3f1"
-  },
-  {
-   "ts": "2026-11-30T14:39:26.467Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0xe3bfe34dde090400fb7df31146507d5d252928f28bd97f005ce1504fa0f1a3b0"
-  },
-  {
-   "ts": "2026-11-30T14:29:16.685Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Tipper agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x638370841b726e16a052e157ee9b2cb3ad4f204ed732ac40066c628683264089"
   }
  ],
  "status": "running (GitHub Actions)"
