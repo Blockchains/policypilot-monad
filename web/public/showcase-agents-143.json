@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T05:23:54.365Z",
+ "updatedAt": "2026-12-02T05:34:05.067Z",
  "totals": {
-  "allowed": 7778,
+  "allowed": 7779,
   "blocked": 1472,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,27 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 941,
+   "allowed": 942,
    "blocked": 564
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T05:34:05.048Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x4f4a350d196becd871123f56c64bc6578505a57e478fe1a8d9ae0476f4cdc57e"
+  },
+  {
+   "ts": "2026-12-02T05:33:57.929Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010046207746073041 → 0.009996946353398352. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x7fffa59547840098ee3c3bd079f46abf86bfbc21451716908c9cd9b56c5d3782"
+  },
   {
    "ts": "2026-12-02T05:23:54.346Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009958542555739791. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0x09b2da0dbe80c1d5fbe12f2635f65cd197faaa02fd16129c1c0698defa6fde97"
-  },
-  {
-   "ts": "2026-12-01T21:38:03.441Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Added 0.000023827589467399 MON so the clip pool can run the larger size",
-   "status": "topped",
-   "tx": "0x569a3e172f64467ab5cf3db7c593792a331e733df97ec75d2335dda1226ea14b"
-  },
-  {
-   "ts": "2026-12-01T21:27:59.857Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
-   "status": "allowed",
-   "tx": "0xb8a4b842c5a6199d805382271fe69384a74057533a0b396e14971c1859a24fd2"
   }
  ],
  "status": "running (GitHub Actions)"
