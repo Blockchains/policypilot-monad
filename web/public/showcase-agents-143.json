@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T10:27:06.304Z",
+ "updatedAt": "2026-12-02T10:37:16.837Z",
  "totals": {
-  "allowed": 7805,
+  "allowed": 7806,
   "blocked": 1475,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1379,
+   "allowed": 1380,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T10:37:16.825Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0x6062ab58994e719d71c36e330317e657542b73a9346e430102a2fb37fa311eac"
+  },
+  {
+   "ts": "2026-12-02T10:37:09.004Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010008736052332894 → 0.010073840702880271. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xfca8e87938d3214f2b7f4061f8530e34aee0ab53c12e8f07c32e65368961009a"
+  },
   {
    "ts": "2026-12-02T10:27:06.293Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x4ffd43ee6824a4f9603937ed35d51daa8b6e0dd4689f6903ad68243a97a847fc"
-  },
-  {
-   "ts": "2026-12-02T02:11:38.412Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x19b2dbfed1dc71f303f72056380f762211e09b8006580dd941d7c10824ef823c"
-  },
-  {
-   "ts": "2026-12-02T02:01:32.656Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x64ca1f16178b0ca42cbd8f3d7ea6d759316d56c6c894a01bfbe853d081745d74"
   }
  ],
  "status": "running (GitHub Actions)"
