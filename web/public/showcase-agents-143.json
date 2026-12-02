@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T11:47:55.711Z",
+ "updatedAt": "2026-12-02T11:58:04.771Z",
  "totals": {
-  "allowed": 7813,
+  "allowed": 7814,
   "blocked": 1475,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1297,
+   "allowed": 1298,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T11:58:04.760Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
+   "status": "allowed",
+   "tx": "0x7326b09dc077f095836714b7d2a4edf569bf3ab8bee012ebff56d4579f29472d"
+  },
+  {
+   "ts": "2026-12-02T11:57:57.978Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010073840702880271 → 0.010029203588958031. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xae2b160ee9fa553abd0a73727140bd12f9d69773986bc551807cfc7e8ce6f366"
+  },
   {
    "ts": "2026-12-02T11:47:55.700Z",
    "persona": "tester",
@@ -600,22 +616,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x6008d9668895b68872016d86bce2a55d825ed91d45ca63955a95b8e57d3f50b0"
-  },
-  {
-   "ts": "2026-12-02T03:22:24.979Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0xf9c7c61afaf462fcf5527c75a0eacde8942e9225a8d1ab8a4ab96f128acff48a"
-  },
-  {
-   "ts": "2026-12-02T03:12:18.615Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Tipper agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xfb56f3c9eec9c1cb1bd24814d3ee0438728714486655350c176031fa80a7994a"
   }
  ],
  "status": "running (GitHub Actions)"
