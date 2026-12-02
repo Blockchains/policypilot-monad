@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T03:22:24.997Z",
+ "updatedAt": "2026-12-02T03:32:29.617Z",
  "totals": {
-  "allowed": 7768,
+  "allowed": 7769,
   "blocked": 1470,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 940,
+   "allowed": 941,
    "blocked": 563
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T03:32:29.598Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x6008d9668895b68872016d86bce2a55d825ed91d45ca63955a95b8e57d3f50b0"
+  },
   {
    "ts": "2026-12-02T03:22:24.979Z",
    "persona": "tipper",
@@ -607,14 +615,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010014161258029336 → 0.009976172410532601. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0x1bae34f8aafc9bba9043798e97fd86e369c474f94e9b3dee44d421d24a92727c"
-  },
-  {
-   "ts": "2026-12-01T19:16:11.741Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot agent",
-   "status": "allowed",
-   "tx": "0x48648bc4b06e4b9c5c0c3697abb30451a56d06bec687f957d25f3c6d9f766f9e"
   }
  ],
  "status": "running (GitHub Actions)"
