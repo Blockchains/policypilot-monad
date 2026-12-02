@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T20:15:34.958Z",
+ "updatedAt": "2026-12-02T20:25:43.885Z",
  "totals": {
-  "allowed": 7859,
+  "allowed": 7860,
   "blocked": 1480,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 695,
+   "allowed": 696,
    "blocked": 913
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T20:25:43.871Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x6357a359bb5a736a5e17359a8894b02f5f7804e3b6a5e2fbfb92e74120a321ee"
+  },
   {
    "ts": "2026-12-02T20:15:34.943Z",
    "persona": "dca",
@@ -608,14 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010073840702880271 → 0.010029203588958031. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xae2b160ee9fa553abd0a73727140bd12f9d69773986bc551807cfc7e8ce6f366"
-  },
-  {
-   "ts": "2026-12-02T11:47:55.700Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0xff3e10f9d8389e25451f3d2d25192f1b5c5215b074027b0ccc4907b5bceb8c02"
   }
  ],
  "status": "running (GitHub Actions)"
