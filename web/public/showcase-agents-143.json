@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T01:00:34.918Z",
+ "updatedAt": "2026-12-02T01:10:44.894Z",
  "totals": {
   "allowed": 7755,
-  "blocked": 1469,
+  "blocked": 1470,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 683,
-   "blocked": 906
+   "blocked": 907
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T01:10:44.876Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x30a17f77bb8c4771ca1147b23e1793e95362bdc47993abee158efa36c2837a37"
+  },
   {
    "ts": "2026-12-02T01:00:34.903Z",
    "persona": "dca",
@@ -608,14 +617,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0x210455f0e76e365f6ef468918509bd22527d7da6ffe61bce74c6fce1da476528)",
    "tx": "0x1a7ebfb006e584bbb9adba9229c07f436201a072ac59c1eb9b8f2afab97393f9"
-  },
-  {
-   "ts": "2026-12-01T16:13:24.825Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0xbada3f445ff287eb691701b86af4bef93fefd34a757847a9e1f0b3def039bb37"
   }
  ],
  "status": "running (GitHub Actions)"
