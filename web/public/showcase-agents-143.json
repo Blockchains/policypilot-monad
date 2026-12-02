@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T01:41:14.528Z",
+ "updatedAt": "2026-12-02T01:51:27.173Z",
  "totals": {
-  "allowed": 7758,
+  "allowed": 7759,
   "blocked": 1470,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1287,
+   "allowed": 1288,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T01:51:27.155Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Rogue agent agent",
+   "status": "allowed",
+   "tx": "0x90def96fbf3913c73307c4668ece76f52d162aa4d0cfa3541ea573235f7b47d4"
+  },
+  {
+   "ts": "2026-12-02T01:51:19.005Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009980771839993493. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xae254d5cd1627746e96ab68ecafb424178b16ddb7737a78ee3f426bd40ebcc5d"
+  },
+  {
+   "ts": "2026-12-02T01:51:17.699Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000028159211346291 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x8183704792c9650771b3b147e10b080faa919f0f5c89a20a467d0ebc1a91af02"
+  },
   {
    "ts": "2026-12-02T01:41:14.510Z",
    "persona": "dca1",
@@ -592,30 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x969ce91dc043fe62a6a782284477e3f574a38cfa985ece2edd6401ae378e18d0"
-  },
-  {
-   "ts": "2026-12-01T17:14:06.666Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0xbad4efe4e4d296b8069e08a3a2ac4e5ae2be566892cff103eee663e3c717f755"
-  },
-  {
-   "ts": "2026-12-01T17:03:55.933Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xe1bc3e692b0b96e7263b055218e81d9a67b2f29107721808821d062f82db725e"
-  },
-  {
-   "ts": "2026-12-01T16:53:45.883Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xcc4347211b08d75858cdecc62c33621570f956f2dac2a272813633cff651fbee"
   }
  ],
  "status": "running (GitHub Actions)"
