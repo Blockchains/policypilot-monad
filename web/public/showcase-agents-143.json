@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T07:05:05.664Z",
+ "updatedAt": "2026-12-02T07:15:10.066Z",
  "totals": {
   "allowed": 7788,
-  "blocked": 1472,
+  "blocked": 1473,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 687,
-   "blocked": 908
+   "blocked": 909
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T07:15:10.055Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x9cbf4704f14e5766a616d1462a03f572add726fe8d28efb7999f9c96609a4ec3"
+  },
   {
    "ts": "2026-12-02T07:05:05.654Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0xf53c30b1a665083ef22d39abe83bb69a562c47d83debb7b9a4359ea33a3615dd"
-  },
-  {
-   "ts": "2026-12-01T23:09:14.113Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009989245042174094. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x5e66aa34852d3d58098bdb4f00e30df30b7754c7ede64ce15f9db886cbbd58af"
   }
  ],
  "status": "running (GitHub Actions)"
