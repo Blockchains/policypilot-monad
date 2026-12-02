@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T23:38:09.907Z",
+ "updatedAt": "2026-12-02T23:48:18.860Z",
  "totals": {
-  "allowed": 7877,
+  "allowed": 7878,
   "blocked": 1482,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 955,
+   "allowed": 956,
    "blocked": 568
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T23:48:18.835Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0xeee907d104fff57540b20dd7dad927d4ba6169eaf11072442bc93b269d6dea5e"
+  },
   {
    "ts": "2026-12-02T23:38:09.893Z",
    "persona": "tipper",
@@ -608,14 +616,6 @@
    "label": "DCA bot unwraps 0.13018248095842966 WMON → MON",
    "status": "allowed",
    "tx": "0x9193149eae578f380ee3dacc61873ea40e08fa3af645757890deb0969042bdfc"
-  },
-  {
-   "ts": "2026-12-02T15:02:03.765Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Tipper agent",
-   "status": "allowed",
-   "tx": "0x98b88b66e477b1571552256c0d642ae7e5c37cecbd62b6fd1c6a89f27d38299d"
   }
  ],
  "status": "running (GitHub Actions)"
