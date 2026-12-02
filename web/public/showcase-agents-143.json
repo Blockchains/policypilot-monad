@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-01T23:59:51.115Z",
+ "updatedAt": "2026-12-02T00:10:04.045Z",
  "totals": {
-  "allowed": 7750,
+  "allowed": 7751,
   "blocked": 1468,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 682,
+   "allowed": 683,
    "blocked": 906
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T00:10:04.027Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x9d3978cd2b3fa0c82476dde53b84c4725595c2b96d594fc60fe8d9bee426f5a2"
+  },
+  {
+   "ts": "2026-12-02T00:09:56.223Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01 → 0.009971840788653709. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xde7abba9470683b9da22ac5cf201384ab2e271b9933315b8007c771b0e6df3ee"
+  },
+  {
+   "ts": "2026-12-02T00:09:54.512Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000010754957825906 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xfed884358da780455a1d23b0a292aa1d4f0a3e9b630d0be3035346b64e67cbda"
+  },
   {
    "ts": "2026-12-01T23:59:51.100Z",
    "persona": "dca",
@@ -592,30 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x1ec436110f1d79aadeddec87757e84944828be970f41a9be2a1a8f78595743b9"
-  },
-  {
-   "ts": "2026-12-01T15:22:46.401Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x5a30ffa0b53a5c6d48c6f8fd802576e30c0377873bade5a9412812447816b77a"
-  },
-  {
-   "ts": "2026-12-01T15:12:41.213Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0xdf9d5031e050725e974ed6b64036233537dd1c102b066c096268d4a4a5edcd08"
-  },
-  {
-   "ts": "2026-12-01T15:02:34.241Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x7c8bcb9366d6d4e38697bafe1768aa6840aaf9978b3be3978f43f83fa355eb39"
   }
  ],
  "status": "running (GitHub Actions)"
