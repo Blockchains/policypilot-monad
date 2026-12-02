@@ -1,34 +1,48 @@
 {
   "label": "PolicyPilot showcase agents (operated by the team)",
   "note": "ALPHA / UNAUDITED. Heartbeat of the box-free ops jobs (agent-refill every 30 min, daily-sweep once a day, ops-watchdog hourly).",
-  "updatedAt": "2026-12-02T04:08:17Z",
+  "updatedAt": "2026-12-02T04:13:42Z",
   "deployer": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
   "sweep": {
-    "at": "2026-12-01T04:10:21.732Z",
-    "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/46573708382",
+    "at": "2026-12-02T04:13:41.825Z",
+    "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/46808255894",
     "event": "workflow_dispatch",
     "txs": [
       {
-        "id": "staker",
+        "id": "dca",
+        "kind": "vault-sweep",
+        "amountMon": "0.061366964960089133",
+        "hash": "0x0c21a2090fdb1477c989db1895514e077cd5d0d909853915881080e7eedcb587",
+        "status": "success"
+      },
+      {
+        "id": "dca1",
+        "kind": "vault-sweep",
+        "amountMon": "0.108030412399223158",
+        "hash": "0x0c0a0fff8524483c1fd68b60c38268a948c3401a6972d60d2e265bd11dc3fa3f",
+        "status": "success"
+      },
+      {
+        "id": "rebalancer",
         "kind": "refiller.refill(true)",
         "amountMon": "",
-        "hash": "0xfd04b2f899508277d994e43e857eaad2749f6b003898d315caf53efd09374939",
+        "hash": "0xdaed05941312deec08fb7e51737fa77261ce27b8edb0f361ea788cf8b619e3f3",
         "status": "success"
       }
     ],
-    "vaultsSweptMon": "0",
-    "deployerBefore": "76.34594438732471296",
-    "deployerAfter": "76.34594438732471296",
-    "floatBefore": "1132.873002145956120412",
-    "floatAfter": "1129.12226012861898179",
-    "refill": "refill(true) by staker: success",
+    "vaultsSweptMon": "0.169397377359312291",
+    "deployerBefore": "76.41594438732471296",
+    "deployerAfter": "76.585341764684025251",
+    "floatBefore": "1129.12226012861898179",
+    "floatAfter": "1125.435287900106577852",
+    "refill": "refill(true) by rebalancer: success",
     "problems": [],
     "vaults": [
       {
         "id": "dca",
         "vault": "0x9F776CE2aCcD8e466ebbB8710a088C2004061e9f",
         "mon": "1",
-        "swept": "0",
+        "swept": "0.061366964960089133",
         "paused": false
       },
       {
@@ -56,7 +70,7 @@
         "id": "dca1",
         "vault": "0xAd6a379B6A0635aBcb8985eca6F68C6410220903",
         "mon": "1",
-        "swept": "0",
+        "swept": "0.108030412399223158",
         "paused": false
       },
       {
