@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-02T06:44:52.662Z",
+ "updatedAt": "2026-12-02T06:55:01.165Z",
  "totals": {
-  "allowed": 7786,
+  "allowed": 7787,
   "blocked": 1472,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1292,
+   "allowed": 1293,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-02T06:55:01.153Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Policy tester agent",
+   "status": "allowed",
+   "tx": "0xa12c14eb8a60c0b26ce5668670f085c837f92344428cd80c671a7eb4f4198dcb"
+  },
+  {
+   "ts": "2026-12-02T06:54:55.327Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.01 → 0.010064396743757183. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xddce0e2a288ba7baac4a7513a4bb7781b82713367a650998d1bf2aad22afb7e4"
+  },
+  {
+   "ts": "2026-12-02T06:54:54.613Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000003053646601648 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xa61db7584b8f8f88ec7ff7c6f79e8da167c8b9442c99df8f4e19c3f40f576c55"
+  },
   {
    "ts": "2026-12-02T06:44:52.645Z",
    "persona": "dca1",
@@ -591,30 +615,6 @@
    "label": "Added 0.000041457444260209 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0x03ec4820394ca808fe3448427fc7f2966aa43927930420bcca74138017174830"
-  },
-  {
-   "ts": "2026-12-01T22:59:08.161Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001179 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x439b1221fda67e3cdf6c69174759ed8cb9cc066f52e079f6554354b95a9daa10"
-  },
-  {
-   "ts": "2026-12-01T22:48:58.533Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x702b353a4b1c6762a04d75fb15532de731bfe5e5301574fffa1bd47e72447788"
-  },
-  {
-   "ts": "2026-12-01T22:38:49.337Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001181 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x2776c1ee116f2f8aeeda5d985b085205e80b1118c598e9dbc419dc5ba2e79690"
   }
  ],
  "status": "running (GitHub Actions)"
