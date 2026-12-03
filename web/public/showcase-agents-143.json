@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T09:36:38.274Z",
+ "updatedAt": "2026-12-03T09:46:50.909Z",
  "totals": {
-  "allowed": 7930,
+  "allowed": 7931,
   "blocked": 1488,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1300,
+   "allowed": 1301,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T09:46:50.891Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Rogue agent agent",
+   "status": "allowed",
+   "tx": "0x423adc4a34f61506488bdc58da1d97ea128e87590bb68cfeb1fc58541ab00fb5"
+  },
+  {
+   "ts": "2026-12-03T09:46:43.425Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009997007554357147. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x2a6ce7024fccc80937efbb9d16bd79d8d57acb8ac68c83112066abb88d8dfa65"
+  },
+  {
+   "ts": "2026-12-03T09:46:42.022Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000032131800360958 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xea5c90b012302dbe063722749606cd41eda437161452ada1e4660aabe599e8cc"
+  },
   {
    "ts": "2026-12-03T09:36:38.256Z",
    "persona": "rogue",
@@ -592,31 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x6ad4045fa54fb06060726d8ab5a8c4e6df7965ec8e4a2e4a4a54ec673bd3a505"
-  },
-  {
-   "ts": "2026-12-03T01:09:37.529Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x5b71afea328264bf8c4922824c9a3de48e3268778b249224169590830d87e9ce"
-  },
-  {
-   "ts": "2026-12-03T00:59:26.943Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0xc0c52ae14cf3ce10820b42def81cb088e7195797c7e1960d2b20fe925a88256a"
-  },
-  {
-   "ts": "2026-12-03T00:49:17.598Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xe69261ed56dadef64c10b8b0012c6c30c3ae35a002495820af6ee9bbf6e471d9)",
-   "tx": "0x5991c9722cc2053059b7b594538739520c3b795837ada59bfe3ffc6e904d3e03"
   }
  ],
  "status": "running (GitHub Actions)"
