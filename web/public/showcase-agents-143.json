@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T13:40:21.914Z",
+ "updatedAt": "2026-12-03T13:50:34.272Z",
  "totals": {
-  "allowed": 7951,
+  "allowed": 7952,
   "blocked": 1491,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1304,
+   "allowed": 1305,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T13:50:34.251Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Policy tester agent",
+   "status": "allowed",
+   "tx": "0x9f57eaa1a2ee53787b67c247c7fc393f063c246eefadfc2ae49f35ebcff9b461"
+  },
+  {
+   "ts": "2026-12-03T13:50:26.506Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.01 → 0.01003869427864752. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x51c4d4666ce11be50faa0587ad0a05409cfd0cf028c44cab5bd94ac905eefe16"
+  },
+  {
+   "ts": "2026-12-03T13:50:25.204Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000002992445642853 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x512135731f135f85ee1ec5c4afba64c04e8c1f381ead7ebf5c86c595311b78c3"
+  },
   {
    "ts": "2026-12-03T13:40:21.894Z",
    "persona": "rogue",
@@ -592,31 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Rogue agent agent",
    "status": "allowed",
    "tx": "0x35c35bc9a5f43c112abf7a219a5d531c3504501b1c861af9b55f9862ba1590fc"
-  },
-  {
-   "ts": "2026-12-03T05:02:51.868Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001164 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x93af7e623f5627b56fc31466a3a9630d2ab74d5e387aaa7362d8a3d7637ae1de"
-  },
-  {
-   "ts": "2026-12-03T04:52:46.606Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xf868625ff240a34f713b80a72bc284d0fe9afc1cfceac26c01774003877cebf6)",
-   "tx": "0xaab321b4a505ad93e257cd1f3b45331c3e8951daa7b105ab6b5e5236421b1fa6"
-  },
-  {
-   "ts": "2026-12-03T04:42:41.553Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x0101fc43cd45e1faf70b6bd284f9a9d383eebe6040e602a373d0f8326dbd2e72"
   }
  ],
  "status": "running (GitHub Actions)"
