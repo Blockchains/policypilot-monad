@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T10:27:11.608Z",
+ "updatedAt": "2026-12-03T10:37:16.366Z",
  "totals": {
   "allowed": 7935,
-  "blocked": 1488,
+  "blocked": 1489,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 705,
-   "blocked": 917
+   "blocked": 918
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T10:37:16.350Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x3cef9726f2f05142556edff6fdff482de39a90728cc1544fd8a86ad93b823e34"
+  },
   {
    "ts": "2026-12-03T10:27:11.559Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x6c6a46ac30b131a017908ae82173254b2b50ce8c50abca61894643fe17b3d167"
-  },
-  {
-   "ts": "2026-12-03T01:50:13.463Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.01 → 0.010005322878578894. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x9bebc1f086570e07704a607f5fad5f08d86689d7936f954df8888fc68f3907f5"
   }
  ],
  "status": "running (GitHub Actions)"
