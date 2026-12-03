@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T04:22:31.294Z",
+ "updatedAt": "2026-12-03T04:32:35.795Z",
  "totals": {
   "allowed": 7903,
-  "blocked": 1484,
+  "blocked": 1485,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 701,
-   "blocked": 915
+   "blocked": 916
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T04:32:35.779Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x9082035406fcc3a49e9e76acf7fb26f2c4eb72d17c170fb7cc1927cce6940e9a"
+  },
   {
    "ts": "2026-12-03T04:22:31.278Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x698c1a4d50d91a81ee55965ad1934bb12156956994bdf750ca89f5dd3203cd51"
-  },
-  {
-   "ts": "2026-12-02T19:34:58.090Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x495a781623fdc464984ce8b4731ea9185430b62b4893796724d0ed62e9f4a078"
   }
  ],
  "status": "running (GitHub Actions)"
