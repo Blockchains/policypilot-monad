@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T07:14:37.492Z",
+ "updatedAt": "2026-12-03T07:24:49.607Z",
  "totals": {
-  "allowed": 7918,
+  "allowed": 7919,
   "blocked": 1486,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1395,
+   "allowed": 1396,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T07:24:49.590Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0x76a34367f9eb1a64e8eecd25f39a91e08cfc5c4ebd7d92ffe3077b92f2a3ed3b"
+  },
+  {
+   "ts": "2026-12-03T07:24:41.976Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01 → 0.009967868199639042. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xdf977f6ebb9c8f214f6630ebda135b5d5326675e8812b09ae906390be68fdcdb"
+  },
+  {
+   "ts": "2026-12-03T07:24:40.943Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000039758794701537 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x4529b362f7312c44d4e6c26d62800bd70a8593257e446724c51daabfbd015cee"
+  },
   {
    "ts": "2026-12-03T07:14:37.476Z",
    "persona": "payroll",
@@ -591,31 +615,6 @@
    "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.01 → 0.009965996289947374. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0x1f71b4822055574a02a292e98a428f3620f78f69a518b40c7c9c1faea67bbdc9"
-  },
-  {
-   "ts": "2026-12-02T22:47:33.711Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Added 0.000028786139817473 MON so the clip pool can run the larger size",
-   "status": "topped",
-   "tx": "0xa2380735e72aabe2cc1398428aa782414c0d52973a4355ac614b41b5865b0f6e"
-  },
-  {
-   "ts": "2026-12-02T22:37:29.805Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0x79545f0ac53518d5dfd9528cec12523b191baf69ac86d73c15e5f0b42611c551"
-  },
-  {
-   "ts": "2026-12-02T22:27:20.498Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x674a637a6b8727b1feef2f641f4806591edaefe7609dcdfa49fc4695628b8079"
   }
  ],
  "status": "running (GitHub Actions)"
