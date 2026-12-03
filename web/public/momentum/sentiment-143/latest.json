@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generated": 1796277079,
+ "generated": 1796278768,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
- "callsThisRun": 14,
+ "callsThisRun": 13,
  "calls": {
   "fng": {
    "ok": 1,
@@ -19,7 +19,7 @@
    "fail": 0
   },
   "gdelt": {
-   "ok": 1,
+   "ok": 0,
    "fail": 1
   }
  },
@@ -30,11 +30,10 @@
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.0055,
-   "confidence": 0.29,
+   "score": -0.1066,
+   "confidence": 0.14,
    "used": [
     "mastodon",
-    "gdelt",
     "coingecko",
     "fng"
    ],
@@ -44,16 +43,10 @@
      "confidence": 0.04,
      "n": 2
     },
-    "gdelt": {
-     "score": 0.0664,
-     "confidence": 0.3,
-     "n": 5,
-     "note": "mean tone 0.33 over 5 points"
-    },
     "coingecko": {
-     "score": 0.3717,
+     "score": 0.3267,
      "confidence": 0.25,
-     "note": "up 76.32% vs 70.7% mean of 96"
+     "note": "up 75.61% vs 70.7% mean of 96"
     },
     "fng": {
      "score": -0.74,
@@ -70,20 +63,20 @@
     "n": 0
    },
    "attention": {
-    "vol24": 28,
+    "vol24": 29,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
    "trendingRank": null,
    "sample": {
-    "fetched": 70,
-    "kept": 3,
+    "fetched": 69,
+    "kept": 4,
     "dropped": {
+     "lang": 7,
      "bot": 17,
      "author-flood": 1,
-     "lang": 7,
-     "old": 42
+     "old": 40
     }
    },
    "sources": [
@@ -99,12 +92,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-02T05:51:19.000Z",
-    "to": "2026-12-03T05:51:19.000Z"
+    "from": "2026-12-02T06:19:28.000Z",
+    "to": "2026-12-03T06:19:28.000Z"
    }
   },
   "BTC": {
-   "score": -0.7003,
+   "score": -0.6702,
    "confidence": 0.175,
    "used": [
     "mastodon",
@@ -118,9 +111,9 @@
      "n": 1
     },
     "coingecko": {
-     "score": -0.7126,
+     "score": -0.6425,
      "confidence": 0.25,
-     "note": "up 58.06% vs 68.7% mean of 96"
+     "note": "up 59.09% vs 68.7% mean of 96"
     },
     "fng": {
      "score": -0.74,
@@ -137,18 +130,18 @@
     "n": 0
    },
    "attention": {
-    "vol24": 77,
+    "vol24": 75,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 3,
+   "trendingRank": 2,
    "sample": {
-    "fetched": 78,
-    "kept": 5,
+    "fetched": 76,
+    "kept": 6,
     "dropped": {
-     "bot": 21,
-     "lang": 40,
+     "lang": 39,
+     "bot": 19,
      "author-flood": 9,
      "low-followers": 2,
      "old": 1
@@ -162,12 +155,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-02T05:51:19.000Z",
-    "to": "2026-12-03T05:51:19.000Z"
+    "from": "2026-12-02T06:19:28.000Z",
+    "to": "2026-12-03T06:19:28.000Z"
    }
   },
   "SOL": {
-   "score": -0.9025,
+   "score": -0.7373,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -175,9 +168,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": -1,
+     "score": -0.7357,
      "confidence": 0.25,
-     "note": "up 50% vs 67.2% mean of 96"
+     "note": "up 56% vs 67.0% mean of 96"
     },
     "fng": {
      "score": -0.74,
@@ -199,7 +192,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 10,
+   "trendingRank": 8,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -213,12 +206,12 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-02T05:51:19.000Z",
-    "to": "2026-12-03T05:51:19.000Z"
+    "from": "2026-12-02T06:19:28.000Z",
+    "to": "2026-12-03T06:19:28.000Z"
    }
   },
   "MON": {
-   "score": -0.5824,
+   "score": -0.5749,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -226,9 +219,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": -0.4878,
+     "score": -0.4758,
      "confidence": 0.25,
-     "note": "up 68.42% vs 75.7% mean of 96"
+     "note": "up 68.42% vs 75.6% mean of 96"
     },
     "fng": {
      "score": -0.74,
@@ -260,8 +253,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-02T05:51:19.000Z",
-    "to": "2026-12-03T05:51:19.000Z"
+    "from": "2026-12-02T06:19:28.000Z",
+    "to": "2026-12-03T06:19:28.000Z"
    }
   }
  }
