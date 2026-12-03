@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T07:45:01.374Z",
+ "updatedAt": "2026-12-03T07:55:07.185Z",
  "totals": {
-  "allowed": 7920,
+  "allowed": 7921,
   "blocked": 1487,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 961,
+   "allowed": 962,
    "blocked": 570
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T07:55:07.167Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x2f5c64ec1bd828ffcc83e5f8c91a5b350117a4b64bfbcacdeb1e95806ca3ce9c"
+  },
   {
    "ts": "2026-12-03T07:45:01.357Z",
    "persona": "tipper",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Wrap/unwrap rebalancer agent",
    "status": "allowed",
    "tx": "0x4e122b714bcc444c806df522f9943d1d03200418cdb0a018307caeecf1c62db4"
-  },
-  {
-   "ts": "2026-12-02T22:57:46.943Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x1c212489def4fe3058ed192dc3aae8b9be8c1d06a89d7481c5d659a9c4748774"
   }
  ],
  "status": "running (GitHub Actions)"
