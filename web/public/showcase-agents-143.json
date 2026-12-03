@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-03T00:39:07.220Z",
+ "updatedAt": "2026-12-03T00:49:17.615Z",
  "totals": {
   "allowed": 7883,
-  "blocked": 1482,
+  "blocked": 1483,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 956,
-   "blocked": 568
+   "blocked": 569
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-03T00:49:17.598Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xe69261ed56dadef64c10b8b0012c6c30c3ae35a002495820af6ee9bbf6e471d9)",
+   "tx": "0x5991c9722cc2053059b7b594538739520c3b795837ada59bfe3ffc6e904d3e03"
+  },
   {
    "ts": "2026-12-03T00:39:07.204Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x43d773176c58ba041cd7db189ba73225d37572edce3429a8003ad8494363eb1a"
-  },
-  {
-   "ts": "2026-12-02T15:52:31.843Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x9036545121e37d9139d49bebd12ef058a4d16d3732c00e18a04120d8e9ee1ecf"
   }
  ],
  "status": "running (GitHub Actions)"
