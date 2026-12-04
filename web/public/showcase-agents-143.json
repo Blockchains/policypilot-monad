@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T13:54:07.107Z",
+ "updatedAt": "2026-12-04T14:04:12.205Z",
  "totals": {
   "allowed": 8083,
-  "blocked": 1504,
+  "blocked": 1505,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 723,
-   "blocked": 926
+   "blocked": 927
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T14:04:12.184Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0xb5d0ea9c140c8d8e73f3eb1ecbac165bc90a1f8182a8f7184023cc762ab45413"
+  },
   {
    "ts": "2026-12-04T13:54:07.086Z",
    "persona": "payroll",
@@ -607,15 +616,6 @@
    "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.010150628481698394 → 0.010120092740124914. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xc9d78d5a32c8191ab7ad0dd4a915b8b9a094d507fdf765e7fbacfb7ecd7058e6"
-  },
-  {
-   "ts": "2026-12-04T05:03:39.846Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x10284822cb3e7f09ea3a7c6c1826233106b5c207610527266828d3e898dbe0f1"
   }
  ],
  "status": "running (GitHub Actions)"
