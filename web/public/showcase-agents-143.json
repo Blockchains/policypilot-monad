@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T12:02:20.605Z",
+ "updatedAt": "2026-12-04T12:12:25.950Z",
  "totals": {
-  "allowed": 8072,
+  "allowed": 8073,
   "blocked": 1504,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 982,
+   "allowed": 983,
    "blocked": 578
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T12:12:25.930Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "allowed",
+   "tx": "0x2aca903d807f9d32fa84ea558a257f0968bceee86dbaeea88136b846be7ef656"
+  },
   {
    "ts": "2026-12-04T12:02:20.586Z",
    "persona": "rogue",
@@ -609,14 +617,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x539b5fe596dfed0a54484197be1b2e5d15c0681bb72ed3f5e909992bcd06601d"
-  },
-  {
-   "ts": "2026-12-04T03:02:20.304Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xddc2ce183c633f63d85be7004923508890edd62a570f87ad3f9ac486b76a6f0a"
   }
  ],
  "status": "running (GitHub Actions)"
