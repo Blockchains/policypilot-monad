@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T06:04:13.019Z",
+ "updatedAt": "2026-12-04T06:14:20.869Z",
  "totals": {
-  "allowed": 8040,
+  "allowed": 8041,
   "blocked": 1500,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 978,
+   "allowed": 979,
    "blocked": 576
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T06:14:20.845Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x8f83defd28b48c267cc47c721bf51166c19de8a82ae61a1adbf30c5c474ff2fc"
+  },
   {
    "ts": "2026-12-04T06:04:12.993Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x31a0613ae8fc58a9e0f833f2b5ed28bfbbfe202990babe854e989984056a1b45"
-  },
-  {
-   "ts": "2026-12-03T20:37:33.655Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x9b28470fb3c29462d66c8a808de0568bc38914e8312ef44cb4e2d03ebf9dd543"
   }
  ],
  "status": "running (GitHub Actions)"
