@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T21:09:19.222Z",
+ "updatedAt": "2026-12-04T21:19:25.830Z",
  "totals": {
-  "allowed": 8121,
+  "allowed": 8122,
   "blocked": 1509,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 989,
+   "allowed": 990,
    "blocked": 580
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T21:19:25.812Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0xfd62a16689561b27414e3b4a9cd5464a5199ed8ff41a44b5f4a2bd87f29bbe22"
+  },
   {
    "ts": "2026-12-04T21:09:19.202Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0xde8e280dcabc254f6336d3a719dd16555456bd7ca237872bf8d507d7a5e15278"
-  },
-  {
-   "ts": "2026-12-04T11:52:14.095Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0x0fff91c726ef4f55a52e11555f153224557358fe267363de913daed6884d8eb3"
   }
  ],
  "status": "running (GitHub Actions)"
