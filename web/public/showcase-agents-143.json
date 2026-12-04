@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T07:55:30.562Z",
+ "updatedAt": "2026-12-04T08:05:35.434Z",
  "totals": {
   "allowed": 8051,
-  "blocked": 1500,
+  "blocked": 1501,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 719,
-   "blocked": 924
+   "blocked": 925
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T08:05:35.413Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x1d98c86312583ac1a1895dcbb5ccd12581cdce5e92a72b096ec4e17260ea9bc5"
+  },
   {
    "ts": "2026-12-04T07:55:30.542Z",
    "persona": "payroll",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0xbc99617d015b8176ab4fea723ed7b937a81fb7d609296b5c1fd586047672d2a4"
-  },
-  {
-   "ts": "2026-12-03T22:28:38.587Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xf22028034fbdfd5cef867748635e4e72860a52cdce905b599d02bdf898b515bb"
   }
  ],
  "status": "running (GitHub Actions)"
