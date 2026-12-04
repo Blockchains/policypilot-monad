@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T13:03:12.329Z",
+ "updatedAt": "2026-12-04T13:13:22.033Z",
  "totals": {
-  "allowed": 8078,
+  "allowed": 8079,
   "blocked": 1504,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 983,
+   "allowed": 984,
    "blocked": 578
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T13:13:22.014Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.021 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x4f1c432839c2604e557b581bc7226310975f92cb3d7d5c140f8b30d0eeb2db45"
+  },
   {
    "ts": "2026-12-04T13:03:12.310Z",
    "persona": "rogue",
@@ -609,14 +617,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0x7c66efde0e0c6d2ee493903aeacd6fb0b5ead2f2de9212530b700093cfc6eb32)",
    "tx": "0x040f238478a921e66ada4928bbd3310d8a8ecc38b7b41adf9a6cc15a3088b261"
-  },
-  {
-   "ts": "2026-12-04T04:02:51.725Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xcc172b0d79db61aaab1b30eaa5a34a8df15dadde505ae6073ea10f175e5366ec"
   }
  ],
  "status": "running (GitHub Actions)"
