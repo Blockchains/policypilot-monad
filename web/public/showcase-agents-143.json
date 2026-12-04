@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T08:25:50.270Z",
+ "updatedAt": "2026-12-04T08:35:56.919Z",
  "totals": {
   "allowed": 8053,
-  "blocked": 1501,
+  "blocked": 1502,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 980,
-   "blocked": 576
+   "blocked": 577
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T08:35:56.897Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x7b0ab10cd7b9bdc0c4c3664e695a8d994b4e126cc2277ec6b3179f6139e4671c)",
+   "tx": "0xa3e04e85e1826591250c81e2c81b1d3659e45b6f8b0c0a0ca707304e63493ff8"
+  },
   {
    "ts": "2026-12-04T08:25:50.249Z",
    "persona": "dca1",
@@ -608,14 +617,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x14b4290adeb9b2e52b4b174224f419d380e16732f8b75138301b62cf7f90dc00"
-  },
-  {
-   "ts": "2026-12-03T22:59:01.256Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x652a00eb4666159b056b5b363f346556859b0fa73c2f58290b01666e1787bb6d"
   }
  ],
  "status": "running (GitHub Actions)"
