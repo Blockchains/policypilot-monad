@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T20:08:46.636Z",
+ "updatedAt": "2026-12-04T20:18:51.392Z",
  "totals": {
   "allowed": 8116,
-  "blocked": 1508,
+  "blocked": 1509,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 989,
-   "blocked": 579
+   "blocked": 580
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T20:18:51.373Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x8edf9aa369103c6b039aa9a846f88a7b941355eda98f69d1f5086ca74eb032b3)",
+   "tx": "0x642dcad40425e4e8c492bd14e40b742b8b62a49ac6d0cc23cfd57ed969e5658c"
+  },
   {
    "ts": "2026-12-04T20:08:46.617Z",
    "persona": "rogue",
@@ -607,15 +616,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x89d87652d69ee45f2a2d76108648116f19d9bb4acba506c175e25928ad355a34"
-  },
-  {
-   "ts": "2026-12-04T11:01:32.057Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x67507614571aa02af4b74ff056edb2d6f1e2eabcd47d519adb902f725e35f8c5"
   }
  ],
  "status": "running (GitHub Actions)"
