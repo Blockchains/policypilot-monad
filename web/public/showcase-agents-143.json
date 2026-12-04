@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T16:05:55.170Z",
+ "updatedAt": "2026-12-04T16:16:02.617Z",
  "totals": {
   "allowed": 8095,
-  "blocked": 1505,
+  "blocked": 1506,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 986,
-   "blocked": 578
+   "blocked": 579
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T16:16:02.598Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x5e6f0072fb295903e9130d4d62189f9fca68914926f8067487527502a575e2af)",
+   "tx": "0xfffd1bc9b54508588d39ef30992f1247002279057785aee97f64b9c355de05d2"
+  },
   {
    "ts": "2026-12-04T16:05:55.152Z",
    "persona": "rogue",
@@ -608,14 +617,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010120092740124914 → 0.01007905308891028. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xaa71323fcab7a913d250c0a535396eb9698d15e91fd93fca7080cd766aea063b"
-  },
-  {
-   "ts": "2026-12-04T07:04:58.120Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xd12107c539418fee90d94e3889576b6b756a82ae20e427f2235a9e291bebc510"
   }
  ],
  "status": "running (GitHub Actions)"
