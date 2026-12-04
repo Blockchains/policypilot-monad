@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T19:58:36.450Z",
+ "updatedAt": "2026-12-04T20:08:46.636Z",
  "totals": {
   "allowed": 8116,
-  "blocked": 1507,
+  "blocked": 1508,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 727,
-   "blocked": 928
+   "blocked": 929
   },
   {
    "id": "dca1",
@@ -132,6 +132,31 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T20:08:46.617Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x66a1393b40064ab7f382166ee62955703709ab0f206dd687d91e47dfee8a6747"
+  },
+  {
+   "ts": "2026-12-04T20:08:40.498Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01 → 0.009985404068665068. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x3bfd10ae8e1968dc95011116e60dcf1e5f8b3165b21eea0ef7e7af6abff6294a"
+  },
+  {
+   "ts": "2026-12-04T20:08:38.564Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000036463245412182 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x7167db440e52f205931bb12f2322b207cc2c70d44d770b62571ac402b65d1fcd"
+  },
   {
    "ts": "2026-12-04T19:58:36.431Z",
    "persona": "payroll",
@@ -591,30 +616,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x67507614571aa02af4b74ff056edb2d6f1e2eabcd47d519adb902f725e35f8c5"
-  },
-  {
-   "ts": "2026-12-04T10:51:26.777Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x6875127771dc015497ed279437ed59e6727eba8f62f55d0505c345d5f56a96a4"
-  },
-  {
-   "ts": "2026-12-04T10:41:20.134Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0xb07af75f79cfe5e44f751adc4b4134886105dd38c4445911e065e393e4f7ee17"
-  },
-  {
-   "ts": "2026-12-04T10:31:13.631Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0xb659d7f39911ae8c192ee23bc08893a5e999f77969db40c848d8f4debe27e2a9"
   }
  ],
  "status": "running (GitHub Actions)"
