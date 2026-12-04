@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T05:33:57.464Z",
+ "updatedAt": "2026-12-04T05:44:02.224Z",
  "totals": {
-  "allowed": 8037,
+  "allowed": 8038,
   "blocked": 1500,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1320,
+   "allowed": 1321,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T05:44:02.201Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
+   "status": "allowed",
+   "tx": "0x94f50beb3fd5799b091601c1a8273a01c58ae4b81795e1cd2a5e518e63f2e053"
+  },
   {
    "ts": "2026-12-04T05:33:57.439Z",
    "persona": "dca1",
@@ -608,15 +616,6 @@
    "label": "DCA bot takes profit: swaps 0.001096 USDC → WMON",
    "status": "allowed",
    "tx": "0x4b7eb44d80388ea003e4691ee06b3df8bfc96cf92b9e83aa9008bbd33e7381dc"
-  },
-  {
-   "ts": "2026-12-03T20:07:17.216Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xa080c112bc5170c63d6fb67f65de591b8415009a7139ac14120ed7b962adafd2)",
-   "tx": "0x4fc9d55415084d73d6f936bf7423f9d532f903e2a262cedfbaa69e32fe2eeda1"
   }
  ],
  "status": "running (GitHub Actions)"
