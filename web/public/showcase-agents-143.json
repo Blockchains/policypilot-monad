@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T17:06:40.360Z",
+ "updatedAt": "2026-12-04T17:16:47.556Z",
  "totals": {
-  "allowed": 8099,
+  "allowed": 8100,
   "blocked": 1507,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 986,
+   "allowed": 987,
    "blocked": 579
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T17:16:47.537Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x8fecebf76e64776438e6d459bf6ba8531ed1946377ade26087d9774aa3e5f9b4"
+  },
   {
    "ts": "2026-12-04T17:06:40.341Z",
    "persona": "rogue",
@@ -610,14 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x1d98c86312583ac1a1895dcbb5ccd12581cdce5e92a72b096ec4e17260ea9bc5"
-  },
-  {
-   "ts": "2026-12-04T07:55:30.542Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0xbdb02fb43ba4d742ca6bfaf81ed393116991f89e71543916d539cd1b67ceee34"
   }
  ],
  "status": "running (GitHub Actions)"
