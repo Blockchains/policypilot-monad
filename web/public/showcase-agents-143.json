@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T05:03:39.868Z",
+ "updatedAt": "2026-12-04T05:13:47.880Z",
  "totals": {
-  "allowed": 8034,
+  "allowed": 8035,
   "blocked": 1500,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,27 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 977,
+   "allowed": 978,
    "blocked": 576
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T05:13:47.846Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x3a953149d40090e88242ff298bcd3d8d4686b6fdc79ef7b28eb5dfd6ba60625b"
+  },
+  {
+   "ts": "2026-12-04T05:13:42.821Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.010150628481698394 → 0.010120092740124914. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xc9d78d5a32c8191ab7ad0dd4a915b8b9a094d507fdf765e7fbacfb7ecd7058e6"
+  },
   {
    "ts": "2026-12-04T05:03:39.846Z",
    "persona": "rogue",
@@ -601,23 +617,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
    "status": "allowed",
    "tx": "0xe8ff4020c647796d4c80e19f5eec17fe4a25fed115a79e7ad84b44aca5827388"
-  },
-  {
-   "ts": "2026-12-03T19:46:59.099Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xf4980a69f3968e038607c4a0694d2aa4636bbcf3fe2fc1564760a0c7a6a09564"
-  },
-  {
-   "ts": "2026-12-03T19:36:50.717Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x59c8ab526e4bc70422a149ab0463c75febd0891ecedf842d32d6fcde6d7b09c0"
   }
  ],
  "status": "running (GitHub Actions)"
