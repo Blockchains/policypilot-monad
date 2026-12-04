@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T08:15:42.492Z",
+ "updatedAt": "2026-12-04T08:25:50.270Z",
  "totals": {
-  "allowed": 8052,
+  "allowed": 8053,
   "blocked": 1501,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1424,
+   "allowed": 1425,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T08:25:50.249Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0x6160ec3fb5aa0ce4fbab2ab5aec7c92918536d2c640551a1b82267ea4d2d8a6f"
+  },
   {
    "ts": "2026-12-04T08:15:42.467Z",
    "persona": "dca",
@@ -608,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x652a00eb4666159b056b5b363f346556859b0fa73c2f58290b01666e1787bb6d"
-  },
-  {
-   "ts": "2026-12-03T22:48:53.676Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xcdbd57b7c203356bf6bd564c13027e513d4c917b7d860a269c726313b7631b30"
   }
  ],
  "status": "running (GitHub Actions)"
