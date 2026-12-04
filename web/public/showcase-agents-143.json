@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T13:43:53.792Z",
+ "updatedAt": "2026-12-04T13:54:07.107Z",
  "totals": {
-  "allowed": 8082,
+  "allowed": 8083,
   "blocked": 1504,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1346,
+   "allowed": 1347,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T13:54:07.086Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Policy tester agent",
+   "status": "allowed",
+   "tx": "0x1dbfbefa5704bd842237d93433d7320bc7ff62513888f4563e2958d9104525c5"
+  },
+  {
+   "ts": "2026-12-04T13:53:58.496Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010030176818595887 → 0.010000228317218913. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xec1ac946d9a7c65134f79aee18efed146b5acfd662ea5ea90c43caf7a9a02811"
+  },
   {
    "ts": "2026-12-04T13:43:53.773Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x10284822cb3e7f09ea3a7c6c1826233106b5c207610527266828d3e898dbe0f1"
-  },
-  {
-   "ts": "2026-12-04T04:53:32.170Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x0687c9f242608a12ab8b2db2ed71438939e675c8e3a452b204184892debcdb0f"
-  },
-  {
-   "ts": "2026-12-04T04:43:24.622Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0xf0f4799318413d56ad68cefafc328630087666a0df1bee24419a3e66ce1c8e1f"
   }
  ],
  "status": "running (GitHub Actions)"
