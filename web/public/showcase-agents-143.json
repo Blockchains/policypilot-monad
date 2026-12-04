@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-04T07:25:14.890Z",
+ "updatedAt": "2026-12-04T07:35:19.620Z",
  "totals": {
-  "allowed": 8048,
+  "allowed": 8049,
   "blocked": 1500,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 979,
+   "allowed": 980,
    "blocked": 576
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-04T07:35:19.591Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x700824758e396010461a5057e2af7fcdf0f420882a69024832607c87533caf2d"
+  },
   {
    "ts": "2026-12-04T07:25:14.869Z",
    "persona": "dca1",
@@ -608,14 +616,6 @@
    "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
    "status": "allowed",
    "tx": "0xcca42b46fec986e359e0b8fcc6cea62e0296d598724861ae98b0df81ca5742cc"
-  },
-  {
-   "ts": "2026-12-03T21:58:20.630Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0xd2e5fadf378e35697caa5edd60e64f0fcb7c5e7e83d2caeaf69748d25a959c02"
   }
  ],
  "status": "running (GitHub Actions)"
