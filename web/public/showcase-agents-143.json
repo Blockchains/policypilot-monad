@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T08:10:25.812Z",
+ "updatedAt": "2026-12-05T08:20:35.156Z",
  "totals": {
   "allowed": 8180,
-  "blocked": 1516,
+  "blocked": 1517,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 997,
-   "blocked": 583
+   "blocked": 584
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T08:20:35.139Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xb7ca0423795c2ad87b9f0c472dfa77d02f27da307cdbdb20a7fdecf7fed4ee66)",
+   "tx": "0x4716ee5ddae463b2df9f9425e6e7b60441c22060b8d8afa45abd7b3ddae8a520"
+  },
   {
    "ts": "2026-12-05T08:10:25.795Z",
    "persona": "rogue",
@@ -609,14 +618,6 @@
    "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.01 → 0.009991068871594898. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xb47e38999aed4f22b06c43410f3f07fac68b787d6ccd6eb0fcde81760f94a2f8"
-  },
-  {
-   "ts": "2026-12-04T23:15:14.512Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Added 0.00002869790108644 MON so the clip pool can run the larger size",
-   "status": "topped",
-   "tx": "0x0d3a066fbfa3e8fe611feb4b99d403813901222ea77cb93471ac004af8ff6f1b"
   }
  ],
  "status": "running (GitHub Actions)"
