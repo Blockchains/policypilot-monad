@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T13:01:02.179Z",
+ "updatedAt": "2026-12-05T13:11:07.434Z",
  "totals": {
-  "allowed": 8206,
+  "allowed": 8207,
   "blocked": 1519,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1369,
+   "allowed": 1370,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T13:11:07.410Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the DCA bot (v1 vault) agent",
+   "status": "allowed",
+   "tx": "0x4e9939fb53f14b668bfd6d36d31be9e866fc3791015281d9b0f1d8e12e5f12b5"
+  },
   {
    "ts": "2026-12-05T13:01:02.156Z",
    "persona": "dca1",
@@ -609,15 +617,6 @@
    "label": "DCA bot unwraps 0.137335531772549403 WMON → MON",
    "status": "allowed",
    "tx": "0x195d3eb94244b26fbf0e41be8496943dd95e07fa1f4f15ec2b1941e9a25483ac"
-  },
-  {
-   "ts": "2026-12-05T03:15:59.475Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xd2665f4b89599f59d3ddd617ad385fe77b6308471d5d4b3d5a007ac2904facd6)",
-   "tx": "0xbccbf03e5900d06e18046ce07c38b9a144d379c31bac274001a547bff72dec93"
   }
  ],
  "status": "running (GitHub Actions)"
