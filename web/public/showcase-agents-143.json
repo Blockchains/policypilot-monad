@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T08:00:16.618Z",
+ "updatedAt": "2026-12-05T08:10:25.812Z",
  "totals": {
   "allowed": 8180,
-  "blocked": 1515,
+  "blocked": 1516,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 735,
-   "blocked": 932
+   "blocked": 933
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T08:10:25.795Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0xd9a9a0bd7d724aa8f31b4691ea9813e258ddbb7ae46caa4747d59dd62dfd3104"
+  },
   {
    "ts": "2026-12-05T08:00:16.602Z",
    "persona": "payroll",
@@ -608,15 +617,6 @@
    "label": "Added 0.00002869790108644 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0x0d3a066fbfa3e8fe611feb4b99d403813901222ea77cb93471ac004af8ff6f1b"
-  },
-  {
-   "ts": "2026-12-04T23:05:12.711Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xd2b5aa56200b0d235deb19ca5b447892610fd5b9e6a2aa4700de5963e838398d"
   }
  ],
  "status": "running (GitHub Actions)"
