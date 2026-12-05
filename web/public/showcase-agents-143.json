@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T01:57:00.319Z",
+ "updatedAt": "2026-12-05T02:07:08.327Z",
  "totals": {
   "allowed": 8148,
-  "blocked": 1511,
+  "blocked": 1512,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 731,
-   "blocked": 930
+   "blocked": 931
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T02:07:08.311Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0xba20b0b342229b8d144419f733f701a6ea75eef59f3273098d15c6a7421e3913"
+  },
   {
    "ts": "2026-12-05T01:57:00.302Z",
    "persona": "payroll",
@@ -607,14 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x7cbee3a7d3bbd0987eafdbb767308a1a5875879b75dfc59fcb8934363a90a08f"
-  },
-  {
-   "ts": "2026-12-04T17:36:58.549Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010000228317218913 → 0.009963536754587818. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x2df781494a3a0a0b9d034829a71ed6f9e297b2bfbfe3ebe0135a911e1eeb6731"
   }
  ],
  "status": "running (GitHub Actions)"
