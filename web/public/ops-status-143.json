@@ -1,48 +1,48 @@
 {
   "label": "PolicyPilot showcase agents (operated by the team)",
   "note": "ALPHA / UNAUDITED. Heartbeat of the box-free ops jobs (agent-refill every 30 min, daily-sweep once a day, ops-watchdog hourly).",
-  "updatedAt": "2026-12-05T04:08:56Z",
+  "updatedAt": "2026-12-05T04:17:28Z",
   "deployer": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
   "sweep": {
-    "at": "2026-12-04T04:13:43.128Z",
-    "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/47264911857",
+    "at": "2026-12-05T04:17:28.114Z",
+    "run": "https://github.com/Blockchains/policypilot-monad/actions/runs/47477771084",
     "event": "workflow_dispatch",
     "txs": [
       {
         "id": "dca",
         "kind": "vault-sweep",
-        "amountMon": "0.064747539296003627",
-        "hash": "0xf93500835aeff89f5b1b241e62708d8f29a85c7118bd1646eb165311deeade6c",
+        "amountMon": "0.06884295220473915",
+        "hash": "0x973a05bc5f3306f56c35cc26d48ce70b17cba108a1bd1b67b17957efb6f10056",
         "status": "success"
       },
       {
         "id": "dca1",
         "kind": "vault-sweep",
-        "amountMon": "0.062077803501216288",
-        "hash": "0x505cf743420284f451e99d2ec2c522b654bee3ac35f4435430d758b1b8b6a1b4",
+        "amountMon": "0.07089193589921117",
+        "hash": "0xfdf1ae72bba559a37d3c1324ff386165e41c1d1b1d6d38438302bf45b3047a78",
         "status": "success"
       },
       {
-        "id": "staker",
+        "id": "rebalancer",
         "kind": "refiller.refill(true)",
         "amountMon": "",
-        "hash": "0x5bfade5580aab7b9938f555cc12f82d80f3c6a112f18c4a3ac45051d05f9ffd2",
+        "hash": "0x85ffb57a7e7de00fced52efd597d2a0d224ccc832e1eec7bf7b416546e2327c1",
         "status": "success"
       }
     ],
-    "vaultsSweptMon": "0.126825342797219915",
-    "deployerBefore": "76.745341764684025251",
-    "deployerAfter": "76.872167107481245166",
-    "floatBefore": "1121.617313056531481266",
-    "floatAfter": "1117.968981876778264069",
-    "refill": "refill(true) by staker: success",
+    "vaultsSweptMon": "0.13973488810395032",
+    "deployerBefore": "76.952167107481245166",
+    "deployerAfter": "77.091901995585195486",
+    "floatBefore": "1117.968981876778264069",
+    "floatAfter": "1114.275918997705845993",
+    "refill": "refill(true) by rebalancer: success",
     "problems": [],
     "vaults": [
       {
         "id": "dca",
         "vault": "0x9F776CE2aCcD8e466ebbB8710a088C2004061e9f",
         "mon": "1",
-        "swept": "0.064747539296003627",
+        "swept": "0.06884295220473915",
         "paused": false
       },
       {
@@ -70,7 +70,7 @@
         "id": "dca1",
         "vault": "0xAd6a379B6A0635aBcb8985eca6F68C6410220903",
         "mon": "1",
-        "swept": "0.062077803501216288",
+        "swept": "0.07089193589921117",
         "paused": false
       },
       {
@@ -97,7 +97,7 @@
       {
         "id": "tester",
         "vault": "0xaacBbbAd578519D04CE65E90ca129209AD7bB597",
-        "mon": "0.97",
+        "mon": "0.99",
         "swept": "0",
         "paused": false
       },
