@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T04:06:26.913Z",
+ "updatedAt": "2026-12-05T04:16:35.774Z",
  "totals": {
   "allowed": 8159,
-  "blocked": 1513,
+  "blocked": 1514,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 994,
-   "blocked": 582
+   "blocked": 583
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T04:16:35.757Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xd7c0e30527d9e4ef5ac0b069de84df5c0b41bae94c14346dd6f5e488a2e13571)",
+   "tx": "0xefbe46e20f82f68477013f97b03901d9cd56694b06cc319bfb4e756901804a2d"
+  },
   {
    "ts": "2026-12-05T04:06:26.896Z",
    "persona": "rogue",
@@ -609,14 +618,6 @@
    "label": "Added 0.000036463245412182 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0x7167db440e52f205931bb12f2322b207cc2c70d44d770b62571ac402b65d1fcd"
-  },
-  {
-   "ts": "2026-12-04T19:58:36.431Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0xee8d116299338d0e3d7392ec771e7aefd68aa604dbcb80f5569746f9c8051612"
   }
  ],
  "status": "running (GitHub Actions)"
