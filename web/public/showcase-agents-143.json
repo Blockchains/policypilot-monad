@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T22:13:20.866Z",
+ "updatedAt": "2026-12-05T22:23:29.624Z",
  "totals": {
-  "allowed": 8256,
+  "allowed": 8257,
   "blocked": 1524,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1458,
+   "allowed": 1459,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T22:23:29.601Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0x51b53876c16576d54e89ec9e2bf4ae739cfc7ef7bb6cfdc84c6f504f9429113a"
+  },
   {
    "ts": "2026-12-05T22:13:20.845Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010057446407265684 → 0.010057054768073682. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xa2f0ebe45a6b5ad7d1aa530ff13034541089bfe907dda8d63cdf2fef6744fcae"
-  },
-  {
-   "ts": "2026-12-05T12:40:47.926Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xd702c1ec31d99f00a75ed6d3d57509cae91aa81c8cb598f3aebee22f09fca72d)",
-   "tx": "0x4d560d515d3e31db17c616b4e96b69d9b7d3a5e1640403440952fc6653c71e66"
   }
  ],
  "status": "running (GitHub Actions)"
