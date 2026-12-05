@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T10:18:58.960Z",
+ "updatedAt": "2026-12-05T10:29:06.181Z",
  "totals": {
-  "allowed": 8192,
+  "allowed": 8193,
   "blocked": 1517,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 998,
+   "allowed": 999,
    "blocked": 584
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T10:29:06.160Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x7c139d307418f874ed790bba355e3c56e7a4a8ae0f46fdf92cf430e00b73059e"
+  },
   {
    "ts": "2026-12-05T10:18:58.939Z",
    "persona": "rogue",
@@ -609,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the DCA bot agent",
    "status": "allowed",
    "tx": "0xbf5a5d1b2d02d60f8d3de5fb1a08324a6ef7648430c43fc12cdf51a8402085d2"
-  },
-  {
-   "ts": "2026-12-05T00:46:15.649Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0x231e4a2a5129f8231d02039cfa3d3ddafd33972440894816f2b68a80e6e1bfa8"
   }
  ],
  "status": "running (GitHub Actions)"
