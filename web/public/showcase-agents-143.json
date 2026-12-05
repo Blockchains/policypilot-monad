@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T16:33:34.018Z",
+ "updatedAt": "2026-12-05T16:43:39.045Z",
  "totals": {
   "allowed": 8226,
-  "blocked": 1520,
+  "blocked": 1521,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1003,
-   "blocked": 585
+   "blocked": 586
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T16:43:39.027Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xe59b1093becff5925371d1329bd0dc8a056cb2b1cf5fda5a53d8fd4e47b513bb)",
+   "tx": "0xc35dbe0da4bbb3b8235cda842f276aa4d61871c6073df7e2780f9ec0481423bb"
+  },
   {
    "ts": "2026-12-05T16:33:34.000Z",
    "persona": "dca",
@@ -608,14 +617,6 @@
    "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x135843ee087e44982ba02b2c7ac7e027a7c31d3ff89aac08ebcab4c7a6724292"
-  },
-  {
-   "ts": "2026-12-05T06:59:16.176Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Tipper agent",
-   "status": "allowed",
-   "tx": "0x98452293536220715d2d1bf328fadc456de8964a0cc64209b69a20fcf2c0a4e2"
   }
  ],
  "status": "running (GitHub Actions)"
