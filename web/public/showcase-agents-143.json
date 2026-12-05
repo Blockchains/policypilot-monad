@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-05T17:34:07.363Z",
+ "updatedAt": "2026-12-05T17:44:14.158Z",
  "totals": {
-  "allowed": 8230,
+  "allowed": 8231,
   "blocked": 1522,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1003,
+   "allowed": 1004,
    "blocked": 586
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-05T17:44:14.131Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0xfc10149a0e2241c6fac934ffe88185ba00cd919825889280732d536688f8deac"
+  },
   {
    "ts": "2026-12-05T17:34:07.345Z",
    "persona": "dca",
@@ -610,14 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0xd9a9a0bd7d724aa8f31b4691ea9813e258ddbb7ae46caa4747d59dd62dfd3104"
-  },
-  {
-   "ts": "2026-12-05T08:00:16.602Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0xd1762979eace36d1e4b1657f3d76e477e101d6caabd47934d49df767399e9e43"
   }
  ],
  "status": "running (GitHub Actions)"
