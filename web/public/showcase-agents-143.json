@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T23:32:11.817Z",
+ "updatedAt": "2026-12-06T23:42:19.562Z",
  "totals": {
   "allowed": 8393,
-  "blocked": 1538,
+  "blocked": 1539,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 761,
-   "blocked": 945
+   "blocked": 946
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T23:42:19.542Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x61a322d0abee708b468b13b3f41eeb54c41984642d75df69a15682b690081bea"
+  },
   {
    "ts": "2026-12-06T23:32:11.798Z",
    "persona": "payroll",
@@ -608,14 +617,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x2896f0c1c1de4493abeda8d4ea2a1f94c67da8e267ae1a37a6dabc932fcda666"
-  },
-  {
-   "ts": "2026-12-06T14:20:10.903Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot unwraps 0.174110210958633923 WMON → MON",
-   "status": "allowed",
-   "tx": "0x84deda395ce11541813730bf7ed58bccc937abe31f4bb23b3dc1d7b05479c73a"
   }
  ],
  "status": "running (GitHub Actions)"
