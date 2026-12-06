@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T11:38:08.665Z",
+ "updatedAt": "2026-12-06T11:48:17.465Z",
  "totals": {
-  "allowed": 8328,
+  "allowed": 8329,
   "blocked": 1532,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1472,
+   "allowed": 1473,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T11:48:17.447Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0xd590d9d33c726c8a10da35f61f2fd1520c3845163ab411a83381abeeaebdba52"
+  },
   {
    "ts": "2026-12-06T11:38:08.647Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
    "status": "allowed",
    "tx": "0x6710397d185c014d2deafbbeeae80f8b8760462cae2f5068ce6bded32dbaa6b3"
-  },
-  {
-   "ts": "2026-12-06T02:03:37.947Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x62d42b1fc728c59a3654daeff11b1ba051b736d0eb9bf29357fe4f5446b8c802"
   }
  ],
  "status": "running (GitHub Actions)"
