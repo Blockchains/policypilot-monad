@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T08:15:34.985Z",
+ "updatedAt": "2026-12-06T08:25:42.548Z",
  "totals": {
   "allowed": 8311,
-  "blocked": 1529,
+  "blocked": 1530,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 751,
-   "blocked": 940
+   "blocked": 941
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T08:25:42.531Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x1b801e6137f86d15068e96b659761fdbd022bab76a4313d383d8c74770f3c38c"
+  },
   {
    "ts": "2026-12-06T08:15:34.965Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Tipper tips 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0x03ba00807e73c75374359e80d1e99e6b1a513fd27251b6885571465a92ad82d0"
-  },
-  {
-   "ts": "2026-12-05T22:53:57.633Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x9f32e7c31fe390596701cd52aae10e5697983a6429c3d7a7e99337de5bff61f8"
   }
  ],
  "status": "running (GitHub Actions)"
