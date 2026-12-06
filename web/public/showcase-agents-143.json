@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T14:20:10.924Z",
+ "updatedAt": "2026-12-06T14:30:18.638Z",
  "totals": {
   "allowed": 8343,
-  "blocked": 1533,
+  "blocked": 1534,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 755,
-   "blocked": 942
+   "blocked": 943
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T14:30:18.617Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x2896f0c1c1de4493abeda8d4ea2a1f94c67da8e267ae1a37a6dabc932fcda666"
+  },
   {
    "ts": "2026-12-06T14:20:10.903Z",
    "persona": "dca1",
@@ -608,15 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x474275936e8999040e356e19651effdbbf84b1c2826433e4825bd581a8b3bde9"
-  },
-  {
-   "ts": "2026-12-06T04:45:36.786Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x9e8b541780edd743b14e1f1b02f3a8b650b2134dc63037522fe49dc90a7488b3)",
-   "tx": "0x995f355a1a022ac982667e8f46cd13c2ecdf8f822a3003e1a53e72aa67d8e91b"
   }
  ],
  "status": "running (GitHub Actions)"
