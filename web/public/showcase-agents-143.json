@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T22:31:37.158Z",
+ "updatedAt": "2026-12-06T22:41:47.284Z",
  "totals": {
-  "allowed": 8387,
+  "allowed": 8388,
   "blocked": 1538,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 760,
+   "allowed": 761,
    "blocked": 945
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T22:41:47.265Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0xd65a87238a8cf94347291f3c14dd40cc90bc71ca0d8905df93f829e1fcea4c7d"
+  },
+  {
+   "ts": "2026-12-06T22:41:40.512Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01 → 0.009969924101741224. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xd486f3de14a8059655b36edb5ccff6ee9890301a105e7ddcb550b22fdf942397"
+  },
+  {
+   "ts": "2026-12-06T22:41:39.318Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000045942082462011 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x4bee3453f88bb538d1ab044ea2e0a44ab3db84c90a53765ad2edcb78d73d2ed6"
+  },
   {
    "ts": "2026-12-06T22:31:37.138Z",
    "persona": "payroll",
@@ -592,31 +616,6 @@
    "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x2967a7bc4f58b55efaf7bd3d04a64fe723a0ca5310a687996abf3f7d311cae75"
-  },
-  {
-   "ts": "2026-12-06T13:19:22.222Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot takes profit: swaps 0.001337 USDC → WMON",
-   "status": "allowed",
-   "tx": "0x077864ff4ba861f5c00b9a1b997f2735fced25ba16b089f875c9add085ba6628"
-  },
-  {
-   "ts": "2026-12-06T13:09:14.591Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0x607a887782580cb11da7c0fd44ecf1fd1b794d51c793eb87074ba553324b8ffe"
-  },
-  {
-   "ts": "2026-12-06T12:59:07.529Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xf4d3bc1c06c8a9139cf563f076804256c1809d1d1f74f7836a44eb6a55a6c45a)",
-   "tx": "0x1f79dcbfb00b5431cfabcf6839afd59d4761f610d388c4788713e3db1d54d8a5"
   }
  ],
  "status": "running (GitHub Actions)"
