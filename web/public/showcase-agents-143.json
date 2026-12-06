@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T13:49:46.927Z",
+ "updatedAt": "2026-12-06T13:59:53.978Z",
  "totals": {
-  "allowed": 8340,
+  "allowed": 8341,
   "blocked": 1533,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1018,
+   "allowed": 1019,
    "blocked": 591
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T13:59:53.956Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x53bb874b23cac2ccc1fd467741a73a1ac96554e123c17fd32447c0dbb9dc46d5"
+  },
   {
    "ts": "2026-12-06T13:49:46.908Z",
    "persona": "dca",
@@ -609,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the DCA bot agent",
    "status": "allowed",
    "tx": "0xbdd9d0eb8d84879dc3f855edd819cf09ad30bd4474190c1b23db76fa64264e3f"
-  },
-  {
-   "ts": "2026-12-06T04:15:12.928Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xcea9599a09e462b91570f0d3037ba0d470839fb221ac3363f8e19e6553f9a1f8"
   }
  ],
  "status": "running (GitHub Actions)"
