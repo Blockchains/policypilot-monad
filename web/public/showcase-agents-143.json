@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T17:52:57.965Z",
+ "updatedAt": "2026-12-06T18:03:06.980Z",
  "totals": {
-  "allowed": 8361,
+  "allowed": 8362,
   "blocked": 1536,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,35 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1021,
+   "allowed": 1022,
    "blocked": 592
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T18:03:06.959Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x4b50d14d2232062e208d61f06742b2799776d46aa8cbe9712a26509b051d500a"
+  },
+  {
+   "ts": "2026-12-06T18:03:01.563Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009954057917537989. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xcdb9be860f40831cf9c8c06c13dd6182649eae7246e9df3666e03580705744f0"
+  },
+  {
+   "ts": "2026-12-06T18:03:00.474Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000041982067316206 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xd0ec1f2dde81d65b8078302ffa2cc7dd4e96b260820f96498ef32d8525791e7b"
+  },
   {
    "ts": "2026-12-06T17:52:57.943Z",
    "persona": "dca",
@@ -594,30 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x1b801e6137f86d15068e96b659761fdbd022bab76a4313d383d8c74770f3c38c"
-  },
-  {
-   "ts": "2026-12-06T08:15:34.965Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Staker agent",
-   "status": "allowed",
-   "tx": "0xeead3ee48c18ad3413f8db0de85cb1d3d87d5a34c84d4cbcd6083fe0ca994648"
-  },
-  {
-   "ts": "2026-12-06T08:05:27.118Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x81eb7ea408fb1575431ab4fb1730e52a36b724dbe112268f0b8783ef7dd8d76e"
-  },
-  {
-   "ts": "2026-12-06T07:55:20.456Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0xadcd3b6bdf0005f1550af4c6041b4986e505c9a80af322ca8682c150ed72d860"
   }
  ],
  "status": "running (GitHub Actions)"
