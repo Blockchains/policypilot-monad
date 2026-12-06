@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T11:48:17.465Z",
+ "updatedAt": "2026-12-06T11:58:23.879Z",
  "totals": {
-  "allowed": 8329,
+  "allowed": 8330,
   "blocked": 1532,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1017,
+   "allowed": 1018,
    "blocked": 590
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T11:58:23.861Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x5003db4668a304b82b440576c424af8e8fee2e73f42b4e4d92f4e60b4190b991"
+  },
   {
    "ts": "2026-12-06T11:48:17.447Z",
    "persona": "dca",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x5ccffa97f847c075dd9b8be54417ba47c7d1c0dd858886f01bbedc31cb52f855"
-  },
-  {
-   "ts": "2026-12-06T02:13:44.110Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0x6710397d185c014d2deafbbeeae80f8b8760462cae2f5068ce6bded32dbaa6b3"
   }
  ],
  "status": "running (GitHub Actions)"
