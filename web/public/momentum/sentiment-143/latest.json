@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1796552561,
+ "generated": 1796554242,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -11,8 +11,8 @@
    "fail": 0
   },
   "coingecko": {
-   "ok": 4,
-   "fail": 1
+   "ok": 5,
+   "fail": 0
   },
   "mastodon": {
    "ok": 6,
@@ -24,14 +24,13 @@
   }
  },
  "errors": [
-  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com",
-  "coingecko: HTTP 429 Throttled "
+  "gdelt: fetch failed"
  ],
  "fearGreed": 8,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.3523,
+   "score": -0.3497,
    "confidence": 0.15,
    "used": [
     "mastodon",
@@ -45,9 +44,9 @@
      "n": 3
     },
     "coingecko": {
-     "score": -0.1006,
+     "score": -0.0953,
      "confidence": 0.25,
-     "note": "up 70.91% vs 72.4% mean of 96"
+     "note": "up 70.91% vs 72.3% mean of 96"
     },
     "fng": {
      "score": -0.84,
@@ -64,7 +63,7 @@
     "n": 0
    },
    "attention": {
-    "vol24": 29,
+    "vol24": 28,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
@@ -75,11 +74,11 @@
     "kept": 3,
     "dropped": {
      "lang": 6,
-     "new-account": 3,
+     "new-account": 2,
      "bot": 9,
      "author-flood": 7,
      "tag-spam": 1,
-     "old": 46
+     "old": 47
     }
    },
    "sources": [
@@ -100,12 +99,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-05T10:22:41.000Z",
-    "to": "2026-12-06T10:22:41.000Z"
+    "from": "2026-12-05T10:50:42.000Z",
+    "to": "2026-12-06T10:50:42.000Z"
    }
   },
   "BTC": {
-   "score": -0.4559,
+   "score": -0.4553,
    "confidence": 0.215,
    "used": [
     "mastodon",
@@ -119,9 +118,9 @@
      "n": 5
     },
     "coingecko": {
-     "score": -0.0235,
+     "score": -0.0219,
      "confidence": 0.25,
-     "note": "up 52.55% vs 52.9% mean of 96"
+     "note": "up 52.5% vs 52.8% mean of 96"
     },
     "fng": {
      "score": -0.84,
@@ -138,20 +137,20 @@
     "n": 0
    },
    "attention": {
-    "vol24": 74,
+    "vol24": 75,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
    "trendingRank": 2,
    "sample": {
-    "fetched": 74,
+    "fetched": 75,
     "kept": 10,
     "dropped": {
-     "lang": 21,
-     "bot": 8,
+     "lang": 22,
+     "bot": 9,
      "author-flood": 16,
-     "tag-spam": 17,
+     "tag-spam": 16,
      "new-account": 2
     }
    },
@@ -173,12 +172,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-05T10:22:41.000Z",
-    "to": "2026-12-06T10:22:41.000Z"
+    "from": "2026-12-05T10:50:42.000Z",
+    "to": "2026-12-06T10:50:42.000Z"
    }
   },
   "SOL": {
-   "score": -0.0939,
+   "score": -0.2088,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -186,9 +185,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.3537,
+     "score": 0.1699,
      "confidence": 0.25,
-     "note": "up 71.23% vs 65.9% mean of 96"
+     "note": "up 68.57% vs 66.0% mean of 96"
     },
     "fng": {
      "score": -0.84,
@@ -210,7 +209,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 13,
+   "trendingRank": 10,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -224,17 +223,23 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-05T10:22:41.000Z",
-    "to": "2026-12-06T10:22:41.000Z"
+    "from": "2026-12-05T10:50:42.000Z",
+    "to": "2026-12-06T10:50:42.000Z"
    }
   },
   "MON": {
-   "score": -0.84,
-   "confidence": 0.045,
+   "score": -0.94,
+   "confidence": 0.12,
    "used": [
+    "coingecko",
     "fng"
    ],
    "components": {
+    "coingecko": {
+     "score": -1,
+     "confidence": 0.25,
+     "note": "up 33.33% vs 62.0% mean of 96"
+    },
     "fng": {
      "score": -0.84,
      "confidence": 0.15,
@@ -265,8 +270,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-05T10:22:41.000Z",
-    "to": "2026-12-06T10:22:41.000Z"
+    "from": "2026-12-05T10:50:42.000Z",
+    "to": "2026-12-06T10:50:42.000Z"
    }
   }
  }
