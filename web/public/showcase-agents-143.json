@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T06:16:48.495Z",
+ "updatedAt": "2026-12-06T06:26:58.747Z",
  "totals": {
-  "allowed": 8299,
+  "allowed": 8300,
   "blocked": 1529,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1386,
+   "allowed": 1387,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T06:26:58.725Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Rogue agent agent",
+   "status": "allowed",
+   "tx": "0x8f30b5e42b509b51b63dc561113a28927e73c2235b8b047c38f85015e3e474f0"
+  },
+  {
+   "ts": "2026-12-06T06:26:51.791Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009958017932683794. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x795758eb9a100f02c95c91a71ae5f03b47c4e2cc908948df23d5179f9d2cf9d7"
+  },
+  {
+   "ts": "2026-12-06T06:26:50.724Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000020376483894584 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0xa0d518576304c289a690aac66ea484c45329c03a99fb4ee21ce5bb4f9506ee65"
+  },
   {
    "ts": "2026-12-06T06:16:48.473Z",
    "persona": "rogue",
@@ -592,32 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0xbfcaceaf3c25cb8cb3269eeb55a01fc417c2a6605721f19428524520a8d53231"
-  },
-  {
-   "ts": "2026-12-05T20:52:05.574Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0xad595b13695de1314d301a5760101adb47863fb4697b653214a13e381d437f5b"
-  },
-  {
-   "ts": "2026-12-05T20:41:56.502Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xd06cb9e73c50d327a35ab390aed871e75d59904fae6772e2b8480066b76d2503)",
-   "tx": "0xc32561ae62fa9bbe6e93994103c3e2323d7fb104e1cc2e7b769b3f2e67e6678a"
-  },
-  {
-   "ts": "2026-12-05T20:31:48.154Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x3a7654dd78e4c76dedebac37624d4bbd8a4f7288c41283178788d6e86ce0ec8f"
   }
  ],
  "status": "running (GitHub Actions)"
