@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T02:23:48.753Z",
+ "updatedAt": "2026-12-06T02:33:57.187Z",
  "totals": {
-  "allowed": 8278,
+  "allowed": 8279,
   "blocked": 1527,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1462,
+   "allowed": 1463,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T02:33:57.164Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
+   "status": "allowed",
+   "tx": "0xa32c755f730108c236ac7c62677c962304abc5937510ffd57b0b283ebecf32e8"
+  },
   {
    "ts": "2026-12-06T02:23:48.730Z",
    "persona": "payroll",
@@ -609,15 +617,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
    "status": "allowed",
    "tx": "0x8a634d8d6811aa0f1eca22d3905faa38e0686418be591928dcec2428bcbcac7b"
-  },
-  {
-   "ts": "2026-12-05T16:43:39.027Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xe59b1093becff5925371d1329bd0dc8a056cb2b1cf5fda5a53d8fd4e47b513bb)",
-   "tx": "0xc35dbe0da4bbb3b8235cda842f276aa4d61871c6073df7e2780f9ec0481423bb"
   }
  ],
  "status": "running (GitHub Actions)"
