@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T02:33:57.187Z",
+ "updatedAt": "2026-12-06T02:44:03.783Z",
  "totals": {
-  "allowed": 8279,
+  "allowed": 8280,
   "blocked": 1527,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1010,
+   "allowed": 1011,
    "blocked": 588
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T02:44:03.762Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0xa1a8d1a05f21a57c3f7936407a508e0036e1b0906edeb0a945d1d2919a724913"
+  },
   {
    "ts": "2026-12-06T02:33:57.164Z",
    "persona": "dca",
@@ -609,14 +617,6 @@
    "label": "DCA bot takes profit: swaps 0.001003 USDC → WMON",
    "status": "allowed",
    "tx": "0x3bcc07445894e8cc1531c7fa78527bad61ad91efa5aea494237aa41137284fe7"
-  },
-  {
-   "ts": "2026-12-05T16:53:43.625Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the DCA bot (v1 vault) agent",
-   "status": "allowed",
-   "tx": "0x8a634d8d6811aa0f1eca22d3905faa38e0686418be591928dcec2428bcbcac7b"
   }
  ],
  "status": "running (GitHub Actions)"
