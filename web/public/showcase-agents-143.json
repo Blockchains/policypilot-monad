@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T14:50:35.293Z",
+ "updatedAt": "2026-12-06T15:00:47.322Z",
  "totals": {
-  "allowed": 8345,
+  "allowed": 8346,
   "blocked": 1534,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1019,
+   "allowed": 1020,
    "blocked": 591
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T15:00:47.300Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x1677be43b3fb6584a64e722506d309e3cbe9a34fb523ffdba5df370d2d33711e"
+  },
   {
    "ts": "2026-12-06T14:50:35.271Z",
    "persona": "dca",
@@ -608,15 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0xe64c6d098bc24a26f5976f2c4d206d2788809b875437e820a6fa411851c290f8"
-  },
-  {
-   "ts": "2026-12-06T05:15:59.459Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x6f40b7ace252e40d7bc79ffda427a265ba589b082a5a92023974066d3a63c9ac"
   }
  ],
  "status": "running (GitHub Actions)"
