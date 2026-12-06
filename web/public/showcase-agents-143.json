@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-06T15:51:25.532Z",
+ "updatedAt": "2026-12-06T16:01:32.084Z",
  "totals": {
-  "allowed": 8351,
+  "allowed": 8352,
   "blocked": 1534,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1020,
+   "allowed": 1021,
    "blocked": 591
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-06T16:01:32.061Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x5106ec9cbb57e5749c43ce6c19b146360cf8010f11a132c4db5873ba187fc852"
+  },
   {
    "ts": "2026-12-06T15:51:25.511Z",
    "persona": "dca",
@@ -608,14 +616,6 @@
    "label": "Added 0.000020376483894584 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0xa0d518576304c289a690aac66ea484c45329c03a99fb4ee21ce5bb4f9506ee65"
-  },
-  {
-   "ts": "2026-12-06T06:16:48.473Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x97372f949db3725f332b6a8a45a795f17d1fb7df120c0393cfaa96e914f3635a"
   }
  ],
  "status": "running (GitHub Actions)"
