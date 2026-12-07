@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T20:39:41.923Z",
+ "updatedAt": "2026-12-07T20:49:50.420Z",
  "totals": {
   "allowed": 8507,
-  "blocked": 1550,
+  "blocked": 1551,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 775,
-   "blocked": 952
+   "blocked": 953
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T20:49:50.400Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x7e42b26cc1c9db6327ffcf75ffec9243de914021467072e0facb37d5142ea7ca"
+  },
   {
    "ts": "2026-12-07T20:39:41.903Z",
    "persona": "tipper",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x8c7458f88a015c3785075abd7bd4c4be399d8165994978e8b71c81f6458e87e3"
-  },
-  {
-   "ts": "2026-12-07T11:37:21.303Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Payroll agent",
-   "status": "allowed",
-   "tx": "0x8ce5cb20edfbb733ff707b0be4f0e1c6846153cd3f24c3311f430b15086d4398"
   }
  ],
  "status": "running (GitHub Actions)"
