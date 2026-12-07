@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T15:29:53.570Z",
+ "updatedAt": "2026-12-07T15:40:03.014Z",
  "totals": {
-  "allowed": 8478,
+  "allowed": 8479,
   "blocked": 1548,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1402,
+   "allowed": 1403,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T15:40:02.986Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
+   "status": "allowed",
+   "tx": "0x310c26b9348c8a93b63a13877f6e1a821b79299b7e2acb6e0bd8ca5896d8795b"
+  },
+  {
+   "ts": "2026-12-07T15:39:56.789Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.01 → 0.010014428009552946. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xec3685467bb76cea26a540dfdf691dca0a72658ee50028fe104396adc042e0c3"
+  },
+  {
+   "ts": "2026-12-07T15:39:56.096Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.00000950066811398 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x351fc1d307def21237ae02b2ccda1619368a91cb384444bc2d81f213119178e3"
+  },
   {
    "ts": "2026-12-07T15:29:53.547Z",
    "persona": "dca1",
@@ -592,30 +616,6 @@
    "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
    "status": "allowed",
    "tx": "0x32f724960b14e54f289aa6c4d2efdb7a19f9836b6c7b3cbc94335bbdb4dc04bd"
-  },
-  {
-   "ts": "2026-12-07T06:53:42.859Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x2563b8ece4b9e17fec733b6974432151e997b5a1baecd36657ca1afa45e66200"
-  },
-  {
-   "ts": "2026-12-07T06:43:33.856Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x596db53ece9cf323554a09ad1e570b52aa9fb9e3f23de96efc00e6781abd3e17"
-  },
-  {
-   "ts": "2026-12-07T06:33:24.955Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Rogue agent agent",
-   "status": "allowed",
-   "tx": "0x1d9b55e013dec3aa27a25cced66d04118c29622dd81fb4614b4eae77740c16a9"
   }
  ],
  "status": "running (GitHub Actions)"
