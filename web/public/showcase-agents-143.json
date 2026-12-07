@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T17:41:24.140Z",
+ "updatedAt": "2026-12-07T17:51:31.519Z",
  "totals": {
   "allowed": 8490,
-  "blocked": 1549,
+  "blocked": 1550,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 773,
-   "blocked": 951
+   "blocked": 952
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T17:51:31.498Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x457867202682f762d696ebe3142aaa05048e20e28b152e13276d561bcb5a8e84"
+  },
   {
    "ts": "2026-12-07T17:41:24.119Z",
    "persona": "tipper",
@@ -609,14 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x8cd9309fe1a19114cc4d8d8800aa233c99b77f2665b69c0d9ca9bf9bdbcb00d7"
-  },
-  {
-   "ts": "2026-12-07T08:55:07.651Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010016780103078178 → 0.009983955697591674. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x6e44c4feff5c0438dac9236964de5f079b5916fb03fd7a190e927c4869942f3a"
   }
  ],
  "status": "running (GitHub Actions)"
