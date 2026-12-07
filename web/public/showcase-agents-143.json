@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T21:00:01.234Z",
+ "updatedAt": "2026-12-07T21:10:12.623Z",
  "totals": {
-  "allowed": 8508,
+  "allowed": 8509,
   "blocked": 1551,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1424,
+   "allowed": 1425,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T21:10:12.602Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
+   "status": "allowed",
+   "tx": "0x988592c55a4315c963ac9fa9939a5217de30439adce57021b1cf67a7d7bda7de"
+  },
+  {
+   "ts": "2026-12-07T21:10:05.288Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010066722366987429 → 0.010129065668703349. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x3ac85767bc25d895f6449d91d9e2cbc99e361d63ecbbc7e0d6feaadc89f51a72"
+  },
   {
    "ts": "2026-12-07T21:00:01.214Z",
    "persona": "dca1",
@@ -600,23 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x009a3c6f0c62126bb473387117475fe1f6da46690d282b5cf3149b332c57497a"
-  },
-  {
-   "ts": "2026-12-07T12:07:36.859Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x107f709b12ef93fa037a0806c18ed772bc0036bd673b727e625c4c4ff5e83ae8"
-  },
-  {
-   "ts": "2026-12-07T11:57:32.049Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xdc8ef4a58dbd834db7900b8d1e63526d174f5b158757e974948afa9017cd2370"
   }
  ],
  "status": "running (GitHub Actions)"
