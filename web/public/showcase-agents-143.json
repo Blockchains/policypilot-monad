@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T01:52:11.344Z",
+ "updatedAt": "2026-12-07T02:02:18.069Z",
  "totals": {
-  "allowed": 8405,
+  "allowed": 8406,
   "blocked": 1540,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1027,
+   "allowed": 1028,
    "blocked": 594
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T02:02:18.048Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x2c277409e670295716ac298e4b85d102cd1213f56454dd66d2c2580b1eb964a2"
+  },
   {
    "ts": "2026-12-07T01:52:11.324Z",
    "persona": "tipper",
@@ -608,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0x85f28e2008c55e8c557e54edbd191251bb829864c551d0e1ec0abe2f40280df9"
-  },
-  {
-   "ts": "2026-12-06T17:02:18.319Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xe312d3d9af89e60b793f2d1593466a2ce2e9d7f5ab0386bbf5924e7e620879fc)",
-   "tx": "0x2bdfcf5604958c8b6b757c93be5160eb2c03283ee1e46762309095a5b6454e8c"
   }
  ],
  "status": "running (GitHub Actions)"
