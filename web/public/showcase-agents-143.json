@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T14:39:15.270Z",
+ "updatedAt": "2026-12-07T14:49:22.953Z",
  "totals": {
   "allowed": 8474,
-  "blocked": 1547,
+  "blocked": 1548,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 771,
-   "blocked": 950
+   "blocked": 951
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T14:49:22.932Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x6cdbdf251ca55b6c73869879d9fe6c11e7087a357322f512cde7b552c75ff056"
+  },
   {
    "ts": "2026-12-07T14:39:15.247Z",
    "persona": "tipper",
@@ -607,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x29eace1a297d0d89ddd02841f3451f2b415b991c82e1f79721c4f5045944d0d0"
-  },
-  {
-   "ts": "2026-12-07T05:45:51.683Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x175e8e7b7fcae145ba86a34b8980f92a8a6750acfa361969f704dbacc51c618c"
   }
  ],
  "status": "running (GitHub Actions)"
