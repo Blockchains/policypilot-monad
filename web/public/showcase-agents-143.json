@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T02:32:50.292Z",
+ "updatedAt": "2026-12-07T02:42:59.747Z",
  "totals": {
   "allowed": 8409,
-  "blocked": 1540,
+  "blocked": 1541,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 763,
-   "blocked": 946
+   "blocked": 947
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T02:42:59.725Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0xb029d8e48f5c5a74fa1f679df65d985483a94f6a12c00e8fe650543349250445"
+  },
   {
    "ts": "2026-12-07T02:32:50.272Z",
    "persona": "payroll",
@@ -607,14 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x6c04dd75981d39953aa347c61de793a19a5e23b2b0805b7b1873903f44a8bf8d"
-  },
-  {
-   "ts": "2026-12-06T17:42:49.361Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x4233efcf0eedf4759043ac86ff38904beb178a659d412604fcfa6108de68d84a"
   }
  ],
  "status": "running (GitHub Actions)"
