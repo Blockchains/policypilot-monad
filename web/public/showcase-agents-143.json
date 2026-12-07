@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T20:09:12.724Z",
+ "updatedAt": "2026-12-07T20:19:23.038Z",
  "totals": {
-  "allowed": 8504,
+  "allowed": 8505,
   "blocked": 1550,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1041,
+   "allowed": 1042,
    "blocked": 598
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T20:19:23.018Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x620f6e93f7ecc79937d658622ed0412045a12604ee3bbe9dbbcde1296c486fa8"
+  },
   {
    "ts": "2026-12-07T20:09:12.704Z",
    "persona": "payroll",
@@ -608,14 +616,6 @@
    "label": "Added 0.000016044302408326 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0xd338eaf3308f5c04ecbec9567eba54b404ed0a0623a39f6ada745329d3e439be"
-  },
-  {
-   "ts": "2026-12-07T11:27:10.696Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x4da49c531fb99ddf431a7b8081c915d2ab194fd2278ba0f0616f25a99bcb4043"
   }
  ],
  "status": "running (GitHub Actions)"
