@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-07T08:45:03.898Z",
+ "updatedAt": "2026-12-07T08:55:14.925Z",
  "totals": {
   "allowed": 8443,
-  "blocked": 1543,
+  "blocked": 1544,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 767,
-   "blocked": 948
+   "blocked": 949
   },
   {
    "id": "dca1",
@@ -132,6 +132,23 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-07T08:55:14.902Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x8cd9309fe1a19114cc4d8d8800aa233c99b77f2665b69c0d9ca9bf9bdbcb00d7"
+  },
+  {
+   "ts": "2026-12-07T08:55:07.651Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010016780103078178 → 0.009983955697591674. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x6e44c4feff5c0438dac9236964de5f079b5916fb03fd7a190e927c4869942f3a"
+  },
   {
    "ts": "2026-12-07T08:45:03.877Z",
    "persona": "payroll",
@@ -599,23 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x983a778b3d9610c34218cfb970d417d15391bc687772ac1f67a22a94801e660c"
-  },
-  {
-   "ts": "2026-12-06T23:52:26.067Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x1d1192729888f4fa06ccee2a05a4a96f1a1b31266319408a5b7653aa7c424ba7"
-  },
-  {
-   "ts": "2026-12-06T23:42:19.542Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x61a322d0abee708b468b13b3f41eeb54c41984642d75df69a15682b690081bea"
   }
  ],
  "status": "running (GitHub Actions)"
