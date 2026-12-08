@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T09:54:11.461Z",
+ "updatedAt": "2026-12-08T10:04:22.093Z",
  "totals": {
-  "allowed": 8578,
+  "allowed": 8579,
   "blocked": 1558,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1522,
+   "allowed": 1523,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T10:04:22.077Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0xff02570365229f06cd1165e1ce9090b1030225d971ed883eb3a2080069462a3c"
+  },
+  {
+   "ts": "2026-12-08T10:04:15.134Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01006250971181801 → 0.010024840812852095. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x7cac02e71dd404925cc14537f7c092d27190c3f6015df554ef486f75025795ff"
+  },
   {
    "ts": "2026-12-08T09:54:11.447Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
    "status": "allowed",
    "tx": "0x28106f4554237d9f96aff45caab5b51a66e01e70756b738b4c6276a29cb259f1"
-  },
-  {
-   "ts": "2026-12-08T00:32:58.056Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0xe35e6bbb58d022e98520bbaeb6d212368d1381fe37eb27ca1bbb50fef5d94f63"
-  },
-  {
-   "ts": "2026-12-08T00:22:49.129Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0xa70c877d0f9789622c98e3cb98d157d3b5421cd56907cff0cc03f64758f26b00"
   }
  ],
  "status": "running (GitHub Actions)"
