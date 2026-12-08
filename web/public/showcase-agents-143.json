@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T00:43:07.899Z",
+ "updatedAt": "2026-12-08T00:53:18.861Z",
  "totals": {
-  "allowed": 8528,
+  "allowed": 8529,
   "blocked": 1553,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 777,
+   "allowed": 778,
    "blocked": 954
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T00:53:18.846Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0xb49605a8f028226e7695f6537885476ed6387f3d3c43722255049d59d8ac4fce"
+  },
+  {
+   "ts": "2026-12-08T00:53:11.573Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010129065668703349 → 0.010109049245515454. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xcc1eb786748995668d0974d0852b107f65cbeb81340ca5297ea17feaa323b94f"
+  },
   {
    "ts": "2026-12-08T00:43:07.885Z",
    "persona": "tipper",
@@ -600,22 +616,6 @@
    "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.01 → 0.010014428009552946. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xec3685467bb76cea26a540dfdf691dca0a72658ee50028fe104396adc042e0c3"
-  },
-  {
-   "ts": "2026-12-07T15:39:56.096Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Added 0.00000950066811398 MON so the clip pool can run the larger size",
-   "status": "topped",
-   "tx": "0x351fc1d307def21237ae02b2ccda1619368a91cb384444bc2d81f213119178e3"
-  },
-  {
-   "ts": "2026-12-07T15:29:53.547Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x71fc3cc46691f3c7ec9ddf373327c07729ad84499dcea37a77e5639749abe0cf"
   }
  ],
  "status": "running (GitHub Actions)"
