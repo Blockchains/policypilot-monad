@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T17:45:12.380Z",
+ "updatedAt": "2026-12-08T17:55:20.087Z",
  "totals": {
   "allowed": 8621,
-  "blocked": 1562,
+  "blocked": 1563,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1057,
-   "blocked": 603
+   "blocked": 604
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T17:55:20.067Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xa5ed7fb3e0b349991fd3c1d364a989df2073fdb32a2d49c98df075bee520906d)",
+   "tx": "0xe5d5b8d32972559b690687a26680a51043dc2f711ecb55f92759be29f20cfd63"
+  },
   {
    "ts": "2026-12-08T17:45:12.359Z",
    "persona": "tipper",
@@ -609,14 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0xc6c759819fc3ae7c714a0779b97994fd7817a68ebb6df326838e4be36c417922"
-  },
-  {
-   "ts": "2026-12-08T08:12:42.776Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Tipper agent",
-   "status": "allowed",
-   "tx": "0xf00006f3266fa77b7733ed6a9ec1354f93f64beb2fa3246e0a60ba8151c5ccce"
   }
  ],
  "status": "running (GitHub Actions)"
