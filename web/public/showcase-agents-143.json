@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T03:05:02.007Z",
+ "updatedAt": "2026-12-08T03:15:13.052Z",
  "totals": {
-  "allowed": 8540,
+  "allowed": 8541,
   "blocked": 1555,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1430,
+   "allowed": 1431,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T03:15:13.038Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Staker agent",
+   "status": "allowed",
+   "tx": "0xc171ea0f5baee19bb9f877c0700aac5c97ed793c0a544c82eed287620a61cdc6"
+  },
+  {
+   "ts": "2026-12-08T03:15:05.752Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010109049245515454 → 0.01006250971181801. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x2d0ca1d59d49dfc6e829d1beae67c4fc9febff24b0c244941e4f9c8ed6b71447"
+  },
   {
    "ts": "2026-12-08T03:05:01.993Z",
    "persona": "dca1",
@@ -600,23 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x35e62605d4663e3eede0ac8bc6b4233fbc615daaef245953db9d3f031847fad4"
-  },
-  {
-   "ts": "2026-12-07T17:51:31.498Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x457867202682f762d696ebe3142aaa05048e20e28b152e13276d561bcb5a8e84"
-  },
-  {
-   "ts": "2026-12-07T17:41:24.119Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0xf437bbd724f0b1a0164bb3b8fa88703dc9df3bfe9241baa604b66370f5c2caf5"
   }
  ],
  "status": "running (GitHub Actions)"
