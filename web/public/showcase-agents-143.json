@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T14:38:34.171Z",
+ "updatedAt": "2026-12-08T14:48:44.030Z",
  "totals": {
-  "allowed": 8603,
+  "allowed": 8604,
   "blocked": 1561,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1054,
+   "allowed": 1055,
    "blocked": 603
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T14:48:44.000Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0xf7ef4738eb9f0283de74a3357edee2890a5b77bf4115c27f35966bde9ac53ba3"
+  },
   {
    "ts": "2026-12-08T14:38:34.148Z",
    "persona": "dca",
@@ -609,14 +617,6 @@
    "label": "DCA bot takes profit: swaps 0.001363 USDC → WMON",
    "status": "allowed",
    "tx": "0xfbfe9cb3a7c15b661488c8fab9132f9bec2d62fb6349931c4bd8df796ffa06a5"
-  },
-  {
-   "ts": "2026-12-08T04:56:27.480Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Tipper agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x63de3ea7fe5ffd02fefcc656db05fc3720c41e4331c2c0fba2f68cd0a2f97e4c"
   }
  ],
  "status": "running (GitHub Actions)"
