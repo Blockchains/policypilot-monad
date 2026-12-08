@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T23:29:51.726Z",
+ "updatedAt": "2026-12-08T23:40:01.416Z",
  "totals": {
   "allowed": 8652,
-  "blocked": 1565,
+  "blocked": 1566,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 794,
-   "blocked": 960
+   "blocked": 961
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T23:40:01.396Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x180822950b102bfcd7b8e1a96f75279796f67d633edabda6d0ce2e83fb2fb380"
+  },
   {
    "ts": "2026-12-08T23:29:51.705Z",
    "persona": "dca",
@@ -608,15 +617,6 @@
    "label": "Tipper tips 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0xc6368b36ab361ad06f569f9366a4599164177d00863ed02ca045e061e2a455fd"
-  },
-  {
-   "ts": "2026-12-08T13:47:35.879Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x951e1416aa382f9bade9f74cb822cce8568cabe35bcd6c55751fc1c44faebc54)",
-   "tx": "0x0db4e5ca9d5ae4a1448093bddbd3c6651fb0229cfaeb145961707ef03bf2bf68"
   }
  ],
  "status": "running (GitHub Actions)"
