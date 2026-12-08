@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T11:15:08.345Z",
+ "updatedAt": "2026-12-08T11:25:17.025Z",
  "totals": {
   "allowed": 8586,
-  "blocked": 1558,
+  "blocked": 1559,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 786,
-   "blocked": 956
+   "blocked": 957
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T11:25:17.002Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x77bc08b7beeb6a65717680d4eb9041a878e2bfa1a5044e47ec63f9628277f75d"
+  },
   {
    "ts": "2026-12-08T11:15:08.318Z",
    "persona": "payroll",
@@ -607,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x13eba95f8f3f2af56c39cab985d23088a2b8a4d86304a9871d4a1ab2ef3f5661"
-  },
-  {
-   "ts": "2026-12-08T01:43:47.229Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0xfb3d814c8b546323d14688333ab23589c1762f4d0e43c74efbb7a085834eb9fb"
   }
  ],
  "status": "running (GitHub Actions)"
