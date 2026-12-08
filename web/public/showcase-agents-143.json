@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-08T06:31:09.588Z",
+ "updatedAt": "2026-12-08T06:41:18.577Z",
  "totals": {
-  "allowed": 8560,
+  "allowed": 8561,
   "blocked": 1556,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1048,
+   "allowed": 1049,
    "blocked": 601
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-08T06:41:18.559Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x00b030ad8eb1fb0caaed1d7060d72a74652cdf50418024fca084943d5fbf9839"
+  },
   {
    "ts": "2026-12-08T06:31:09.575Z",
    "persona": "dca",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x988592c55a4315c963ac9fa9939a5217de30439adce57021b1cf67a7d7bda7de"
-  },
-  {
-   "ts": "2026-12-07T21:10:05.288Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010066722366987429 → 0.010129065668703349. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x3ac85767bc25d895f6449d91d9e2cbc99e361d63ecbbc7e0d6feaadc89f51a72"
   }
  ],
  "status": "running (GitHub Actions)"
