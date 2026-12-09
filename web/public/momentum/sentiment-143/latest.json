@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1796838778,
+ "generated": 1796840481,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -11,8 +11,8 @@
    "fail": 0
   },
   "coingecko": {
-   "ok": 5,
-   "fail": 0
+   "ok": 4,
+   "fail": 1
   },
   "mastodon": {
    "ok": 6,
@@ -24,13 +24,14 @@
   }
  },
  "errors": [
-  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com"
+  "gdelt: fetch failed",
+  "coingecko: HTTP 429 Throttled "
  ],
  "fearGreed": 5,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.0586,
+   "score": -0.0499,
    "confidence": 0.14,
    "used": [
     "mastodon",
@@ -44,9 +45,9 @@
      "n": 2
     },
     "coingecko": {
-     "score": 0.3361,
+     "score": 0.3523,
      "confidence": 0.25,
-     "note": "up 84.48% vs 79.4% mean of 96"
+     "note": "up 84.75% vs 79.5% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -63,18 +64,18 @@
     "n": 0
    },
    "attention": {
-    "vol24": 27,
+    "vol24": 26,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 11,
+   "trendingRank": 8,
    "sample": {
-    "fetched": 72,
+    "fetched": 71,
     "kept": 6,
     "dropped": {
+     "lang": 5,
      "tag-spam": 1,
-     "lang": 6,
      "bot": 6,
      "author-flood": 5,
      "new-account": 2,
@@ -95,12 +96,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T17:52:58.000Z",
-    "to": "2026-12-09T17:52:58.000Z"
+    "from": "2026-12-08T18:21:21.000Z",
+    "to": "2026-12-09T18:21:21.000Z"
    }
   },
   "BTC": {
-   "score": -0.303,
+   "score": -0.2933,
    "confidence": 0.195,
    "used": [
     "mastodon",
@@ -114,9 +115,9 @@
      "n": 3
     },
     "coingecko": {
-     "score": 0.3197,
+     "score": 0.345,
      "confidence": 0.25,
-     "note": "up 74.28% vs 69.5% mean of 96"
+     "note": "up 74.64% vs 69.5% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -143,9 +144,9 @@
     "fetched": 77,
     "kept": 8,
     "dropped": {
-     "new-account": 8,
-     "lang": 38,
      "bot": 17,
+     "lang": 38,
+     "new-account": 8,
      "author-flood": 6
     }
    },
@@ -167,16 +168,15 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T17:52:58.000Z",
-    "to": "2026-12-09T17:52:58.000Z"
+    "from": "2026-12-08T18:21:21.000Z",
+    "to": "2026-12-09T18:21:21.000Z"
    }
   },
   "SOL": {
-   "score": -0.2439,
-   "confidence": 0.13,
+   "score": -0.8801,
+   "confidence": 0.055,
    "used": [
     "mastodon",
-    "coingecko",
     "fng"
    ],
    "components": {
@@ -184,11 +184,6 @@
      "score": -0.7906,
      "confidence": 0.02,
      "n": 1
-    },
-    "coingecko": {
-     "score": 0.2226,
-     "confidence": 0.25,
-     "note": "up 74.19% vs 70.9% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -210,7 +205,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 5,
+   "trendingRank": 4,
    "sample": {
     "fetched": 40,
     "kept": 3,
@@ -231,12 +226,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T17:52:58.000Z",
-    "to": "2026-12-09T17:52:58.000Z"
+    "from": "2026-12-08T18:21:21.000Z",
+    "to": "2026-12-09T18:21:21.000Z"
    }
   },
   "MON": {
-   "score": -0.4991,
+   "score": -0.4846,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -244,9 +239,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": -0.2585,
+     "score": -0.2354,
      "confidence": 0.25,
-     "note": "up 66.67% vs 70.5% mean of 96"
+     "note": "up 66.67% vs 70.2% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -268,7 +263,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": null,
+   "trendingRank": 15,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -278,8 +273,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-08T17:52:58.000Z",
-    "to": "2026-12-09T17:52:58.000Z"
+    "from": "2026-12-08T18:21:21.000Z",
+    "to": "2026-12-09T18:21:21.000Z"
    }
   }
  }
