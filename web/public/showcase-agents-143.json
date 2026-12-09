@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-09T00:10:29.986Z",
+ "updatedAt": "2026-12-09T00:20:39.614Z",
  "totals": {
-  "allowed": 8655,
+  "allowed": 8656,
   "blocked": 1566,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1451,
+   "allowed": 1452,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-09T00:20:39.593Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
+   "status": "allowed",
+   "tx": "0x0cb49fdbfa2c50cf539d31c44b964948f274d98bb29dbf5be708ff879b0cddf0"
+  },
   {
    "ts": "2026-12-09T00:10:29.966Z",
    "persona": "dca1",
@@ -608,15 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x088742aba13f88bbbd6882edecf2022dc7c7b7910673b564184d9f94ced050ab"
-  },
-  {
-   "ts": "2026-12-08T14:28:23.247Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xfe495978588e35d06a0f8a489a6a917a3d052143936bd20d2e4106b25743bb95"
   }
  ],
  "status": "running (GitHub Actions)"
