@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-09T03:13:11.356Z",
+ "updatedAt": "2026-12-09T03:23:16.485Z",
  "totals": {
-  "allowed": 8671,
+  "allowed": 8672,
   "blocked": 1568,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1454,
+   "allowed": 1455,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-09T03:23:16.465Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Policy tester agent",
+   "status": "allowed",
+   "tx": "0xd51ab2c8394de0ae5605fff689cbcf1e5207c6556a20e8d29866d166d6f4edff"
+  },
   {
    "ts": "2026-12-09T03:13:11.336Z",
    "persona": "dca1",
@@ -609,15 +617,6 @@
    "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x3a303c377fa324e3942c54a29143da8baed1dc55c661ed0f2f6b5576f37a0262"
-  },
-  {
-   "ts": "2026-12-08T17:35:02.319Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x7a566fa405077f3a5f219d7df5016c74a7688b4864c1a22711d45a3f7811efa0"
   }
  ],
  "status": "running (GitHub Actions)"
