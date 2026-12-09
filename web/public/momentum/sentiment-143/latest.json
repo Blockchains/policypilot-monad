@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generated": 1796818473,
+ "generated": 1796820172,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
- "callsThisRun": 13,
+ "callsThisRun": 14,
  "calls": {
   "fng": {
    "ok": 1,
@@ -19,7 +19,7 @@
    "fail": 0
   },
   "gdelt": {
-   "ok": 0,
+   "ok": 1,
    "fail": 1
   }
  },
@@ -30,10 +30,11 @@
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.1525,
-   "confidence": 0.13,
+   "score": -0.1678,
+   "confidence": 0.28,
    "used": [
     "mastodon",
+    "gdelt",
     "coingecko",
     "fng"
    ],
@@ -43,10 +44,16 @@
      "confidence": 0.02,
      "n": 1
     },
+    "gdelt": {
+     "score": -0.0688,
+     "confidence": 0.3,
+     "n": 2,
+     "note": "mean tone -0.34 over 2 points"
+    },
     "coingecko": {
-     "score": 0.2145,
+     "score": -0.0101,
      "confidence": 0.25,
-     "note": "up 83.02% vs 79.8% mean of 96"
+     "note": "up 79.63% vs 79.8% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -63,23 +70,23 @@
     "n": 0
    },
    "attention": {
-    "vol24": 23,
+    "vol24": 22,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 10,
+   "trendingRank": null,
    "sample": {
     "fetched": 73,
     "kept": 3,
     "dropped": {
      "lang": 4,
      "author-flood": 5,
-     "bot": 6,
+     "bot": 5,
      "new-account": 3,
      "low-followers": 1,
      "tag-spam": 1,
-     "old": 50
+     "old": 51
     }
    },
    "sources": [
@@ -90,12 +97,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T12:14:33.000Z",
-    "to": "2026-12-09T12:14:33.000Z"
+    "from": "2026-12-08T12:42:52.000Z",
+    "to": "2026-12-09T12:42:52.000Z"
    }
   },
   "BTC": {
-   "score": -0.4364,
+   "score": -0.4592,
    "confidence": 0.175,
    "used": [
     "mastodon",
@@ -109,9 +116,9 @@
      "n": 1
     },
     "coingecko": {
-     "score": 0.0284,
+     "score": -0.0248,
      "confidence": 0.25,
-     "note": "up 70.15% vs 69.7% mean of 96"
+     "note": "up 69.35% vs 69.7% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -138,10 +145,10 @@
     "fetched": 76,
     "kept": 6,
     "dropped": {
-     "lang": 34,
+     "new-account": 5,
      "bot": 14,
-     "author-flood": 16,
-     "new-account": 3,
+     "lang": 35,
+     "author-flood": 13,
      "low-followers": 1,
      "tag-spam": 2
     }
@@ -154,12 +161,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T12:14:33.000Z",
-    "to": "2026-12-09T12:14:33.000Z"
+    "from": "2026-12-08T12:42:52.000Z",
+    "to": "2026-12-09T12:42:52.000Z"
    }
   },
   "SOL": {
-   "score": -0.3504,
+   "score": -0.2901,
    "confidence": 0.13,
    "used": [
     "mastodon",
@@ -173,9 +180,9 @@
      "n": 1
     },
     "coingecko": {
-     "score": 0.038,
+     "score": 0.1425,
      "confidence": 0.25,
-     "note": "up 72.73% vs 72.2% mean of 96"
+     "note": "up 74.19% vs 72.1% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -197,7 +204,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 15,
+   "trendingRank": 10,
    "sample": {
     "fetched": 40,
     "kept": 3,
@@ -218,12 +225,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-08T12:14:33.000Z",
-    "to": "2026-12-09T12:14:33.000Z"
+    "from": "2026-12-08T12:42:52.000Z",
+    "to": "2026-12-09T12:42:52.000Z"
    }
   },
   "MON": {
-   "score": -0.9625,
+   "score": -0.7039,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -231,9 +238,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": -1,
+     "score": -0.5863,
      "confidence": 0.25,
-     "note": "up 60% vs 75.9% mean of 96"
+     "note": "up 66.67% vs 75.5% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -265,8 +272,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-08T12:14:33.000Z",
-    "to": "2026-12-09T12:14:33.000Z"
+    "from": "2026-12-08T12:42:52.000Z",
+    "to": "2026-12-09T12:42:52.000Z"
    }
   }
  }
