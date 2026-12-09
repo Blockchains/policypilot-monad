@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-09T00:51:10.524Z",
+ "updatedAt": "2026-12-09T01:01:20.789Z",
  "totals": {
-  "allowed": 8659,
+  "allowed": 8660,
   "blocked": 1566,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1062,
+   "allowed": 1063,
    "blocked": 605
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-09T01:01:20.768Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0xc9ba4add9cef4e4222e3d37850dc7efcb736b958e76e858e19f65cb7024b37ef"
+  },
   {
    "ts": "2026-12-09T00:51:10.503Z",
    "persona": "tipper",
@@ -608,14 +616,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x0ae9c6906dbe25ae0e262508c1a48db815cae7fde8616c6529aba90cd0fa7346"
-  },
-  {
-   "ts": "2026-12-08T14:58:56.442Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Payroll agent",
-   "status": "allowed",
-   "tx": "0x5adf39e73a3000d242ffc7a02415a0a1caa11393311641367db10d56681c950d"
   }
  ],
  "status": "running (GitHub Actions)"
