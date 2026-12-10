@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T09:09:04.867Z",
+ "updatedAt": "2026-12-10T09:19:09.748Z",
  "totals": {
-  "allowed": 8833,
+  "allowed": 8834,
   "blocked": 1585,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1086,
+   "allowed": 1087,
    "blocked": 613
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T09:19:09.727Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x54dc38784ddea14cea2f31f26719f3e29c79adb009ec3868f98abe6eef0a648a"
+  },
   {
    "ts": "2026-12-10T09:09:04.844Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0x366f82c9c3deb799a2d2413f6b7623127488eeee65d1912d222491e5a3e2944b"
-  },
-  {
-   "ts": "2026-12-10T00:19:06.548Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
-   "status": "allowed",
-   "tx": "0x9067524fa5ba083893349ad13398bacdc581362d7b835bd070a49349b2289929"
   }
  ],
  "status": "running (GitHub Actions)"
