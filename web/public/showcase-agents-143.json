@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T02:10:44.909Z",
+ "updatedAt": "2026-12-10T02:20:54.887Z",
  "totals": {
   "allowed": 8796,
-  "blocked": 1580,
+  "blocked": 1581,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1081,
-   "blocked": 611
+   "blocked": 612
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T02:20:54.867Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xaef489a0b33eca6e435562ad1fc5e5be1cb35c4a86fb84eb7cf84a2b2245f5c7)",
+   "tx": "0x685bfdda6f0450f91fa00447d51e8c3edc66c9d756606a08aa5c1d8c7af0f891"
+  },
   {
    "ts": "2026-12-10T02:10:44.891Z",
    "persona": "dca1",
@@ -608,14 +617,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x6481b8f20c74d77b79305a50ef722389214c2426241776af089c98379b88a6df"
-  },
-  {
-   "ts": "2026-12-09T16:52:23.961Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Tipper agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0xf74ad22de2973c01cd3cf22b78b35a82bf13c037fc933c8a373b5de6c8561da4"
   }
  ],
  "status": "running (GitHub Actions)"
