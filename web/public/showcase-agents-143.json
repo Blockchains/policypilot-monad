@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T00:29:17.123Z",
+ "updatedAt": "2026-12-10T00:39:31.022Z",
  "totals": {
-  "allowed": 8786,
+  "allowed": 8787,
   "blocked": 1580,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1459,
+   "allowed": 1460,
    "blocked": 0
   },
   {
@@ -132,6 +132,30 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T00:39:31.004Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the DCA bot agent",
+   "status": "allowed",
+   "tx": "0xe1741b7830caaa7bec2e0b2c65392f02b9df0d171ee503e63352d4ef9318f737"
+  },
+  {
+   "ts": "2026-12-10T00:39:22.652Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009952393575921241. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x5dcf1070fe09196d7eb45344efa90c92845a00a2ea2618561065a4505a41b423"
+  },
+  {
+   "ts": "2026-12-10T00:39:21.076Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000020695527803978 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x2e5101a41248bd41df65891bb0be88bf0ec7a22cf2f6801fb942c0cecc16a695"
+  },
   {
    "ts": "2026-12-10T00:29:17.106Z",
    "persona": "payroll",
@@ -592,30 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Staker agent",
    "status": "allowed",
    "tx": "0x888e85bca23820c9a8b259dad59f1aae23158df80cdc65d2f18a321e617bc9d0"
-  },
-  {
-   "ts": "2026-12-09T15:18:58.814Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x7277ded771bf47f466dd4c8fb02bc8c350ca13ac7b4fa73dd8daa7d7cc2e4097"
-  },
-  {
-   "ts": "2026-12-09T15:08:50.127Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
-   "status": "allowed",
-   "tx": "0x53220e062265238d7f30d2aadb1be7f68404dcb227fd48cdf736761972bbe8d2"
-  },
-  {
-   "ts": "2026-12-09T14:58:40.563Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x3a50e38fb10a4f9e6494f8ac2b31e8c307a14fb6f3fec37fea47edcaecb84cc9"
   }
  ],
  "status": "running (GitHub Actions)"
