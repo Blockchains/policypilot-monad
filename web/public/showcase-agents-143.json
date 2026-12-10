@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T08:58:51.770Z",
+ "updatedAt": "2026-12-10T09:09:04.867Z",
  "totals": {
   "allowed": 8833,
-  "blocked": 1584,
+  "blocked": 1585,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 816,
-   "blocked": 971
+   "blocked": 972
   },
   {
    "id": "dca1",
@@ -132,6 +132,31 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T09:09:04.844Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x0501a424bd0847f226d7e24fb56ebd7ac53c15722e2fad63122f8b9d6405e614"
+  },
+  {
+   "ts": "2026-12-10T09:08:57.177Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009994277991463346. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x51abd34e23d1513fe45e94a13e5cfc2c40dbd3a955c0f40c9bf1879508988a40"
+  },
+  {
+   "ts": "2026-12-10T09:08:55.264Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000033544839815036 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x37589945b9e13bf016de274c81a03473e67f0694ece20641c5876aed7861c683"
+  },
   {
    "ts": "2026-12-10T08:58:51.748Z",
    "persona": "tipper",
@@ -591,31 +616,6 @@
    "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
    "status": "allowed",
    "tx": "0x9067524fa5ba083893349ad13398bacdc581362d7b835bd070a49349b2289929"
-  },
-  {
-   "ts": "2026-12-10T00:08:56.286Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0xbddf001f2c604e08a5680dbcc31a26cd550aad260945bca89db507c8caef0bca"
-  },
-  {
-   "ts": "2026-12-09T23:58:44.616Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x4ee906200518b54d18669b0bdf1b583e217a2f399f91ccc7c1433063c35cb2fa"
-  },
-  {
-   "ts": "2026-12-09T23:48:34.983Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x4abf8ab406ef33e6641ed41feccb8c32b448a6623feceead5ba6ba91fe59671a"
   }
  ],
  "status": "running (GitHub Actions)"
