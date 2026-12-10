@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T14:13:50.891Z",
+ "updatedAt": "2026-12-10T14:24:00.675Z",
  "totals": {
   "allowed": 8861,
-  "blocked": 1587,
+  "blocked": 1588,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1090,
-   "blocked": 614
+   "blocked": 615
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T14:24:00.653Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x1a7841f2908059e20427207c66eea55c1ba00e7b8e43415d611b53abd1d46e8a)",
+   "tx": "0x1a700f5a9ca48617d67b4e96917331a7ab54b9d5162cef181862d3174ef0422a"
+  },
   {
    "ts": "2026-12-10T14:13:50.869Z",
    "persona": "rogue",
@@ -608,14 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x25f2f625e711bc8934fe0da517048883c2e6c355a0cca59c6915dae6ca12874c"
-  },
-  {
-   "ts": "2026-12-10T05:03:08.488Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x8e24c92fc07bab1a865f1ba54ae11e0bb838aec7590f5b23ba6cbe564acbf89d"
   }
  ],
  "status": "running (GitHub Actions)"
