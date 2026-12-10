@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T06:14:00.236Z",
+ "updatedAt": "2026-12-10T06:24:07.896Z",
  "totals": {
   "allowed": 8817,
-  "blocked": 1583,
+  "blocked": 1584,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1084,
-   "blocked": 612
+   "blocked": 613
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T06:24:07.877Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x4413162686a24036cfb25fd5c86d4084986514f210760a3ee47922eece16f00f)",
+   "tx": "0x24741ad139c99f47a9e4e67bb0458eb4ebc05d05b8ec9f507a0f9e6ba13bf9f1"
+  },
   {
    "ts": "2026-12-10T06:14:00.215Z",
    "persona": "dca1",
@@ -609,14 +618,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x4e95ab23971de7225d9d322eb3364a6246b62ce9eb99674a9452f592b74affbb"
-  },
-  {
-   "ts": "2026-12-09T20:35:18.360Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x26391b087289aab8ec83909b4028eb62df8a0446f65d7ba706a7ba11e00b200e"
   }
  ],
  "status": "running (GitHub Actions)"
