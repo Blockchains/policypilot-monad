@@ -1,10 +1,10 @@
 {
  "v": 1,
- "generated": 1796936820,
+ "generated": 1796938510,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
- "callsThisRun": 14,
+ "callsThisRun": 13,
  "calls": {
   "fng": {
    "ok": 1,
@@ -19,7 +19,7 @@
    "fail": 0
   },
   "gdelt": {
-   "ok": 1,
+   "ok": 0,
    "fail": 1
   }
  },
@@ -30,11 +30,10 @@
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.2693,
-   "confidence": 0.28,
+   "score": -0.4472,
+   "confidence": 0.13,
    "used": [
     "mastodon",
-    "gdelt",
     "coingecko",
     "fng"
    ],
@@ -44,14 +43,8 @@
      "confidence": 0.02,
      "n": 1
     },
-    "gdelt": {
-     "score": -0.1149,
-     "confidence": 0.3,
-     "n": 2,
-     "note": "mean tone -0.57 over 2 points"
-    },
     "coingecko": {
-     "score": -0.2355,
+     "score": -0.2352,
      "confidence": 0.25,
      "note": "up 78.26% vs 81.8% mean of 96"
     },
@@ -70,23 +63,23 @@
     "n": 0
    },
    "attention": {
-    "vol24": 42,
+    "vol24": 46,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 9,
+   "trendingRank": 12,
    "sample": {
-    "fetched": 71,
-    "kept": 6,
+    "fetched": 72,
+    "kept": 7,
     "dropped": {
-     "bot": 11,
+     "bot": 13,
+     "new-account": 6,
      "lang": 4,
      "low-followers": 2,
      "author-flood": 13,
-     "new-account": 5,
      "tag-spam": 1,
-     "old": 29
+     "old": 26
     }
    },
    "sources": [
@@ -97,12 +90,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-09T21:07:00.000Z",
-    "to": "2026-12-10T21:07:00.000Z"
+    "from": "2026-12-09T21:35:10.000Z",
+    "to": "2026-12-10T21:35:10.000Z"
    }
   },
   "BTC": {
-   "score": -0.4921,
+   "score": -0.4855,
    "confidence": 0.185,
    "used": [
     "mastodon",
@@ -116,9 +109,9 @@
      "n": 2
     },
     "coingecko": {
-     "score": -0.1759,
+     "score": -0.1595,
      "confidence": 0.25,
-     "note": "up 71.68% vs 74.3% mean of 96"
+     "note": "up 72% vs 74.4% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -140,16 +133,16 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 3,
+   "trendingRank": 2,
    "sample": {
     "fetched": 75,
-    "kept": 9,
+    "kept": 8,
     "dropped": {
+     "lang": 30,
      "bot": 22,
      "new-account": 7,
-     "lang": 26,
      "duplicate": 1,
-     "author-flood": 10
+     "author-flood": 7
     }
    },
    "sources": [
@@ -165,12 +158,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-09T21:07:00.000Z",
-    "to": "2026-12-10T21:07:00.000Z"
+    "from": "2026-12-09T21:35:10.000Z",
+    "to": "2026-12-10T21:35:10.000Z"
    }
   },
   "SOL": {
-   "score": 0.0296,
+   "score": -0.164,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -178,9 +171,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.5873,
+     "score": 0.2776,
      "confidence": 0.25,
-     "note": "up 86.49% vs 77.7% mean of 96"
+     "note": "up 82.05% vs 77.9% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -197,32 +190,32 @@
     "n": 0
    },
    "attention": {
-    "vol24": 32,
+    "vol24": 31,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 1,
+   "trendingRank": null,
    "sample": {
     "fetched": 40,
     "kept": 2,
     "dropped": {
      "low-followers": 14,
      "new-account": 7,
-     "lang": 6,
+     "lang": 5,
      "author-flood": 2,
      "bot": 1,
-     "old": 8
+     "old": 9
     }
    },
    "sources": [],
    "window": {
-    "from": "2026-12-09T21:07:00.000Z",
-    "to": "2026-12-10T21:07:00.000Z"
+    "from": "2026-12-09T21:35:10.000Z",
+    "to": "2026-12-10T21:35:10.000Z"
    }
   },
   "MON": {
-   "score": 0.1824,
+   "score": 0.1803,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -230,9 +223,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.8319,
+     "score": 0.8285,
      "confidence": 0.25,
-     "note": "up 75% vs 62.5% mean of 96"
+     "note": "up 75% vs 62.6% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -254,7 +247,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 12,
+   "trendingRank": 8,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -264,8 +257,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-09T21:07:00.000Z",
-    "to": "2026-12-10T21:07:00.000Z"
+    "from": "2026-12-09T21:35:10.000Z",
+    "to": "2026-12-10T21:35:10.000Z"
    }
   }
  }
