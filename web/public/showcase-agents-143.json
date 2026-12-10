@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-10T22:22:00.801Z",
+ "updatedAt": "2026-12-10T22:32:08.200Z",
  "totals": {
   "allowed": 8904,
-  "blocked": 1592,
+  "blocked": 1593,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1096,
-   "blocked": 616
+   "blocked": 617
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-10T22:32:08.178Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0xdc9d0ce2761ecb115703972dbbfb1ea0a1316731b090ffd611060af2eb79555e)",
+   "tx": "0xd8f9fac87ff274c1147f9b5a6272276a3159c285482faf5164b21008fa2f99f8"
+  },
   {
    "ts": "2026-12-10T22:22:00.779Z",
    "persona": "rogue",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x3743a4aac19ce0a558b0b65271ad433b4580f8edc79d229a219c70c60ea19965"
-  },
-  {
-   "ts": "2026-12-10T12:21:55.775Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
-   "status": "allowed",
-   "tx": "0x539c1fb37845dd1e55c3bb2b28949882446c9d71e5217296d0c5509afb41012d"
   }
  ],
  "status": "running (GitHub Actions)"
