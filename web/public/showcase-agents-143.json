@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T17:02:35.270Z",
+ "updatedAt": "2026-12-11T17:12:45.092Z",
  "totals": {
-  "allowed": 9006,
+  "allowed": 9007,
   "blocked": 1602,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,35 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1110,
+   "allowed": 1111,
    "blocked": 620
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T17:12:45.070Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0xe11a07ff519939f97abff98498eb719066de871c1fb6c801b0be9eeb8da43547"
+  },
+  {
+   "ts": "2026-12-11T17:12:37.832Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.01 → 0.009975487773482215. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x6b141ca827bf1a4b1b7f7958897eccba00ceb726f988ebe8c4a6f0121f94595d"
+  },
+  {
+   "ts": "2026-12-11T17:12:37.145Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000010273099392591 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x2ea779739d6596f053ffa288ff41fe626fb02ba4f358c918f814033d25b17cca"
+  },
   {
    "ts": "2026-12-11T17:02:35.250Z",
    "persona": "payroll",
@@ -592,30 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x757ad1b74a145423262da6db452e98c201262fa1b551d838b88dc08398709b20"
-  },
-  {
-   "ts": "2026-12-11T08:51:42.760Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x181ee0135cd1be37e348c88bb22cf6a1c538605cde2d0fbd52fa69799333dfba"
-  },
-  {
-   "ts": "2026-12-11T08:41:32.648Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x713bf7b4ab3b3d5af79ff6348a4332584300c6ec9fc1f111655f6a8a370fa1e7"
-  },
-  {
-   "ts": "2026-12-11T08:31:24.080Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x77506c972eae597bd544d96dd9f91bcd8a4ba1faedf3c296bac0990cd3f53803"
   }
  ],
  "status": "running (GitHub Actions)"
