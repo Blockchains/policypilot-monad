@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T15:51:40.061Z",
+ "updatedAt": "2026-12-11T16:01:47.717Z",
  "totals": {
-  "allowed": 8999,
+  "allowed": 9000,
   "blocked": 1602,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1109,
+   "allowed": 1110,
    "blocked": 620
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T16:01:47.695Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x064bfba22d0dabe22ba21cbf0f413d96faae2fb1c78b6838a0b390c7081f72d1"
+  },
   {
    "ts": "2026-12-11T15:51:40.041Z",
    "persona": "dca1",
@@ -608,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the team treasury (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x2b19a94787ec50158b82de62e6dd392b8be2ad3053d499fe6f08d1d634ea1026"
-  },
-  {
-   "ts": "2026-12-11T07:30:36.604Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01000935831920533 → 0.009964822864335297. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0xd97124bf664f006de9a6c04fc833b631f4537ed106147ff8499dd3169f5400d7"
   }
  ],
  "status": "running (GitHub Actions)"
