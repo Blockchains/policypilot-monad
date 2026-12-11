@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T18:33:33.191Z",
+ "updatedAt": "2026-12-11T18:43:40.391Z",
  "totals": {
   "allowed": 9014,
-  "blocked": 1603,
+  "blocked": 1604,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 838,
-   "blocked": 982
+   "blocked": 983
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T18:43:40.372Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0xa62c896c8e21febc7cb4fba7fcbcef45b0b773a983b6ae6132eaec61080369e5"
+  },
   {
    "ts": "2026-12-11T18:33:33.171Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "Added 0.000038689664878287 MON so the clip pool can run the larger size",
    "status": "topped",
    "tx": "0x9658af2659be72aaa8cbec99d0590b305f895290cc29cac21a7d8452138e163f"
-  },
-  {
-   "ts": "2026-12-11T10:02:33.346Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the team treasury",
-   "status": "allowed",
-   "tx": "0x3715e8b70bb2ea42bb92a708c64f7be8ee3e4a2618d313d89fcc98ca3d3b461a"
   }
  ],
  "status": "running (GitHub Actions)"
