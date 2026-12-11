@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1796997652,
+ "generated": 1796999336,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -24,14 +24,14 @@
   }
  },
  "errors": [
-  "gdelt: fetch failed"
+  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com"
  ],
  "fearGreed": 5,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.2856,
-   "confidence": 0.14,
+   "score": -0.2602,
+   "confidence": 0.13,
    "used": [
     "mastodon",
     "coingecko",
@@ -39,12 +39,12 @@
    ],
    "components": {
     "mastodon": {
-     "score": -0.4312,
-     "confidence": 0.04,
-     "n": 2
+     "score": -0.25,
+     "confidence": 0.02,
+     "n": 1
     },
     "coingecko": {
-     "score": 0.1218,
+     "score": 0.1223,
      "confidence": 0.25,
      "note": "up 83.72% vs 81.9% mean of 96"
     },
@@ -55,39 +55,34 @@
     }
    },
    "crowd": {
-    "value": -0.4312,
-    "n": 2
+    "value": -0.25,
+    "n": 1
    },
    "influencers": {
     "value": 0,
     "n": 0
    },
    "attention": {
-    "vol24": 39,
+    "vol24": 41,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 11,
+   "trendingRank": null,
    "sample": {
     "fetched": 75,
     "kept": 6,
     "dropped": {
-     "bot": 11,
+     "new-account": 3,
+     "author-flood": 11,
+     "bot": 10,
      "lang": 7,
-     "new-account": 2,
-     "author-flood": 9,
      "tag-spam": 1,
      "low-followers": 3,
-     "old": 36
+     "old": 34
     }
    },
    "sources": [
-    {
-     "url": "https://mastodon.social/@newisty/117767265045761500",
-     "user": "newisty",
-     "pol": -0.6124
-    },
     {
      "url": "https://mastodon.social/@robotfx/117767073602767206",
      "user": "robotfx",
@@ -95,13 +90,13 @@
     }
    ],
    "window": {
-    "from": "2026-12-10T14:00:52.000Z",
-    "to": "2026-12-11T14:00:52.000Z"
+    "from": "2026-12-10T14:28:56.000Z",
+    "to": "2026-12-11T14:28:56.000Z"
    }
   },
   "BTC": {
-   "score": -0.7046,
-   "confidence": 0.195,
+   "score": -0.7932,
+   "confidence": 0.185,
    "used": [
     "mastodon",
     "coingecko",
@@ -109,14 +104,14 @@
    ],
    "components": {
     "mastodon": {
-     "score": -0.0833,
-     "confidence": 0.06,
-     "n": 3
+     "score": -0.361,
+     "confidence": 0.04,
+     "n": 2
     },
     "coingecko": {
-     "score": -0.7187,
+     "score": -0.7802,
      "confidence": 0.25,
-     "note": "up 62.98% vs 73.8% mean of 96"
+     "note": "up 61.95% vs 73.7% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -125,8 +120,8 @@
     }
    },
    "crowd": {
-    "value": -0.0833,
-    "n": 3
+    "value": -0.361,
+    "n": 2
    },
    "influencers": {
     "value": 0,
@@ -138,15 +133,15 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 1,
+   "trendingRank": 3,
    "sample": {
     "fetched": 79,
     "kept": 9,
     "dropped": {
+     "author-flood": 17,
+     "bot": 24,
      "lang": 24,
-     "bot": 22,
-     "new-account": 3,
-     "author-flood": 18,
+     "new-account": 2,
      "tag-spam": 3
     }
    },
@@ -157,19 +152,14 @@
      "pol": -0.4588
     },
     {
-     "url": "https://mastodon.social/@newisty/117767323360671755",
-     "user": "newisty",
-     "pol": 0.4588
-    },
-    {
      "url": "https://mastodon.social/@robotfx/117767073602767206",
      "user": "robotfx",
      "pol": -0.25
     }
    ],
    "window": {
-    "from": "2026-12-10T14:00:52.000Z",
-    "to": "2026-12-11T14:00:52.000Z"
+    "from": "2026-12-10T14:28:56.000Z",
+    "to": "2026-12-11T14:28:56.000Z"
    }
   },
   "SOL": {
@@ -189,7 +179,7 @@
     "coingecko": {
      "score": -1,
      "confidence": 0.25,
-     "note": "up 58.82% vs 78.2% mean of 96"
+     "note": "up 58.82% vs 78.1% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -211,7 +201,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": null,
+   "trendingRank": 13,
    "sample": {
     "fetched": 40,
     "kept": 3,
@@ -232,12 +222,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-10T14:00:52.000Z",
-    "to": "2026-12-11T14:00:52.000Z"
+    "from": "2026-12-10T14:28:56.000Z",
+    "to": "2026-12-11T14:28:56.000Z"
    }
   },
   "MON": {
-   "score": -0.27,
+   "score": -0.4777,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -245,9 +235,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.108,
+     "score": -0.2243,
      "confidence": 0.25,
-     "note": "up 71.43% vs 69.8% mean of 96"
+     "note": "up 66.67% vs 70.0% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -269,7 +259,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": null,
+   "trendingRank": 14,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -279,8 +269,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-10T14:00:52.000Z",
-    "to": "2026-12-11T14:00:52.000Z"
+    "from": "2026-12-10T14:28:56.000Z",
+    "to": "2026-12-11T14:28:56.000Z"
    }
   }
  }
