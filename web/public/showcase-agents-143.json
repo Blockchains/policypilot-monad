@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T01:14:17.177Z",
+ "updatedAt": "2026-12-11T01:24:25.605Z",
  "totals": {
-  "allowed": 8919,
+  "allowed": 8920,
   "blocked": 1594,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 826,
+   "allowed": 827,
    "blocked": 977
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T01:24:25.582Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x6135bb9c97dade0d30b17c4f925a93767d14256de84a312f2e1542e0c1bf4cb2"
+  },
   {
    "ts": "2026-12-11T01:14:17.153Z",
    "persona": "dca",
@@ -608,15 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0xe93d26e598cca0405bca692123ac99c268e136266d490533573630d7219f7160"
-  },
-  {
-   "ts": "2026-12-10T15:14:53.997Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xa2ad97899e5ede4945cb7213eaba4a2c8746b5bd0dcf2ed21dbc26c65afd83eb"
   }
  ],
  "status": "running (GitHub Actions)"
