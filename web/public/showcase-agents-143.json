@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T10:02:33.361Z",
+ "updatedAt": "2026-12-11T10:12:48.161Z",
  "totals": {
-  "allowed": 8967,
+  "allowed": 8968,
   "blocked": 1599,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1492,
+   "allowed": 1493,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T10:12:48.147Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
+   "status": "allowed",
+   "tx": "0xf19ebe14e9660fff44d7cb21cc1c6dbab65ce75d202d97181ca8b835e7213cc9"
+  },
+  {
+   "ts": "2026-12-11T10:12:37.265Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Added 0.000038689664878287 MON so the clip pool can run the larger size",
+   "status": "topped",
+   "tx": "0x9658af2659be72aaa8cbec99d0590b305f895290cc29cac21a7d8452138e163f"
+  },
   {
    "ts": "2026-12-11T10:02:33.346Z",
    "persona": "payroll",
@@ -600,22 +616,6 @@
    "label": "Payroll pays 0.01 MON to the team treasury",
    "status": "allowed",
    "tx": "0x6b901b7fa731ffaccca1256a731bd3221dded31169b82fc63688eb7d33281d0a"
-  },
-  {
-   "ts": "2026-12-11T01:34:33.716Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
-   "status": "allowed",
-   "tx": "0x9a52b1a42c3060dce79a8c46b96ab4f4beb4aa88910b2ccc8194665e09a6d2e1"
-  },
-  {
-   "ts": "2026-12-11T01:24:25.582Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x6135bb9c97dade0d30b17c4f925a93767d14256de84a312f2e1542e0c1bf4cb2"
   }
  ],
  "status": "running (GitHub Actions)"
