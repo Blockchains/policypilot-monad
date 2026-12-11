@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T01:24:25.605Z",
+ "updatedAt": "2026-12-11T01:34:33.741Z",
  "totals": {
-  "allowed": 8920,
+  "allowed": 8921,
   "blocked": 1594,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1098,
+   "allowed": 1099,
    "blocked": 617
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T01:34:33.716Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x9a52b1a42c3060dce79a8c46b96ab4f4beb4aa88910b2ccc8194665e09a6d2e1"
+  },
   {
    "ts": "2026-12-11T01:24:25.582Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x731dfbead2da2ba5d2faa5b35764656bd58e17e412bbd816b9f8186aeaabd187"
-  },
-  {
-   "ts": "2026-12-10T15:25:03.701Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
-   "status": "allowed",
-   "tx": "0xe93d26e598cca0405bca692123ac99c268e136266d490533573630d7219f7160"
   }
  ],
  "status": "running (GitHub Actions)"
