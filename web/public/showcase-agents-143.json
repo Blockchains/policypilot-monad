@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T21:36:34.386Z",
+ "updatedAt": "2026-12-11T21:46:39.200Z",
  "totals": {
   "allowed": 9031,
-  "blocked": 1604,
+  "blocked": 1605,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 840,
-   "blocked": 983
+   "blocked": 984
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T21:46:39.167Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x714cd64fd7643e8930b3a1e38c5c911d78b6db3e3c673a3a51d6b5104285e447"
+  },
   {
    "ts": "2026-12-11T21:36:34.351Z",
    "persona": "dca",
@@ -607,14 +616,6 @@
    "label": "DCA bot unwraps 0.174029964342552593 WMON → MON",
    "status": "allowed",
    "tx": "0x67651652dc4fb7687312b6e41180fed0b77f707bd6476cb9a116ac080138483c"
-  },
-  {
-   "ts": "2026-12-11T13:04:50.069Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Rogue agent agent",
-   "status": "allowed",
-   "tx": "0xa4b95c30d9968156e168d3f5723b72c956e55d8c4c91aaff0b417ab00eb2e4db"
   }
  ],
  "status": "running (GitHub Actions)"
