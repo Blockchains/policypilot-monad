@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1796989203,
+ "generated": 1796990888,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -11,8 +11,8 @@
    "fail": 0
   },
   "coingecko": {
-   "ok": 3,
-   "fail": 2
+   "ok": 5,
+   "fail": 0
   },
   "mastodon": {
    "ok": 6,
@@ -24,15 +24,13 @@
   }
  },
  "errors": [
-  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com",
-  "coingecko: HTTP 429 Throttled ",
-  "coingecko: HTTP 429 {\"status\":{\"error_code\":429,\"error_message\":\"You've exceeded the Rate Limit. Ple"
+  "gdelt: fetch failed"
  ],
  "fearGreed": 5,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.2969,
+   "score": -0.2839,
    "confidence": 0.14,
    "used": [
     "mastodon",
@@ -46,9 +44,9 @@
      "n": 2
     },
     "coingecko": {
-     "score": 0.1007,
+     "score": 0.1251,
      "confidence": 0.25,
-     "note": "up 83.33% vs 81.8% mean of 96"
+     "note": "up 83.72% vs 81.8% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -70,18 +68,18 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": null,
+   "trendingRank": 9,
    "sample": {
-    "fetched": 76,
+    "fetched": 75,
     "kept": 6,
     "dropped": {
+     "new-account": 2,
+     "lang": 6,
      "author-flood": 9,
      "tag-spam": 1,
      "bot": 11,
-     "lang": 6,
      "low-followers": 3,
-     "new-account": 2,
-     "old": 38
+     "old": 37
     }
    },
    "sources": [
@@ -97,12 +95,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-10T11:40:03.000Z",
-    "to": "2026-12-11T11:40:03.000Z"
+    "from": "2026-12-10T12:08:08.000Z",
+    "to": "2026-12-11T12:08:08.000Z"
    }
   },
   "BTC": {
-   "score": -0.6861,
+   "score": -0.6713,
    "confidence": 0.185,
    "used": [
     "mastodon",
@@ -116,9 +114,9 @@
      "n": 2
     },
     "coingecko": {
-     "score": -0.6402,
+     "score": -0.6036,
      "confidence": 0.25,
-     "note": "up 64.53% vs 74.1% mean of 96"
+     "note": "up 65.02% vs 74.1% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -135,19 +133,19 @@
     "n": 0
    },
    "attention": {
-    "vol24": 79,
+    "vol24": 78,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 6,
+   "trendingRank": 5,
    "sample": {
-    "fetched": 79,
+    "fetched": 78,
     "kept": 7,
     "dropped": {
      "lang": 24,
-     "bot": 18,
-     "author-flood": 26,
+     "bot": 19,
+     "author-flood": 24,
      "new-account": 2,
      "tag-spam": 2
     }
@@ -165,15 +163,16 @@
     }
    ],
    "window": {
-    "from": "2026-12-10T11:40:03.000Z",
-    "to": "2026-12-11T11:40:03.000Z"
+    "from": "2026-12-10T12:08:08.000Z",
+    "to": "2026-12-11T12:08:08.000Z"
    }
   },
   "SOL": {
-   "score": -0.7818,
-   "confidence": 0.055,
+   "score": -0.9077,
+   "confidence": 0.13,
    "used": [
     "mastodon",
+    "coingecko",
     "fng"
    ],
    "components": {
@@ -181,6 +180,11 @@
      "score": -0.25,
      "confidence": 0.02,
      "n": 1
+    },
+    "coingecko": {
+     "score": -1,
+     "confidence": 0.25,
+     "note": "up 61.11% vs 78.7% mean of 96"
     },
     "fng": {
      "score": -0.9,
@@ -223,17 +227,23 @@
     }
    ],
    "window": {
-    "from": "2026-12-10T11:40:03.000Z",
-    "to": "2026-12-11T11:40:03.000Z"
+    "from": "2026-12-10T12:08:08.000Z",
+    "to": "2026-12-11T12:08:08.000Z"
    }
   },
   "MON": {
-   "score": -0.9,
-   "confidence": 0.045,
+   "score": -0.2455,
+   "confidence": 0.12,
    "used": [
+    "coingecko",
     "fng"
    ],
    "components": {
+    "coingecko": {
+     "score": 0.1472,
+     "confidence": 0.25,
+     "note": "up 71.43% vs 69.2% mean of 96"
+    },
     "fng": {
      "score": -0.9,
      "confidence": 0.15,
@@ -254,7 +264,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 9,
+   "trendingRank": null,
    "sample": {
     "fetched": 40,
     "kept": 0,
@@ -264,8 +274,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-10T11:40:03.000Z",
-    "to": "2026-12-11T11:40:03.000Z"
+    "from": "2026-12-10T12:08:08.000Z",
+    "to": "2026-12-11T12:08:08.000Z"
    }
   }
  }
