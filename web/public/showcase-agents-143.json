@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T20:05:05.388Z",
+ "updatedAt": "2026-12-11T20:15:15.694Z",
  "totals": {
-  "allowed": 9022,
+  "allowed": 9023,
   "blocked": 1604,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1112,
+   "allowed": 1113,
    "blocked": 621
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T20:15:15.659Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x525d7195bfdb925037f05a17b773f128940437585b5810a96ca89d28924fcbed"
+  },
   {
    "ts": "2026-12-11T20:05:05.356Z",
    "persona": "payroll",
@@ -608,14 +616,6 @@
    "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x18bd786f433f9057eb9e9c744e9152bffa9fdd63117f374beec719d506d1065d"
-  },
-  {
-   "ts": "2026-12-11T11:23:32.539Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x994674ba3e36b426c40899635183967ed5c8ec548d531f37daf096a004e16990"
   }
  ],
  "status": "running (GitHub Actions)"
