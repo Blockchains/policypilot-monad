@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T22:27:12.214Z",
+ "updatedAt": "2026-12-11T22:37:22.783Z",
  "totals": {
-  "allowed": 9034,
+  "allowed": 9035,
   "blocked": 1606,
   "ownerTxs": 31,
   "skipped": 44
@@ -27,7 +27,7 @@
    "agent": "0xb0a6cF247de8277C087E3794f68b3Eb2901B8400",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1601,
+   "allowed": 1602,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T22:37:22.744Z",
+   "persona": "dca",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0x476728601610930893e6e4bec69dae273118484371c4069bc0a5e2e8b86d9a17"
+  },
   {
    "ts": "2026-12-11T22:27:12.178Z",
    "persona": "tipper",
@@ -609,14 +617,6 @@
    "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
    "status": "allowed",
    "tx": "0x0330417a255c8f2d41d03ac6fe12ac88e3773c7b7f0a34b28832f53f02d2724c"
-  },
-  {
-   "ts": "2026-12-11T13:40:18.082Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.01 → 0.009951417166048975. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x365a82f4289da185ae4b064075c3bcfc046138f8dccfd329ee73f2f8b04a6839"
   }
  ],
  "status": "running (GitHub Actions)"
