@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T03:48:04.680Z",
+ "updatedAt": "2026-12-11T03:58:11.946Z",
  "totals": {
-  "allowed": 8934,
+  "allowed": 8935,
   "blocked": 1595,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1588,
+   "allowed": 1589,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T03:58:11.922Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0x58de3062491d17413404183d7b57f026805384836410a3d1cc607da5339aef99"
+  },
   {
    "ts": "2026-12-11T03:48:04.662Z",
    "persona": "payroll",
@@ -608,15 +616,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0x5bc02e0d589f39220a0758e749debcb194479e87e2d921f054a657a1ebed6272)",
    "tx": "0x9a3226ef6892493da285b885b1e3a281c966b69acda2324c3e691cba1ca63e2f"
-  },
-  {
-   "ts": "2026-12-10T18:18:11.879Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x37a72d78e815be71ea7047e6e9f30e7132e2607bb5b7f4c3eee5306d9489150d"
   }
  ],
  "status": "running (GitHub Actions)"
