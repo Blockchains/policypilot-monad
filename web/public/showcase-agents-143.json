@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-11T07:30:45.035Z",
+ "updatedAt": "2026-12-11T07:40:49.760Z",
  "totals": {
-  "allowed": 8954,
+  "allowed": 8955,
   "blocked": 1597,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1103,
+   "allowed": 1104,
    "blocked": 618
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-11T07:40:49.747Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x0853bc1e11bd01b03b582ce2b8d0bb0d112b263243ca764f4a0003a82f105f58"
+  },
   {
    "ts": "2026-12-11T07:30:45.021Z",
    "persona": "rogue",
@@ -607,15 +615,6 @@
    "label": "Payroll pays 0.01 MON to the Wrap/unwrap rebalancer agent",
    "status": "allowed",
    "tx": "0xd7a7825c99dec8304dde0346ca53eff14b2ba33814897157fedb9778daa310e9"
-  },
-  {
-   "ts": "2026-12-10T22:32:08.178Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xdc9d0ce2761ecb115703972dbbfb1ea0a1316731b090ffd611060af2eb79555e)",
-   "tx": "0xd8f9fac87ff274c1147f9b5a6272276a3159c285482faf5164b21008fa2f99f8"
   }
  ],
  "status": "running (GitHub Actions)"
