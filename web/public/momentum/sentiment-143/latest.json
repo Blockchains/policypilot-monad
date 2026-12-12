@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1797099001,
+ "generated": 1797100689,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -24,13 +24,13 @@
   }
  },
  "errors": [
-  "gdelt: fetch failed"
+  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com"
  ],
  "fearGreed": 7,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.3117,
+   "score": -0.2973,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -38,9 +38,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.0173,
+     "score": 0.0404,
      "confidence": 0.25,
-     "note": "up 85.29% vs 85.0% mean of 96"
+     "note": "up 85.71% vs 85.1% mean of 96"
     },
     "fng": {
      "score": -0.86,
@@ -76,13 +76,13 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-11T18:10:01.000Z",
-    "to": "2026-12-12T18:10:01.000Z"
+    "from": "2026-12-11T18:38:09.000Z",
+    "to": "2026-12-12T18:38:09.000Z"
    }
   },
   "BTC": {
-   "score": -0.1288,
-   "confidence": 0.185,
+   "score": -0.0878,
+   "confidence": 0.195,
    "used": [
     "mastodon",
     "coingecko",
@@ -90,14 +90,14 @@
    ],
    "components": {
     "mastodon": {
-     "score": 0.25,
-     "confidence": 0.04,
-     "n": 2
+     "score": 0.3708,
+     "confidence": 0.06,
+     "n": 3
     },
     "coingecko": {
-     "score": 0.6477,
+     "score": 0.6554,
      "confidence": 0.25,
-     "note": "up 76.03% vs 66.3% mean of 96"
+     "note": "up 76.19% vs 66.4% mean of 96"
     },
     "fng": {
      "score": -0.86,
@@ -106,33 +106,38 @@
     }
    },
    "crowd": {
-    "value": 0.25,
-    "n": 2
+    "value": 0.3708,
+    "n": 3
    },
    "influencers": {
     "value": 0,
     "n": 0
    },
    "attention": {
-    "vol24": 72,
+    "vol24": 73,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 1,
+   "trendingRank": 5,
    "sample": {
-    "fetched": 72,
-    "kept": 10,
+    "fetched": 73,
+    "kept": 9,
     "dropped": {
-     "bot": 12,
-     "lang": 37,
+     "lang": 39,
+     "bot": 11,
      "new-account": 5,
      "tag-spam": 2,
-     "author-flood": 5,
+     "author-flood": 6,
      "low-followers": 1
     }
    },
    "sources": [
+    {
+     "url": "https://mastodon.social/@AmericanScream/117774729179314851",
+     "user": "AmericanScream",
+     "pol": 0.6124
+    },
     {
      "url": "https://mastodon.social/@burso/117774156031758646",
      "user": "burso",
@@ -145,12 +150,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-11T18:10:01.000Z",
-    "to": "2026-12-12T18:10:01.000Z"
+    "from": "2026-12-11T18:38:09.000Z",
+    "to": "2026-12-12T18:38:09.000Z"
    }
   },
   "SOL": {
-   "score": -0.6294,
+   "score": -0.5762,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -158,9 +163,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": -0.4911,
+     "score": -0.4059,
      "confidence": 0.25,
-     "note": "up 64.71% vs 72.1% mean of 96"
+     "note": "up 65.71% vs 71.8% mean of 96"
     },
     "fng": {
      "score": -0.86,
@@ -177,31 +182,31 @@
     "n": 0
    },
    "attention": {
-    "vol24": 27,
+    "vol24": 28,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 6,
+   "trendingRank": 2,
    "sample": {
     "fetched": 40,
     "kept": 0,
     "dropped": {
+     "low-followers": 13,
      "new-account": 11,
-     "low-followers": 12,
      "bot": 1,
      "lang": 3,
-     "old": 13
+     "old": 12
     }
    },
    "sources": [],
    "window": {
-    "from": "2026-12-11T18:10:01.000Z",
-    "to": "2026-12-12T18:10:01.000Z"
+    "from": "2026-12-11T18:38:09.000Z",
+    "to": "2026-12-12T18:38:09.000Z"
    }
   },
   "MON": {
-   "score": -0.0714,
+   "score": -0.0736,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -209,7 +214,7 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.4017,
+     "score": 0.3983,
      "confidence": 0.25,
      "note": "up 80% vs 74.0% mean of 96"
     },
@@ -243,8 +248,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-11T18:10:01.000Z",
-    "to": "2026-12-12T18:10:01.000Z"
+    "from": "2026-12-11T18:38:09.000Z",
+    "to": "2026-12-12T18:38:09.000Z"
    }
   }
  }
