@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T15:24:59.959Z",
+ "updatedAt": "2026-12-12T15:35:09.007Z",
  "totals": {
-  "allowed": 9125,
+  "allowed": 9126,
   "blocked": 1616,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1126,
+   "allowed": 1127,
    "blocked": 626
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T15:35:08.981Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x28b37200be024193cb86ba2bd0b3b114f13438d0f1865562958fc116bc896cac"
+  },
   {
    "ts": "2026-12-12T15:24:59.942Z",
    "persona": "rogue",
@@ -610,14 +618,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0xd4b50a22a3ca6482f26ff3053bcc2addb93bb17ca0ef638df2bdddf17b8630aa"
-  },
-  {
-   "ts": "2026-12-12T05:33:54.221Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0x6e4e0d1d0e38ae53451680b360a267ceff3816daadbc345a6a8001091d5e3236"
   }
  ],
  "status": "running (GitHub Actions)"
