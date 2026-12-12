@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T14:24:09.205Z",
+ "updatedAt": "2026-12-12T14:34:17.978Z",
  "totals": {
   "allowed": 9121,
-  "blocked": 1614,
+  "blocked": 1615,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1126,
-   "blocked": 625
+   "blocked": 626
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T14:34:17.962Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x055049e94c185f782f9e44fec0ed7a0a65bc935cc6e1a2570e173de1bfef35c0)",
+   "tx": "0x8a35ddcf78fa13c8580ec95b4a6111e93e7d1b4c9ba119436e1a3afdca5e38f6"
+  },
   {
    "ts": "2026-12-12T14:24:09.182Z",
    "persona": "rogue",
@@ -608,14 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
    "status": "allowed",
    "tx": "0x967e296ec949e3793440a073eeeda5ec492d0f88136eb5f62c5f3d157bc2a24a"
-  },
-  {
-   "ts": "2026-12-12T04:33:01.245Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Wrap/unwrap rebalancer agent",
-   "status": "allowed",
-   "tx": "0x7cf71c1daf76fd8d079a0022181449c712d5fddd7c441661e4e4ccffe5d991af"
   }
  ],
  "status": "running (GitHub Actions)"
