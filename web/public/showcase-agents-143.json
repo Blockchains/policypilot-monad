@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T16:15:42.947Z",
+ "updatedAt": "2026-12-12T16:25:52.926Z",
  "totals": {
-  "allowed": 9130,
+  "allowed": 9131,
   "blocked": 1616,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 852,
+   "allowed": 853,
    "blocked": 990
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T16:25:52.911Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Wrap/unwrap rebalancer agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0xc4ad38a1949f0251bec3fd678c2d41d7ed80f3c6ef6db39595e36658b922ed7b"
+  },
   {
    "ts": "2026-12-12T16:15:42.933Z",
    "persona": "payroll",
@@ -609,15 +617,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0xbd92d465e9a3eba316cfafb931aca0df74d626a2e57e33bb35d6a8b1e5497f10)",
    "tx": "0x3fbd764ed27d21f2e62d393e992bf00d368412b20648918ece840c5bbe6d31aa"
-  },
-  {
-   "ts": "2026-12-12T06:16:40.112Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xb03743414b27d29fda6a4a40fc4ee167af7ca564a117d28ff117f72eeb0d48e5"
   }
  ],
  "status": "running (GitHub Actions)"
