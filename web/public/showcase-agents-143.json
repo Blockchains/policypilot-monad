@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T00:08:57.222Z",
+ "updatedAt": "2026-12-12T00:19:07.225Z",
  "totals": {
-  "allowed": 9044,
+  "allowed": 9045,
   "blocked": 1606,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1115,
+   "allowed": 1116,
    "blocked": 622
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T00:19:07.194Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0xe68b3c0e6a5122413a8fd5f9ec2a24b5ece62f0e1c516a8839baae98cb76cf73"
+  },
   {
    "ts": "2026-12-12T00:08:57.198Z",
    "persona": "payroll",
@@ -608,14 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x275fa64320cf5a59a583faec554278310f8c391bd268d7630c1d02fb72cfbbc0"
-  },
-  {
-   "ts": "2026-12-11T15:01:10.636Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.01 → 0.009989726900607409. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x4c1e6a90f88979ab88880d059ee0b3f809b9d0462218354dbbc0a073e7b2d002"
   }
  ],
  "status": "running (GitHub Actions)"
