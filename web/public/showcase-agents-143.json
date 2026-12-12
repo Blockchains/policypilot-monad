@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T00:39:27.182Z",
+ "updatedAt": "2026-12-12T00:49:35.684Z",
  "totals": {
   "allowed": 9047,
-  "blocked": 1606,
+  "blocked": 1607,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -64,7 +64,7 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 842,
-   "blocked": 984
+   "blocked": 985
   },
   {
    "id": "dca1",
@@ -132,6 +132,15 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T00:49:35.669Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
+   "status": "blocked",
+   "reason": "NotOwner",
+   "tx": "0x3c56c9a5bdc3c45e1c5f7b3144e3ec2bac403d3cea02baa9a5fe56b622028e31"
+  },
   {
    "ts": "2026-12-12T00:39:27.167Z",
    "persona": "dca",
@@ -608,14 +617,6 @@
    "label": "DCA bot unwraps 0.180088789857056088 WMON → MON",
    "status": "allowed",
    "tx": "0x9469a3860801420e095359a48b5769a10b25fe37a4bf022848207a72b7193d55"
-  },
-  {
-   "ts": "2026-12-11T15:21:27.175Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Payroll agent",
-   "status": "allowed",
-   "tx": "0xfbcbda7fde972dd90a094865247e1c4f9ab05e55c8a5af06711ede364627bba0"
   }
  ],
  "status": "running (GitHub Actions)"
