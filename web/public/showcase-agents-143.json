@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T02:41:21.925Z",
+ "updatedAt": "2026-12-12T02:51:31.454Z",
  "totals": {
-  "allowed": 9057,
+  "allowed": 9058,
   "blocked": 1608,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 843,
+   "allowed": 844,
    "blocked": 985
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T02:51:31.438Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x47b9519a31f442a447aaa0adc7b8a09b67170711018fa1dea3601fc930210fd8"
+  },
   {
    "ts": "2026-12-12T02:41:21.911Z",
    "persona": "dca",
@@ -609,14 +617,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0xe11a07ff519939f97abff98498eb719066de871c1fb6c801b0be9eeb8da43547"
-  },
-  {
-   "ts": "2026-12-11T17:12:37.832Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.01 → 0.009975487773482215. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x6b141ca827bf1a4b1b7f7958897eccba00ceb726f988ebe8c4a6f0121f94595d"
   }
  ],
  "status": "running (GitHub Actions)"
