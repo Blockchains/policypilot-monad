@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T13:23:17.368Z",
+ "updatedAt": "2026-12-12T13:33:24.734Z",
  "totals": {
-  "allowed": 9115,
+  "allowed": 9116,
   "blocked": 1614,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1125,
+   "allowed": 1126,
    "blocked": 625
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T13:33:24.716Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0xa2ecc80ace89f9e944ababb1eca2510952b53cb1e62ec6acacae7b23f5c8a1e1"
+  },
   {
    "ts": "2026-12-12T13:23:17.346Z",
    "persona": "rogue",
@@ -609,14 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x9199c2ba26bd92176529937a588d81a8618dd2108eebdc97469fc2b351b6d7a2"
-  },
-  {
-   "ts": "2026-12-12T03:32:07.558Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x1ac1c8aed1940d339876f852cff913809587ad1072116ca1ac929d8b70e90a07"
   }
  ],
  "status": "running (GitHub Actions)"
