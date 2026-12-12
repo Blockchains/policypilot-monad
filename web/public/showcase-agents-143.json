@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T20:08:53.014Z",
+ "updatedAt": "2026-12-12T20:18:59.130Z",
  "totals": {
-  "allowed": 9151,
+  "allowed": 9152,
   "blocked": 1618,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1543,
+   "allowed": 1544,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T20:18:59.107Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Tipper agent",
+   "status": "allowed",
+   "tx": "0xcbfdb806da7e0e016d02b1a0d9ed8dc239567ceba8b90655c94cec30b5cf16be"
+  },
   {
    "ts": "2026-12-12T20:08:52.991Z",
    "persona": "dca",
@@ -608,15 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Rogue agent agent",
    "status": "allowed",
    "tx": "0xf77ffc294d8ec1ade82f15ef838e3124e0134619539848a5714027bf11ac2d29"
-  },
-  {
-   "ts": "2026-12-12T10:30:45.615Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0xa0bfd639a47d6c969da27d63d0a03da12f919fe10f8052de7925d71d37d5f3e4)",
-   "tx": "0x336c702f4482de616eb7897271f3b0a686001e40f234a80db57a701f4c46e81d"
   }
  ],
  "status": "running (GitHub Actions)"
