@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T02:10:54.391Z",
+ "updatedAt": "2026-12-12T02:21:03.310Z",
  "totals": {
   "allowed": 9055,
-  "blocked": 1607,
+  "blocked": 1608,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1117,
-   "blocked": 622
+   "blocked": 623
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T02:21:03.295Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x679767fdb0c97a2debb7209e5ee5f545801c7cb6d0882d67ca6e437404205f5e)",
+   "tx": "0x74e1f866eb9f616554ad5c7f125547a1535acb7b81f89562403c9522b21ac9e5"
+  },
   {
    "ts": "2026-12-12T02:10:54.377Z",
    "persona": "payroll",
@@ -608,14 +617,6 @@
    "label": "Payroll pays 0.01 MON to the Tipper agent",
    "status": "allowed",
    "tx": "0x1133a3b4237edb438b66282a175c92b95697de93aa24f6857723e07108e4935c"
-  },
-  {
-   "ts": "2026-12-11T16:52:25.624Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
-   "status": "allowed",
-   "tx": "0x58938361757bae87f5e2d0843e26d62c6d1ab4912b3e8e2f7b10b192378bb567"
   }
  ],
  "status": "running (GitHub Actions)"
