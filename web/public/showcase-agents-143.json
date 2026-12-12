@@ -10,10 +10,10 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T22:31:11.064Z",
+ "updatedAt": "2026-12-12T22:41:21.211Z",
  "totals": {
   "allowed": 9164,
-  "blocked": 1619,
+  "blocked": 1620,
   "ownerTxs": 31,
   "skipped": 44
  },
@@ -128,10 +128,19 @@
    "perActionCapMON": "0.01",
    "pending": false,
    "allowed": 1132,
-   "blocked": 627
+   "blocked": 628
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T22:41:21.187Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
+   "status": "blocked",
+   "reason": "RequestAlreadyExecuted(0x7bddc2ba67d9cd89f4e59e40e8a842142c94275a7478b31936e25f39e6e92c76)",
+   "tx": "0xac78d747ff700584b4f8805f4aebafa79ef0b8bd1d6790706fe82bc4dc94d0b7"
+  },
   {
    "ts": "2026-12-12T22:31:11.038Z",
    "persona": "rogue",
@@ -608,14 +617,6 @@
    "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
    "status": "allowed",
    "tx": "0x529329d4f60935abab6d47c3225fbc2956579f38ed1856375b08caa86e0e9e8d"
-  },
-  {
-   "ts": "2026-12-12T12:52:52.335Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x17dab69c7a4e586bdf36177ccb66c92998f871f6e6fc816d83c6e4d21982481d"
   }
  ],
  "status": "running (GitHub Actions)"
