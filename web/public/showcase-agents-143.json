@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T17:26:44.727Z",
+ "updatedAt": "2026-12-12T17:36:53.454Z",
  "totals": {
-  "allowed": 9137,
+  "allowed": 9138,
   "blocked": 1616,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1128,
+   "allowed": 1129,
    "blocked": 626
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-12T17:36:53.438Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x82b8a48da2b4fdaa86ad2522cdb103efed51a8b6c2b9ca0440d4fe7972095ea9"
+  },
   {
    "ts": "2026-12-12T17:26:44.711Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Tipper tips 0.01 MON to the DCA bot agent",
    "status": "allowed",
    "tx": "0x15717b2d21e1234a08f5ff9ef86f41d9f3a561ef2c0fc1e15090f60b7b61c7f7"
-  },
-  {
-   "ts": "2026-12-12T07:27:49.426Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
-   "status": "allowed",
-   "tx": "0xa0856b3ec10e4b87e0e3c737b9c35a1a728308bc464c7860fa4e9c92fe9cc84f"
   }
  ],
  "status": "running (GitHub Actions)"
