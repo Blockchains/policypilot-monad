@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T16:03:13.155Z",
+ "updatedAt": "2026-12-13T16:13:22.147Z",
  "totals": {
-  "allowed": 9258,
+  "allowed": 9259,
   "blocked": 1630,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1144,
+   "allowed": 1145,
    "blocked": 632
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T16:13:22.125Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0xbf8b6e72f192b6e9c2c89522e6b28f07f85d1f34801fe0e030095572372a958c"
+  },
   {
    "ts": "2026-12-13T16:03:13.134Z",
    "persona": "tipper",
@@ -609,15 +617,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0x85d490a235f2e777244989c49a79a3b89a50c651e0e66bc32ee0c8ccf1d7e81d)",
    "tx": "0x9ea4891ed24cd6590d659fa603caaadc5d3828b7b073afe489d47e0b964b8545"
-  },
-  {
-   "ts": "2026-12-13T06:40:28.474Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x280ce1d2896aca8e74997dc0ec179fa43e7f65c8b3d513c7813cc6478270eec1"
   }
  ],
  "status": "running (GitHub Actions)"
