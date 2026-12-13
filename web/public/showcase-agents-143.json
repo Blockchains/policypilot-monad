@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T03:48:20.515Z",
+ "updatedAt": "2026-12-13T03:58:25.921Z",
  "totals": {
-  "allowed": 9192,
+  "allowed": 9193,
   "blocked": 1623,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1533,
+   "allowed": 1534,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T03:58:25.901Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Payroll agent",
+   "status": "allowed",
+   "tx": "0x4c7ecd37b5634c47075ee8715de8e7a9d9e054585fc4d4eaa1e9efbb84925669"
+  },
   {
    "ts": "2026-12-13T03:48:20.494Z",
    "persona": "tester",
@@ -609,15 +617,6 @@
    "status": "blocked",
    "reason": "RequestAlreadyExecuted(0x989e6e8af0267fafb852e8816b55a6dee83beaa4c3309154ee7469cc41777f93)",
    "tx": "0x26d2630c603cbf46708cc01cc6424e4ff5ad38f33bf87384b477ef174c3abfca"
-  },
-  {
-   "ts": "2026-12-12T18:27:45.005Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x2adc5f7b44e93603d35cc947343dac252f4f7a22dfc6c7797b13777ec5ebf9a5"
   }
  ],
  "status": "running (GitHub Actions)"
