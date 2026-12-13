@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T16:23:32.299Z",
+ "updatedAt": "2026-12-13T16:33:41.780Z",
  "totals": {
-  "allowed": 9260,
+  "allowed": 9261,
   "blocked": 1630,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 868,
+   "allowed": 869,
    "blocked": 998
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T16:33:41.756Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the Payroll agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0x95ce0b786710d760c033c819b9bcd6b01fbfa060300fc0cd11ca2012794eb02d"
+  },
   {
    "ts": "2026-12-13T16:23:32.278Z",
    "persona": "payroll",
@@ -608,14 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
    "status": "allowed",
    "tx": "0x8f254fdc0f924d5b22bc4e55100a412310d59ed39d435acb458b0671344f83b2"
-  },
-  {
-   "ts": "2026-12-13T07:00:39.645Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010074541204145495 → 0.010068841653255972. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0xc1c8052189f44e370470b3ad3e25a9f4b1dcc7ad750b207110c8983deabd8000"
   }
  ],
  "status": "running (GitHub Actions)"
