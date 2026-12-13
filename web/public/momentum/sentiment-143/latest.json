@@ -1,6 +1,6 @@
 {
  "v": 1,
- "generated": 1797181774,
+ "generated": 1797183462,
  "staleAfterH": 3,
  "source": "GitHub Actions: mastodon.social tags, GDELT news tone, CoinGecko votes, Fear & Greed",
  "method": "docs/sentiment.md#public-sources",
@@ -11,8 +11,8 @@
    "fail": 0
   },
   "coingecko": {
-   "ok": 5,
-   "fail": 0
+   "ok": 4,
+   "fail": 1
   },
   "mastodon": {
    "ok": 6,
@@ -24,13 +24,14 @@
   }
  },
  "errors": [
-  "gdelt: HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com"
+  "gdelt: fetch failed",
+  "coingecko: HTTP 429 Throttled "
  ],
  "fearGreed": 7,
  "xSnapshot": 1794186575,
  "assets": {
   "ETH": {
-   "score": -0.1414,
+   "score": -0.1445,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -38,7 +39,7 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.2897,
+     "score": 0.2848,
      "confidence": 0.25,
      "note": "up 92.31% vs 88.0% mean of 96"
     },
@@ -62,7 +63,7 @@
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": null,
+   "trendingRank": 6,
    "sample": {
     "fetched": 71,
     "kept": 5,
@@ -77,12 +78,12 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-12T17:09:34.000Z",
-    "to": "2026-12-13T17:09:34.000Z"
+    "from": "2026-12-12T17:37:42.000Z",
+    "to": "2026-12-13T17:37:42.000Z"
    }
   },
   "BTC": {
-   "score": -0.3419,
+   "score": -0.3109,
    "confidence": 0.195,
    "used": [
     "mastodon",
@@ -96,9 +97,9 @@
      "n": 3
     },
     "coingecko": {
-     "score": 0.261,
+     "score": 0.3416,
      "confidence": 0.25,
-     "note": "up 78.03% vs 74.1% mean of 96"
+     "note": "up 79.39% vs 74.3% mean of 96"
     },
     "fng": {
      "score": -0.86,
@@ -115,23 +116,23 @@
     "n": 0
    },
    "attention": {
-    "vol24": 60,
+    "vol24": 62,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 4,
+   "trendingRank": 3,
    "sample": {
     "fetched": 74,
     "kept": 7,
     "dropped": {
-     "lang": 22,
+     "lang": 26,
      "bot": 11,
-     "new-account": 13,
+     "new-account": 11,
      "tag-spam": 2,
      "duplicate": 1,
      "author-flood": 4,
-     "old": 14
+     "old": 12
     }
    },
    "sources": [
@@ -152,12 +153,12 @@
     }
    ],
    "window": {
-    "from": "2026-12-12T17:09:34.000Z",
-    "to": "2026-12-13T17:09:34.000Z"
+    "from": "2026-12-12T17:37:42.000Z",
+    "to": "2026-12-13T17:37:42.000Z"
    }
   },
   "SOL": {
-   "score": -0.1347,
+   "score": 0.0152,
    "confidence": 0.12,
    "used": [
     "coingecko",
@@ -165,9 +166,9 @@
    ],
    "components": {
     "coingecko": {
-     "score": 0.3005,
+     "score": 0.5404,
      "confidence": 0.25,
-     "note": "up 70% vs 65.5% mean of 96"
+     "note": "up 73.68% vs 65.6% mean of 96"
     },
     "fng": {
      "score": -0.86,
@@ -184,43 +185,37 @@
     "n": 0
    },
    "attention": {
-    "vol24": 21,
+    "vol24": 22,
     "baseline24": null,
     "volRatio": null,
     "accel6h": null
    },
-   "trendingRank": 9,
+   "trendingRank": 11,
    "sample": {
     "fetched": 40,
     "kept": 1,
     "dropped": {
      "low-followers": 14,
+     "new-account": 2,
      "lang": 2,
-     "new-account": 1,
      "author-flood": 2,
      "bot": 1,
-     "old": 19
+     "old": 18
     }
    },
    "sources": [],
    "window": {
-    "from": "2026-12-12T17:09:34.000Z",
-    "to": "2026-12-13T17:09:34.000Z"
+    "from": "2026-12-12T17:37:42.000Z",
+    "to": "2026-12-13T17:37:42.000Z"
    }
   },
   "MON": {
-   "score": -0.0779,
-   "confidence": 0.12,
+   "score": -0.86,
+   "confidence": 0.045,
    "used": [
-    "coingecko",
     "fng"
    ],
    "components": {
-    "coingecko": {
-     "score": 0.3913,
-     "confidence": 0.25,
-     "note": "up 81.82% vs 76.0% mean of 96"
-    },
     "fng": {
      "score": -0.86,
      "confidence": 0.15,
@@ -251,8 +246,8 @@
    },
    "sources": [],
    "window": {
-    "from": "2026-12-12T17:09:34.000Z",
-    "to": "2026-12-13T17:09:34.000Z"
+    "from": "2026-12-12T17:37:42.000Z",
+    "to": "2026-12-13T17:37:42.000Z"
    }
   }
  }
