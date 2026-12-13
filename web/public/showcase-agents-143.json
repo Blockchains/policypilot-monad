@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T16:13:22.147Z",
+ "updatedAt": "2026-12-13T16:23:32.299Z",
  "totals": {
-  "allowed": 9259,
+  "allowed": 9260,
   "blocked": 1630,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1563,
+   "allowed": 1564,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T16:23:32.278Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the team treasury",
+   "status": "allowed",
+   "tx": "0x4c61dbf8a7aaaabbdcb4ee071d1a14a139c739a878e94d6a6e26c82517a95603"
+  },
   {
    "ts": "2026-12-13T16:13:22.125Z",
    "persona": "tester",
@@ -608,15 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010074541204145495 → 0.010068841653255972. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xc1c8052189f44e370470b3ad3e25a9f4b1dcc7ad750b207110c8983deabd8000"
-  },
-  {
-   "ts": "2026-12-13T06:50:36.195Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x85d490a235f2e777244989c49a79a3b89a50c651e0e66bc32ee0c8ccf1d7e81d)",
-   "tx": "0x9ea4891ed24cd6590d659fa603caaadc5d3828b7b073afe489d47e0b964b8545"
   }
  ],
  "status": "running (GitHub Actions)"
