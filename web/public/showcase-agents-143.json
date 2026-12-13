@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T05:39:42.181Z",
+ "updatedAt": "2026-12-13T05:49:49.249Z",
  "totals": {
-  "allowed": 9203,
+  "allowed": 9204,
   "blocked": 1623,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1137,
+   "allowed": 1138,
    "blocked": 629
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T05:49:49.226Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
+   "status": "allowed",
+   "tx": "0x2d9bb030b550009c74cd3ac9bc931445c299f3b87fb357c1bb820c3695b82c59"
+  },
   {
    "ts": "2026-12-13T05:39:42.155Z",
    "persona": "rogue",
@@ -608,14 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Tipper agent",
    "status": "allowed",
    "tx": "0xcbfdb806da7e0e016d02b1a0d9ed8dc239567ceba8b90655c94cec30b5cf16be"
-  },
-  {
-   "ts": "2026-12-12T20:08:52.991Z",
-   "persona": "dca",
-   "actor": "agent",
-   "label": "DCA bot buys USDC with 0.01 MON on PancakeSwap v3",
-   "status": "allowed",
-   "tx": "0x6a7359c512c8600024ff709c8bd3d2e9b7501b804f6d091193c67c05073eadb5"
   }
  ],
  "status": "running (GitHub Actions)"
