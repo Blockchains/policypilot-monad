@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T00:45:19.873Z",
+ "updatedAt": "2026-12-13T00:55:26.029Z",
  "totals": {
-  "allowed": 9176,
+  "allowed": 9177,
   "blocked": 1621,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1530,
+   "allowed": 1531,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T00:55:26.009Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the team treasury",
+   "status": "allowed",
+   "tx": "0x73ea85fd882bf6e729cc15cf43abc6c0b2e40fadbe6ee0c5add590bcf1574af7"
+  },
   {
    "ts": "2026-12-13T00:45:19.853Z",
    "persona": "tester",
@@ -608,15 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x28b37200be024193cb86ba2bd0b3b114f13438d0f1865562958fc116bc896cac"
-  },
-  {
-   "ts": "2026-12-12T15:24:59.942Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0x25b4448571737636a2f6cca184f9bfa24d8ead2176d0c08d38e2a1ea1bbbbb90"
   }
  ],
  "status": "running (GitHub Actions)"
