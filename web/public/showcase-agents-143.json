@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T06:50:36.221Z",
+ "updatedAt": "2026-12-13T07:00:47.462Z",
  "totals": {
-  "allowed": 9208,
+  "allowed": 9209,
   "blocked": 1625,
   "ownerTxs": 31,
   "skipped": 44
@@ -115,7 +115,7 @@
    "agent": "0x13EA6e579D96C7b06813f3Da6b75C82e37aFb007",
    "perActionCapMON": "0.005",
    "pending": false,
-   "allowed": 1536,
+   "allowed": 1537,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T07:00:47.437Z",
+   "persona": "tipper",
+   "actor": "agent",
+   "label": "Tipper tips 0.01 MON to the Kuru market maker agent",
+   "status": "allowed",
+   "tx": "0x8f254fdc0f924d5b22bc4e55100a412310d59ed39d435acb458b0671344f83b2"
+  },
+  {
+   "ts": "2026-12-13T07:00:39.645Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.010074541204145495 → 0.010068841653255972. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xc1c8052189f44e370470b3ad3e25a9f4b1dcc7ad750b207110c8983deabd8000"
+  },
   {
    "ts": "2026-12-13T06:50:36.195Z",
    "persona": "tester",
@@ -601,23 +617,6 @@
    "label": "Policy tester wraps 0.02 MON, above its old 0.01 MON cap (allowed: caps lifted)",
    "status": "allowed",
    "tx": "0x4a8e2645b520ace3c75b82ec263feb9c2d7c4493838e40b2fcad6e338a79677a"
-  },
-  {
-   "ts": "2026-12-12T21:30:11.422Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xfae64059585161f79f3ffb4ba78bbcdb517fecb3db811d88493626b6d8c75cee"
-  },
-  {
-   "ts": "2026-12-12T21:19:55.901Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Policy tester agent",
-   "status": "allowed",
-   "tx": "0xc78b8a899357d45f1714730078dfe46ddc90dbfac20a91ffeb10d286c6655eb3"
   }
  ],
  "status": "running (GitHub Actions)"
