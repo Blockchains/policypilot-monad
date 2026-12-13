@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T14:32:05.212Z",
+ "updatedAt": "2026-12-13T14:42:16.890Z",
  "totals": {
-  "allowed": 9251,
+  "allowed": 9252,
   "blocked": 1628,
   "ownerTxs": 31,
   "skipped": 44
@@ -63,7 +63,7 @@
    "agent": "0xC156C3f7384846CF9B1B05f7E9400a46Ba571c3E",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 867,
+   "allowed": 868,
    "blocked": 997
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T14:42:16.869Z",
+   "persona": "rogue",
+   "actor": "agent",
+   "label": "Rogue pays 0.01 MON to the DCA bot agent (team address only; harmless now that caps are lifted)",
+   "status": "allowed",
+   "tx": "0xf5ac00577e29c86b6cf866a3193ef1cc77a343730a674012686f8c9e5f76bf12"
+  },
+  {
+   "ts": "2026-12-13T14:42:09.214Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 1 → 2. Pool MON 0.010061349984699018 → 0.01002150004922198. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x151c0f3f15762a7180f87c67dfaec8ad26625cb1a227fb71d035ac1507f02f7f"
+  },
   {
    "ts": "2026-12-13T14:32:05.192Z",
    "persona": "dca",
@@ -600,22 +616,6 @@
    "label": "Payroll pays 0.01 MON to the Tipper agent",
    "status": "allowed",
    "tx": "0x72255aad47e8ea8c352d07de1f886476f61f0f5f86cb6a273fb0e0c269497480"
-  },
-  {
-   "ts": "2026-12-13T05:09:16.832Z",
-   "persona": "dca1",
-   "actor": "agent",
-   "label": "DCA bot unwraps 0.17008434203768942 WMON → MON",
-   "status": "allowed",
-   "tx": "0x968e10e12ee9d9b2b109c0f0d633aa5e0ca8c0eebd25facd7bcf39d9e5951587"
-  },
-  {
-   "ts": "2026-12-13T04:59:09.322Z",
-   "persona": "tipper",
-   "actor": "agent",
-   "label": "Tipper tips 0.01 MON to the Rogue agent agent",
-   "status": "allowed",
-   "tx": "0x94b94d29affcb98b600eb2a6e4af56e20788b628a156c5435e7920f86025a0fb"
   }
  ],
  "status": "running (GitHub Actions)"
