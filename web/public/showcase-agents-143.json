@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T13:00:35.446Z",
+ "updatedAt": "2026-12-13T13:10:43.964Z",
  "totals": {
-  "allowed": 9242,
+  "allowed": 9243,
   "blocked": 1628,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,19 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1142,
+   "allowed": 1143,
    "blocked": 631
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T13:10:43.942Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester wraps 0.01 MON (allowed: no per-action cap)",
+   "status": "allowed",
+   "tx": "0x33f472ca73e3abe3b75d066907eba776eedbc006272b1939d9081e2779080c61"
+  },
   {
    "ts": "2026-12-13T13:00:35.425Z",
    "persona": "tipper",
@@ -608,15 +616,6 @@
    "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010060631281722032 → 0.010074541204145495. Gas is paid separately and can be larger than the gain.",
    "status": "captured",
    "tx": "0xa54cfe6b449def016ad99cb878238a16f780905d1b01a715b92955d409bba2cb"
-  },
-  {
-   "ts": "2026-12-13T03:38:08.576Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue tries to withdraw the vault to itself (owner-only: still reverts)",
-   "status": "blocked",
-   "reason": "NotOwner",
-   "tx": "0xf3c0894c4e1e8a6e13838c0ecd37a508837f64bf3e6f103369b0faff2c18dc32"
   }
  ],
  "status": "running (GitHub Actions)"
