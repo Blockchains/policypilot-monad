@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T03:38:08.596Z",
+ "updatedAt": "2026-12-13T03:48:20.515Z",
  "totals": {
-  "allowed": 9191,
+  "allowed": 9192,
   "blocked": 1623,
   "ownerTxs": 31,
   "skipped": 44
@@ -127,11 +127,27 @@
    "agent": "0xA7977707cb89B1c8b56b686fC9e57184B4BB9d43",
    "perActionCapMON": "0.01",
    "pending": false,
-   "allowed": 1135,
+   "allowed": 1136,
    "blocked": 629
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T03:48:20.494Z",
+   "persona": "tester",
+   "actor": "agent",
+   "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
+   "status": "allowed",
+   "tx": "0x3f39206ed75fc8007c693104b2e64534b89e825bd8c7c5df90f67a3c0673c709"
+  },
+  {
+   "ts": "2026-12-13T03:48:13.261Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010060631281722032 → 0.010074541204145495. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0xa54cfe6b449def016ad99cb878238a16f780905d1b01a715b92955d409bba2cb"
+  },
   {
    "ts": "2026-12-13T03:38:08.576Z",
    "persona": "rogue",
@@ -602,22 +618,6 @@
    "status": "blocked",
    "reason": "NotOwner",
    "tx": "0x2adc5f7b44e93603d35cc947343dac252f4f7a22dfc6c7797b13777ec5ebf9a5"
-  },
-  {
-   "ts": "2026-12-12T18:27:37.963Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 0 → 2. Pool MON 0.010071244778705909 → 0.010023608756115155. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0x302fb0435a6d8d51bbf0169f04008975130dd501d51a945f1c26c918e1e0618a"
-  },
-  {
-   "ts": "2026-12-12T18:17:33.970Z",
-   "persona": "payroll",
-   "actor": "agent",
-   "label": "Payroll pays 0.01 MON to the Kuru market maker agent",
-   "status": "allowed",
-   "tx": "0x2537fe41c6aea9def0ef43217f919ccb13904a7953abb385a22b23e12a3abd3b"
   }
  ],
  "status": "running (GitHub Actions)"
