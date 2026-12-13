@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-12T23:54:47.704Z",
+ "updatedAt": "2026-12-13T00:04:59.482Z",
  "totals": {
-  "allowed": 9172,
+  "allowed": 9173,
   "blocked": 1620,
   "ownerTxs": 31,
   "skipped": 44
@@ -75,7 +75,7 @@
    "agent": "0xeD6148dF8A308496F90F398C06DAB0e2af80A785",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1633,
+   "allowed": 1634,
    "blocked": 0
   },
   {
@@ -132,6 +132,22 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T00:04:59.463Z",
+   "persona": "dca1",
+   "actor": "agent",
+   "label": "DCA bot buys USDC with 0.01 MON on Uniswap v3",
+   "status": "allowed",
+   "tx": "0x6a03cb4ee38f7f5ab8caf5489e9629e0606394307c20e418c2b1f8c87f1993d9"
+  },
+  {
+   "ts": "2026-12-13T00:04:52.221Z",
+   "persona": "clip",
+   "actor": "runner",
+   "label": "Clipped 0.01 MON across venues 2 → 1. Pool MON 0.0100599992427919 → 0.010060631281722032. Gas is paid separately and can be larger than the gain.",
+   "status": "captured",
+   "tx": "0x6faa682d32b314ba56674c2ef96744608405c98ad24d9a2ca1fdee0ec944258e"
+  },
   {
    "ts": "2026-12-12T23:54:47.686Z",
    "persona": "tipper",
@@ -600,23 +616,6 @@
    "label": "Tipper tips 0.01 MON to the Policy tester agent",
    "status": "allowed",
    "tx": "0x0d4376217a1fb14d976ba2afd62da63cbeb6aaf04240ff6a22ad88b53ed7af00"
-  },
-  {
-   "ts": "2026-12-12T14:34:17.962Z",
-   "persona": "tester",
-   "actor": "agent",
-   "label": "Policy tester replays the requestId of an earlier call: expects RequestAlreadyExecuted",
-   "status": "blocked",
-   "reason": "RequestAlreadyExecuted(0x055049e94c185f782f9e44fec0ed7a0a65bc935cc6e1a2570e173de1bfef35c0)",
-   "tx": "0x8a35ddcf78fa13c8580ec95b4a6111e93e7d1b4c9ba119436e1a3afdca5e38f6"
-  },
-  {
-   "ts": "2026-12-12T14:24:09.182Z",
-   "persona": "rogue",
-   "actor": "agent",
-   "label": "Rogue pays 0.01 MON to the DCA bot (v1 vault) agent (team address only; harmless now that caps are lifted)",
-   "status": "allowed",
-   "tx": "0x8eceef6cf874c1fdafe27fa6cc94a2e5f107371b31eb26d31348a09d9d0e2003"
   }
  ],
  "status": "running (GitHub Actions)"
