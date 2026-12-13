@@ -10,9 +10,9 @@
  ],
  "owner": "0xc0c4E411e41bECAD6DA860F67063C2D6363a6113",
  "startedAt": "2026-10-13T11:13:51.867Z",
- "updatedAt": "2026-12-13T13:10:43.964Z",
+ "updatedAt": "2026-12-13T13:20:55.255Z",
  "totals": {
-  "allowed": 9243,
+  "allowed": 9244,
   "blocked": 1628,
   "ownerTxs": 31,
   "skipped": 44
@@ -51,7 +51,7 @@
    "agent": "0x313f0C1D933a8a7a136f98731fa2b35d8DfB0Bb7",
    "perActionCapMON": "0.03",
    "pending": false,
-   "allowed": 1560,
+   "allowed": 1561,
    "blocked": 0
   },
   {
@@ -132,6 +132,14 @@
   }
  ],
  "recent": [
+  {
+   "ts": "2026-12-13T13:20:55.235Z",
+   "persona": "payroll",
+   "actor": "agent",
+   "label": "Payroll pays 0.01 MON to the Wrap/unwrap rebalancer agent",
+   "status": "allowed",
+   "tx": "0xb8a8de763fe530acec25f2fc168ca441b9c2ca459cb56e17870dbcc005c3ff51"
+  },
   {
    "ts": "2026-12-13T13:10:43.942Z",
    "persona": "tester",
@@ -608,14 +616,6 @@
    "label": "Policy tester unwraps 0.03 WMON → MON (allowed)",
    "status": "allowed",
    "tx": "0x3f39206ed75fc8007c693104b2e64534b89e825bd8c7c5df90f67a3c0673c709"
-  },
-  {
-   "ts": "2026-12-13T03:48:13.261Z",
-   "persona": "clip",
-   "actor": "runner",
-   "label": "Clipped 0.01 MON across venues 2 → 0. Pool MON 0.010060631281722032 → 0.010074541204145495. Gas is paid separately and can be larger than the gain.",
-   "status": "captured",
-   "tx": "0xa54cfe6b449def016ad99cb878238a16f780905d1b01a715b92955d409bba2cb"
   }
  ],
  "status": "running (GitHub Actions)"
